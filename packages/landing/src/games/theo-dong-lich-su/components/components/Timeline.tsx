@@ -95,6 +95,7 @@ export const Timeline: FC<TimelineProps> = ({
 
   return (
     <section aria-label={t('game.timelineAria')} className="flex flex-col">
+      {renderSlot(0)}
       {events.map((event, index) => {
         const isLastCorrect = event.slug === lastCorrectSlug;
         return (
@@ -141,7 +142,7 @@ export const Timeline: FC<TimelineProps> = ({
                 </motion.span>
               )}
             </motion.div>
-            {index < events.length - 1 && renderSlot(index + 1)}
+            {renderSlot(index + 1)}
           </motion.div>
         );
       })}

@@ -55,22 +55,45 @@ describe('engine', () => {
     expect(checkPlacement(timeline, event, 0).correct).toBe(false);
   });
 
-  it('accepts interior positions within a same-year tie group', () => {
+  it('accepts every position within a same-year tie group', () => {
     const timeline = [makeEvent('a', 938), makeEvent('b', 938)];
     const event = makeEvent('new', 938);
     expect(findInsertionRange(timeline, event)).toEqual({ start: 0, end: 2 });
-    expect(checkPlacement(timeline, event, 0).correct).toBe(false);
+    expect(checkPlacement(timeline, event, 0).correct).toBe(true);
     expect(checkPlacement(timeline, event, 1).correct).toBe(true);
-    expect(checkPlacement(timeline, event, 2).correct).toBe(false);
+    expect(checkPlacement(timeline, event, 2).correct).toBe(true);
   });
 
-  it('keeps the canonical reveal position inside the anchor bounds', () => {
+  it('keeps the canonical reveal position after same-year events', () => {
     const timeline = [makeEvent('first', 100), makeEvent('last', 200)];
     const event = makeEvent('same-as-last', 200);
     const result = checkPlacement(timeline, event, 1);
     expect(result.correct).toBe(true);
-    expect(result.correctIndex).toBe(1);
-    expect(checkPlacement(timeline, event, 2).correct).toBe(false);
+    expect(result.correctIndex).toBe(2);
+    expect(checkPlacement(timeline, event, 2).correct).toBe(true);
+    expect(checkPlacement(timeline, event, 0).correct).toBe(false);
+  });
+
+  it('allows placement on both sides of a single anchor', () => {
+    const timeline = [makeEvent('anchor', 1000)];
+    expect(checkPlacement(timeline, makeEvent('before', 500), 0).correct).toBe(
+      true
+    );
+    expect(checkPlacement(timeline, makeEvent('before', 500), 1).correct).toBe(
+      false
+    );
+    expect(checkPlacement(timeline, makeEvent('after', 1500), 1).correct).toBe(
+      true
+    );
+    expect(checkPlacement(timeline, makeEvent('after', 1500), 0).correct).toBe(
+      false
+    );
+    expect(checkPlacement(timeline, makeEvent('same', 1000), 0).correct).toBe(
+      true
+    );
+    expect(checkPlacement(timeline, makeEvent('same', 1000), 1).correct).toBe(
+      true
+    );
   });
 
   it('formats BCE and CE years in Vietnamese', () => {
@@ -116,6 +139,23 @@ describe('engine', () => {
     expect(
       getTimelineBounds([makeEvent('a', null as unknown as number)])
     ).toEqual({ minYear: 0, maxYear: 0, span: 0 });
+  });
+
+  it('uses the median event as the single initial anchor', () => {
+    const events = [
+      makeEvent('oldest', -500),
+      makeEvent('middle', 1000),
+      makeEvent('newest', 2000),
+    ];
+    expect(getInitialEvents(events).map((e) => e.slug)).toEqual(['middle']);
+    expect(
+      getInitialEvents([
+        makeEvent('a', 100),
+        makeEvent('b', 200),
+        makeEvent('c', 300),
+        makeEvent('d', 400),
+      ]).map((e) => e.slug)
+    ).toEqual(['c']);
   });
 
   it('computes timeline bounds across BCE and CE', () => {

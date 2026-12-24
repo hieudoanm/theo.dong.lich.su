@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { motion } from 'motion/react';
 import type { FC } from 'react';
 import { formatYear } from '@/games/theo-dong-lich-su/engine';
 import type {
@@ -9,6 +10,8 @@ import type {
   DateCertainty,
 } from '@/games/theo-dong-lich-su/types';
 import { useI18n } from '@/i18n';
+
+const ease = [0.22, 1, 0.36, 1] as const;
 
 interface EventDetailContentProps {
   event: HistoricalEvent;
@@ -31,9 +34,12 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
 
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-12">
-      <nav
+      <motion.nav
         className="breadcrumbs mb-6 text-xs"
         aria-label={t('common.breadcrumb')}
+        initial={{ opacity: 0, y: -8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.35, ease }}
       >
         <ul>
           <li>
@@ -46,14 +52,24 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
           )}
           <li>{event.title}</li>
         </ul>
-      </nav>
+      </motion.nav>
 
-      <article className="card border-base-300 bg-base-100 border">
+      <motion.article
+        className="card border-base-300 bg-base-100 border"
+        initial={{ opacity: 0, y: 24, scale: 0.99 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={{ duration: 0.55, delay: 0.08, ease }}
+      >
         <div className="card-body gap-6 p-6 sm:p-8">
           <header>
-            <p className="text-primary font-mono text-sm font-semibold tabular-nums">
+            <motion.p
+              className="text-primary font-mono text-sm font-semibold tabular-nums"
+              initial={{ opacity: 0, x: -10 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.4, delay: 0.18, ease }}
+            >
               {formatYear(event.year, language)}
-            </p>
+            </motion.p>
             <h1 className="font-display mt-2 text-4xl leading-tight font-bold">
               {event.title}
             </h1>
@@ -72,20 +88,35 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
             </div>
           </header>
 
-          <p className="text-base-content/75 text-base leading-8">
+          <motion.p
+            className="text-base-content/75 text-base leading-8"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.26, ease }}
+          >
             {event.summary}
-          </p>
+          </motion.p>
 
           {showUncertaintyNote && (
-            <p className="text-base-content/55 border-base-300 border-l-2 pl-3 text-sm leading-6">
+            <motion.p
+              className="text-base-content/55 border-base-300 border-l-2 pl-3 text-sm leading-6"
+              initial={{ opacity: 0, x: -8 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.35, delay: 0.34, ease }}
+            >
               {event.status_note ??
                 t('eventDetail.uncertainDateNote', {
                   certainty: messages.eventDetail.certainty[certainty],
                 })}
-            </p>
+            </motion.p>
           )}
 
-          <section className="border-base-300 border-t pt-5">
+          <motion.section
+            className="border-base-300 border-t pt-5"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: 0.4, ease }}
+          >
             <h2 className="text-sm font-semibold">
               {t('eventDetail.sources')}
             </h2>
@@ -113,13 +144,16 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
                 </li>
               ))}
             </ul>
-          </section>
+          </motion.section>
         </div>
-      </article>
+      </motion.article>
 
-      <nav
+      <motion.nav
         className="mt-8 grid gap-3 sm:grid-cols-2"
         aria-label={t('eventDetail.adjacent')}
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.45, delay: 0.5, ease }}
       >
         {previous ? (
           <Link
@@ -139,7 +173,7 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
             {next.title} →
           </Link>
         )}
-      </nav>
+      </motion.nav>
     </main>
   );
 };

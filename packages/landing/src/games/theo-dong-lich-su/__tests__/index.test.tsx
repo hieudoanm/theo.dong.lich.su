@@ -51,20 +51,24 @@ describe('TheoDongLichSu', () => {
       screen.getByRole('heading', { name: 'Đặt sự kiện' })
     ).toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: 'Đặt ở đây' })).toHaveLength(
-      1
+      2
     );
   });
 
   it('immediately continues after a correct placement and marks it green', () => {
     const { container } = render(<TheoDongLichSu />);
     fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu chơi' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Đặt ở đây' }));
+    const { timeline, currentCard } = useGameStore.getState();
+    const correctIndex = checkPlacement(timeline, currentCard!, 0).correctIndex;
+    fireEvent.click(
+      screen.getAllByRole('button', { name: 'Đặt ở đây' })[correctIndex]
+    );
 
     expect(useGameStore.getState().phase).toBe('playing');
     expect(useGameStore.getState().stats.score).toBe(1);
     expect(screen.queryByText('Chính xác!')).not.toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: 'Đặt ở đây' })).toHaveLength(
-      2
+      3
     );
     expect(screen.getByText('Sự kiện vừa đặt đúng')).toBeInTheDocument();
     expect(container.querySelector('.border-success')).not.toBeNull();
@@ -75,7 +79,7 @@ describe('TheoDongLichSu', () => {
     const timeline = [sorted[0], sorted[100], sorted[sorted.length - 1]];
     const currentCard = sorted.slice(1, -1).find((event) => {
       const result = checkPlacement(timeline, event, 0);
-      return Array.from({ length: timeline.length - 1 }, (_, i) => i + 1).some(
+      return Array.from({ length: timeline.length + 1 }, (_, i) => i).some(
         (index) =>
           index < result.validStartIndex || index > result.validEndIndex
       );
@@ -84,8 +88,8 @@ describe('TheoDongLichSu', () => {
 
     const result = checkPlacement(timeline, currentCard!, 0);
     const wrongIndex = Array.from(
-      { length: timeline.length - 1 },
-      (_, i) => i + 1
+      { length: timeline.length + 1 },
+      (_, i) => i
     ).find(
       (index) => index < result.validStartIndex || index > result.validEndIndex
     );
@@ -101,7 +105,7 @@ describe('TheoDongLichSu', () => {
     });
     render(<TheoDongLichSu />);
     fireEvent.click(
-      screen.getAllByRole('button', { name: 'Đặt ở đây' })[wrongIndex! - 1]
+      screen.getAllByRole('button', { name: 'Đặt ở đây' })[wrongIndex!]
     );
     expect(useGameStore.getState().phase).toBe('gameover');
     expect(screen.getByRole('dialog')).toBeInTheDocument();

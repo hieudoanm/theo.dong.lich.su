@@ -10,13 +10,13 @@ describe('game store', () => {
     useGameStore.setState({ highScore: 0, isNewHighScore: false });
   });
 
-  it('starts an unlimited sudden-death game with two anchor events', () => {
+  it('starts an unlimited sudden-death game with one median anchor event', () => {
     useGameStore.getState().startGame();
     const state = useGameStore.getState();
     expect(state.phase).toBe('playing');
-    expect(state.timeline).toHaveLength(2);
+    expect(state.timeline).toHaveLength(1);
     expect(state.currentCard).not.toBeNull();
-    expect(state.maxRounds).toBe(VIETNAM_EVENTS.length - 2);
+    expect(state.maxRounds).toBe(VIETNAM_EVENTS.length - 1);
   });
 
   it('immediately advances after a correct placement and marks the placed event', () => {
@@ -30,7 +30,7 @@ describe('game store', () => {
     expect(nextState.phase).toBe('playing');
     expect(nextState.stats.correctCount).toBe(1);
     expect(nextState.stats.score).toBe(1);
-    expect(nextState.timeline).toHaveLength(3);
+    expect(nextState.timeline).toHaveLength(2);
     expect(nextState.timeline[correctIndex]?.slug).toBe(card.slug);
     expect(nextState.lastCorrectSlug).toBe(card.slug);
     expect(nextState.currentCard?.slug).not.toBe(card.slug);

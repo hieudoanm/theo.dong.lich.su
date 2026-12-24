@@ -141,20 +141,17 @@ async function readRoundState(
     .filter((y): y is number => y !== null)
     .sort((a, b) => a - b);
 
-  // Mirrors engine.findInsertionRange + checkPlacement clamping.
+  // Mirrors engine.findInsertionRange (all slots 0..years.length are valid).
   const rangeStart = years.findIndex((y) => y >= event.year);
   const rangeEnd = years.findIndex((y) => y > event.year);
-  const start = Math.max(1, rangeStart === -1 ? years.length : rangeStart);
-  const end = Math.min(
-    years.length - 1,
-    rangeEnd === -1 ? years.length : rangeEnd
-  );
+  const start = rangeStart === -1 ? years.length : rangeStart;
+  const end = rangeEnd === -1 ? years.length : rangeEnd;
 
   return {
     event,
     playerStart: start,
     playerEnd: end,
-    slotCount: years.length - 1,
+    slotCount: years.length + 1,
   };
 }
 
@@ -219,7 +216,7 @@ async function playOnce(
       let index = plan.playerStart;
       if (round > correctRounds) {
         // Deliberately wrong slot outside [playerStart, playerEnd].
-        for (let i = 1; i <= plan.slotCount; i++) {
+        for (let i = 0; i < plan.slotCount; i++) {
           if (i < plan.playerStart || i > plan.playerEnd) {
             index = i;
             break;
@@ -232,7 +229,7 @@ async function playOnce(
 
       await page
         .getByRole('button', { name: 'Đặt ở đây' })
-        .nth(index - 1)
+        .nth(index)
         .click();
       await page.waitForTimeout(DWELL_MS);
 

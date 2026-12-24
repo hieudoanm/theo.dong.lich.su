@@ -1,16 +1,17 @@
 import { toBlob } from 'html-to-image';
 import { AnimatePresence, motion } from 'motion/react';
 import { FC, useEffect, useMemo, useRef, useState } from 'react';
-import { BrandMark } from '@/components/BrandMark';
-import { Modal } from '@/components/Modal';
 import { useI18n } from '@/i18n';
 import { createLogger } from '@/lib/logger';
 import { VIETNAM_EVENTS } from '../../data/constants';
-import { formatYear, getInitialEvents } from '../../engine';
+import { getInitialEvents } from '../../engine';
 import { useGameStore } from '../../store';
 import { Card } from '../components/Card';
+import { GameOverCard } from '../components/GameOverCard';
+import { MenuCard } from '../components/MenuCard';
 import { Timeline } from '../components/Timeline';
 import { BrowseModal } from '../modals/BrowseModal';
+import { ResultModal } from '../modals/ResultModal';
 import { SetupModal } from '../modals/SetupModal';
 
 const gameLogger = createLogger('game');
@@ -39,7 +40,7 @@ export const GameScreen: FC = () => {
   const [setupDismissed, setSetupDismissed] = useState(false);
   const [browseOpen, setBrowseOpen] = useState(false);
   const [resultDismissed, setResultDismissed] = useState(false);
-  const { language, t } = useI18n();
+  const { t } = useI18n();
 
   const isMenu = phase === 'menu';
   const isGameOver = phase === 'gameover';
@@ -130,95 +131,6 @@ export const GameScreen: FC = () => {
       ? t('game.finalTimeline')
       : t('game.placeEvent');
   const endedByMistake = stats.correctCount < stats.totalEvents;
-  const resultItems = [
-    { label: t('game.highestScore'), value: highScore },
-    { label: t('game.roundsPlayed'), value: stats.totalEvents },
-  ];
-  const describePosition = (position: number) => {
-    const before = timeline[position - 1];
-    const after = timeline[position];
-    const label = (event: (typeof timeline)[number]) =>
-      `${event.title} (${formatYear(event.year, language)})`;
-
-    if (before && after) {
-      return t('game.positionBetween', {
-        before: label(before),
-        after: label(after),
-      });
-    }
-    if (before) return t('game.positionAfter', { event: label(before) });
-    if (after) return t('game.positionBefore', { event: label(after) });
-    return t('game.positionTimeline');
-  };
-
-  const menuCard = (
-    <article className="card border-base-300 bg-base-100 h-full w-full overflow-hidden border">
-      <div className="card-body min-h-0 gap-4 overflow-y-auto p-5">
-        <BrandMark size={44} decorative />
-        <div>
-          <h2 className="card-title font-display text-xl">{t('game.ready')}</h2>
-          <p className="text-base-content/70 mt-2 text-sm leading-6">
-            {t('game.readyBody')}
-          </p>
-        </div>
-        <div className="mt-auto flex flex-col gap-2 pt-3">
-          <button type="button" onClick={startGame} className="btn btn-primary">
-            {t('game.startGame')}
-          </button>
-          <button
-            type="button"
-            onClick={() => setBrowseOpen(true)}
-            className="btn btn-outline"
-          >
-            {t('game.viewTimeline')}
-          </button>
-          <button
-            type="button"
-            onClick={() => setSetupDismissed(false)}
-            className="btn btn-ghost btn-sm"
-          >
-            {t('game.viewInstructions')}
-          </button>
-        </div>
-      </div>
-    </article>
-  );
-
-  const gameOverCard = (
-    <article className="card border-primary/30 bg-base-100 h-full w-full overflow-hidden border">
-      <div className="card-body min-h-0 gap-4 overflow-y-auto p-5">
-        <p className="text-base-content/65 text-xs font-semibold tracking-wide uppercase">
-          {t('game.gameOver')}
-        </p>
-        <div>
-          <h2 className="font-display text-4xl font-bold tabular-nums">
-            {t('game.points', { score: stats.score })}
-          </h2>
-          <p className="text-base-content/70 mt-2 text-sm leading-6">
-            {endedByMistake
-              ? t('game.endedByMistakeCard')
-              : t('game.completedHistory')}
-          </p>
-        </div>
-        <div className="mt-auto flex flex-col gap-2 pt-3">
-          <button
-            type="button"
-            onClick={() => setResultDismissed(false)}
-            className="btn btn-primary"
-          >
-            {t('game.result')}
-          </button>
-          <button
-            type="button"
-            onClick={handleRestart}
-            className="btn btn-outline"
-          >
-            {t('game.playAgain')}
-          </button>
-        </div>
-      </div>
-    </article>
-  );
 
   const cardKey = currentCard
     ? currentCard.slug
@@ -298,7 +210,7 @@ export const GameScreen: FC = () => {
               <>
                 <span className="text-base-content/65">
                   {t('game.maxTurns', {
-                    count: Math.max(0, VIETNAM_EVENTS.length - 2),
+                    count: Math.max(0, VIETNAM_EVENTS.length - 1),
                   })}
                 </span>
                 <span className="font-mono font-semibold tabular-nums">
@@ -353,9 +265,18 @@ export const GameScreen: FC = () => {
                         wikiUrl={mistakeResult ? currentCard.wiki : undefined}
                       />
                     ) : isMenu ? (
-                      menuCard
+                      <MenuCard
+                        onStart={startGame}
+                        onBrowse={() => setBrowseOpen(true)}
+                        onShowInstructions={() => setSetupDismissed(false)}
+                      />
                     ) : (
-                      gameOverCard
+                      <GameOverCard
+                        stats={stats}
+                        endedByMistake={endedByMistake}
+                        onShowResult={() => setResultDismissed(false)}
+                        onRestart={handleRestart}
+                      />
                     )}
                   </motion.div>
                 </AnimatePresence>
@@ -387,151 +308,23 @@ export const GameScreen: FC = () => {
       {browseOpen && <BrowseModal onClose={() => setBrowseOpen(false)} />}
 
       {showResult && (
-        <Modal
-          title={t('game.result')}
+        <ResultModal
+          stats={stats}
+          highScore={highScore}
+          isNewHighScore={isNewHighScore}
+          endedByMistake={endedByMistake}
+          lastResult={lastResult}
+          timeline={timeline}
+          shareRef={shareRef}
+          isSharing={isSharing}
+          shareMessage={shareMessage}
           onClose={() => setResultDismissed(true)}
-          bodyClassName="overflow-y-auto"
-        >
-          <div className="flex flex-col gap-5 p-5">
-            <div
-              ref={shareRef}
-              className="bg-base-100 flex w-full flex-col items-center gap-5 p-2 text-center"
-            >
-              <div>
-                <motion.h2
-                  key={stats.score}
-                  className="font-display text-4xl font-bold tabular-nums"
-                  initial={{ scale: 0.92, opacity: 0 }}
-                  animate={{ scale: 1, opacity: 1 }}
-                  transition={{ type: 'spring', stiffness: 420, damping: 24 }}
-                >
-                  {t('game.points', { score: stats.score })}
-                </motion.h2>
-                <p className="text-base-content/65 mt-2 text-sm leading-6">
-                  {endedByMistake
-                    ? t('game.endedByMistakeResult')
-                    : t('game.completedHistory')}
-                </p>
-                {isNewHighScore && (
-                  <motion.p
-                    className="text-success mt-2 text-sm font-semibold"
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.12, duration: 0.25 }}
-                  >
-                    {t('game.newRecord')}
-                  </motion.p>
-                )}
-              </div>
-
-              <dl className="border-base-300 grid w-full grid-cols-2 border-y py-4">
-                {resultItems.map((item) => (
-                  <div key={item.label} className="px-3 py-2">
-                    <dt className="text-base-content/65 text-xs">
-                      {item.label}
-                    </dt>
-                    <dd className="m-0 mt-1 font-mono text-2xl font-semibold tabular-nums">
-                      {item.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            {lastResult && !lastResult.correct && (
-              <motion.section
-                className="rounded-box border-error/20 bg-error/10 px-4 py-3 text-left"
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.3, delay: 0.08, ease }}
-              >
-                <h3 className="text-error text-sm font-semibold">
-                  {t('game.wrongEvent')}
-                </h3>
-                <p className="mt-1 text-sm font-medium">
-                  {lastResult.event.title}
-                </p>
-                <p className="text-base-content/70 mt-1 text-xs leading-5">
-                  {t('game.correctYear')}{' '}
-                  <span className="font-mono font-semibold tabular-nums">
-                    {formatYear(lastResult.event.year, language)}
-                  </span>
-                </p>
-                <dl className="mt-3 flex flex-col gap-2 text-xs leading-5">
-                  <div>
-                    <dt className="text-error font-semibold">
-                      {t('game.chosenPosition', {
-                        position: lastResult.playerIndex + 1,
-                      })}
-                    </dt>
-                    <dd className="text-base-content/70 m-0">
-                      {describePosition(lastResult.playerIndex)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="text-success font-semibold">
-                      {t('game.correctPosition', {
-                        position: lastResult.correctIndex + 1,
-                      })}
-                    </dt>
-                    <dd className="text-base-content/70 m-0">
-                      {describePosition(lastResult.correctIndex)}
-                    </dd>
-                  </div>
-                </dl>
-              </motion.section>
-            )}
-
-            <div className="flex w-full flex-col gap-3">
-              <motion.button
-                type="button"
-                onClick={handleShare}
-                disabled={isSharing}
-                className="btn btn-primary btn-lg w-full"
-                whileTap={{ scale: 0.98 }}
-              >
-                {isSharing ? t('game.creatingImage') : t('game.shareResult')}
-              </motion.button>
-              {shareMessage && (
-                <p className="text-base-content/65 text-xs" role="status">
-                  {shareMessage}
-                </p>
-              )}
-              <div className="grid grid-cols-2 gap-2">
-                <button
-                  type="button"
-                  onClick={handleRestart}
-                  className="btn btn-outline"
-                >
-                  {t('game.playAgain')}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setResultDismissed(true)}
-                  className="btn btn-outline"
-                >
-                  {t('game.viewArrangedTimeline')}
-                </button>
-              </div>
-              <div className="flex items-center justify-center gap-4 text-xs">
-                <button
-                  type="button"
-                  onClick={() => setBrowseOpen(true)}
-                  className="link link-primary font-semibold"
-                >
-                  {t('game.browseDataset')}
-                </button>
-                <button
-                  type="button"
-                  onClick={handleReset}
-                  className="link text-base-content/65"
-                >
-                  {t('game.backToStart')}
-                </button>
-              </div>
-            </div>
-          </div>
-        </Modal>
+          onShare={handleShare}
+          onRestart={handleRestart}
+          onViewTimeline={() => setResultDismissed(true)}
+          onBrowse={() => setBrowseOpen(true)}
+          onReset={handleReset}
+        />
       )}
     </>
   );

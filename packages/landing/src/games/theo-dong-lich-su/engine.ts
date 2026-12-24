@@ -43,14 +43,12 @@ export const checkPlacement = (
   playerIndex: number
 ): PlacementResult => {
   const range = findInsertionRange(timeline, event);
-  const start = Math.max(1, range.start);
-  const end = Math.min(timeline.length - 1, range.end);
   return {
-    correct: playerIndex >= start && playerIndex <= end,
-    correctIndex: end,
+    correct: playerIndex >= range.start && playerIndex <= range.end,
+    correctIndex: range.end,
     playerIndex,
-    validStartIndex: start,
-    validEndIndex: end,
+    validStartIndex: range.start,
+    validEndIndex: range.end,
     event,
   };
 };
@@ -105,7 +103,7 @@ export const getInitialEvents = (
 ): HistoricalEvent[] => {
   if (events.length < 2) return [...events];
   const sorted = sortByYear(events);
-  return [sorted[0], sorted[sorted.length - 1]];
+  return [sorted[Math.floor(sorted.length / 2)]];
 };
 
 export const shuffleArray = <T>(array: T[], seed?: number): T[] => {

@@ -54,7 +54,7 @@ export const SetupModal: FC<SetupModalProps> = ({
               {t('game.maximumTurns')}
             </dt>
             <dd className="order-1 m-0 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
-              {Math.max(0, VIETNAM_EVENTS.length - 2)}
+              {Math.max(0, VIETNAM_EVENTS.length - 1)}
             </dd>
           </div>
           <div className="flex flex-col">
