@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+from datetime import date as iso_date
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -193,7 +194,10 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
     else:
         source_errors, source_ids = _validate_v3_sources(bundle.get("sources"))
         errors.extend(source_errors)
-        errors.extend(_validate_v3_events(events, era_slugs, source_ids))
+        registry_by_id = {
+            s.get("id"): s for s in bundle.get("sources") or [] if isinstance(s, dict)
+        }
+        errors.extend(_validate_v3_events(events, era_slugs, source_ids, registry_by_id))
 
     warnings = _content_warnings(eras, events, bundle.get("sources"))
     return ValidationResult(errors, warnings)
@@ -425,7 +429,11 @@ def _validate_v3_date(event: dict[str, Any], label: str, errors: list[str]) -> N
         errors.append(f"{label}: date display must be a non-empty string")
 
     start = _validate_date_point(
-        date.get("start"), f"{label}.date.start", errors, calendar=calendar
+        date.get("start"),
+        f"{label}.date.start",
+        errors,
+        allow_null=precision == "unknown",
+        calendar=calendar,
     )
     end = date.get("end")
     end_point = (
@@ -498,13 +506,38 @@ def _validate_v3_sources(sources: Any) -> tuple[list[str], set[str]]:
             errors.append(f"{label}: year must be an integer")
         if "source_type" in source and source["source_type"] not in V3_SOURCE_TYPES:
             errors.append(f"{label}: unsupported source_type {source['source_type']!r}")
-        if "verification" in source and source["verification"] not in V3_VERIFICATION_STATES:
+        verification = source.get("verification", "pending")
+        if "verification" in source and verification not in V3_VERIFICATION_STATES:
             errors.append(f"{label}: unsupported verification {source['verification']!r}")
+        if verification in {"metadata_verified", "content_accessed"}:
+            missing_identity = [
+                field for field in ("title", "publisher") if not source.get(field)
+            ]
+            if missing_identity:
+                errors.append(
+                    f"{label}: verification {verification!r} requires metadata fields {missing_identity}"
+                )
+    urls: dict[str, str] = {}
+    for source in sources:
+        if not isinstance(source, dict):
+            continue
+        url = source.get("url")
+        source_id = source.get("id")
+        if isinstance(url, str) and isinstance(source_id, str):
+            if url in urls:
+                errors.append(
+                    f"{source_id}: duplicate source url also used by {urls[url]!r}"
+                )
+            else:
+                urls[url] = source_id
     return errors, source_ids
 
 
 def _validate_v3_events(
-    events: list[Any], era_slugs: set[str], source_ids: set[str]
+    events: list[Any],
+    era_slugs: set[str],
+    source_ids: set[str],
+    source_registry: dict[str, dict[str, Any]] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     seen_slugs: set[str] = set()
@@ -602,18 +635,52 @@ def _validate_v3_events(
                         if field in citation and not isinstance(citation[field], str):
                             errors.append(f"{label}: citation {field} must be a string")
                     verified_at = citation.get("verified_at")
-                    if verified_at is not None and (
-                        not isinstance(verified_at, str)
-                        or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", verified_at)
-                    ):
+                    valid_verified_at = False
+                    if verified_at is not None:
+                        if (
+                            not isinstance(verified_at, str)
+                            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", verified_at)
+                        ):
+                            errors.append(
+                                f"{label}: citation verified_at must be an ISO date (YYYY-MM-DD)"
+                            )
+                        else:
+                            try:
+                                iso_date.fromisoformat(verified_at)
+                                valid_verified_at = True
+                            except ValueError:
+                                errors.append(
+                                    f"{label}: citation verified_at is not a valid calendar date"
+                                )
+                    reviewer = citation.get("reviewer")
+                    if bool(reviewer) != bool(verified_at):
                         errors.append(
-                            f"{label}: citation verified_at must be an ISO date (YYYY-MM-DD)"
+                            f"{label}: citation reviewer and verified_at must be supplied together"
                         )
                     claim_status = citation.get("claim_status")
                     if claim_status is not None and claim_status not in V3_CLAIM_STATUSES:
                         errors.append(
                             f"{label}: unsupported claim_status {claim_status!r}"
                         )
+                    if supports and claim_status in (None, "referenced"):
+                        errors.append(
+                            f"{label}: citation supports claims require an assessed claim_status"
+                        )
+                    if claim_status in {"supports", "partial", "contradicts"} and not supports:
+                        errors.append(
+                            f"{label}: citation claim_status {claim_status!r} requires supports claims"
+                        )
+                    if claim_status in {"accessed", "supports", "partial", "contradicts", "cannot_assess"}:
+                        if not valid_verified_at:
+                            errors.append(
+                                f"{label}: citation claim_status {claim_status!r} requires a valid verified_at"
+                            )
+                    if claim_status in {"accessed", "supports", "partial", "contradicts"}:
+                        source_record = (source_registry or {}).get(cited) or {}
+                        if source_record.get("verification", "pending") != "content_accessed":
+                            errors.append(
+                                f"{label}: citation claim_status {claim_status!r} requires source verification 'content_accessed'"
+                            )
 
     return errors
 
@@ -725,6 +792,11 @@ def _content_warnings(
             warnings.append(f"{label}: unusually long title ({len(title)} chars)")
         if "thể loại" in title.lower():
             warnings.append(f"{label}: title contains template residue")
+        if re.search(
+            r"&(?:nbsp|amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);?",
+            f"{title} {summary}",
+        ):
+            warnings.append(f"{label}: text contains an HTML entity")
         year = _event_year(event)
         month = _event_month(event)
         era = era_by_slug.get(event.get("era"))

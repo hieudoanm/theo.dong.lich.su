@@ -2352,19 +2352,19 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-cac-thanh-luy-thanh-nha-ho-la-lon-nhat-co-chu-vi-tren-3-150
-  title: Các thành lũy, Thành nhà Hồ là lớn nhất, có chu vi trên 3,5&nbsp
-  era: bac-thuoc
-  type: disaster
+  title: Xây dựng Thành nhà Hồ — thành lũy lớn nhất với chu vi trên 3,5 km
+  era: ho-thuoc-minh
+  type: administrative_change
   historical_status: established
   date:
     start:
-      year: 150
+      year: 1397
     end: null
     precision: year
-    certainty: established
+    certainty: approximate
     calendar: gregorian
-    display: năm 150
-  summary: Trong các thành lũy, Thành nhà Hồ là lớn nhất, có chu vi trên 3,5&nbsp;km, rộng khoảng 150 hécta được xây dựng chỉ vỏn vẹn trong vòng 3 tháng, tiến độ nhanh như vậy thì có thể thấy được sự khó nhọc, vất vả của binh lính, người dân bị điều đi làm phu xây dựng thành.
+    display: năm 1397
+  summary: Năm 1397, nhà Hồ cho xây dựng Tây Đô (Thành nhà Hồ) ở Thanh Hóa — công trình thành lũy lớn nhất Việt Nam thời đó với chu vi trên 3,5 km, rộng khoảng 150 hécta. Thành được xây chỉ trong khoảng 3 tháng, cho thấy quy mô động viên khổng lồ và sự vất vả của binh lính, dân phu bị điều động.
   tags:
   - war
   citations:

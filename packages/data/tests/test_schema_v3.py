@@ -13,6 +13,8 @@ ERA = {
 SOURCE = {
     "id": "src-test-001",
     "url": "https://example.com/source",
+    "title": "Nguồn thử nghiệm",
+    "publisher": "Cơ quan thử nghiệm",
     "source_type": "secondary",
     "language": "vi",
     "verification": "content_accessed",
@@ -42,7 +44,15 @@ def _event(**overrides):
         "date": _date(),
         "summary": "Đây là phần mô tả thử nghiệm cho sự kiện kiểm tra validator.",
         "tags": ["culture"],
-        "citations": [{"source": "src-test-001", "supports": ["summary"]}],
+        "citations": [
+            {
+                "source": "src-test-001",
+                "supports": ["summary"],
+                "claim_status": "supports",
+                "reviewer": "automated-test",
+                "verified_at": "2026-12-24",
+            }
+        ],
         "wiki": "https://en.wikipedia.org/wiki/Test",
         "difficulty": 3,
     }

@@ -205,6 +205,103 @@ def _claim_counts(events: list[dict[str, Any]]) -> Counter:
     return counts
 
 
+IMPORTANT_CLAIMS = ("date", "title", "summary", "type", "historical_status")
+ASSESSED_CLAIM_STATUSES = {"supports", "partial", "contradicts", "cannot_assess"}
+
+
+def _citation_claim_scope(citation: dict[str, Any]) -> list[str]:
+    supports = citation.get("supports")
+    if isinstance(supports, list) and supports:
+        return [str(claim) for claim in supports]
+    return ["unattributed"]
+
+
+def _claim_assessment_counts(events: list[dict[str, Any]]) -> Counter:
+    """Count individual claim assessments, not merely citations."""
+    counts: Counter = Counter()
+    for event in events:
+        for citation in event.get("citations") or []:
+            if not isinstance(citation, dict):
+                continue
+            status = citation.get("claim_status") or "unset"
+            for _claim in _citation_claim_scope(citation):
+                counts[status] += 1
+    return counts
+
+
+def evidence_report(
+    events: list[dict[str, Any]],
+    sources: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """Claim-level evidence metrics for Phase 5.
+
+    ``important_claims_assessed`` means every core claim has at least one
+    assessed citation outcome (support, partial support, contradiction, or a
+    documented inability to assess). It is an evidence-coverage metric, not a
+    statement that every claim is true or fully reviewed.
+    """
+    citations_total = 0
+    citations_assessed = 0
+    unresolved: dict[str, list[str]] = {}
+    fully_covered: list[str] = []
+    outcomes_by_claim: dict[str, Counter] = {
+        claim: Counter() for claim in IMPORTANT_CLAIMS
+    }
+
+    for event in events:
+        slug = str(event.get("slug", "?"))
+        required = list(IMPORTANT_CLAIMS)
+        if event.get("context"):
+            required.append("context")
+        assessed_claims: set[str] = set()
+        for citation in event.get("citations") or []:
+            if not isinstance(citation, dict):
+                continue
+            citations_total += 1
+            status = citation.get("claim_status") or "unset"
+            if status in ASSESSED_CLAIM_STATUSES:
+                citations_assessed += 1
+            for claim in _citation_claim_scope(citation):
+                if claim in outcomes_by_claim:
+                    outcomes_by_claim[claim][status] += 1
+                if status in ASSESSED_CLAIM_STATUSES:
+                    assessed_claims.add(claim)
+        missing = [claim for claim in required if claim not in assessed_claims]
+        if missing:
+            unresolved[slug] = missing
+        else:
+            fully_covered.append(slug)
+
+    source_counts = Counter(
+        source.get("verification", "pending")
+        for source in sources or []
+        if isinstance(source, dict)
+    )
+    claim_counts = _claim_assessment_counts(events)
+    return {
+        "sources_discovered": source_counts.get("discovered", 0),
+        "sources_metadata_verified": source_counts.get("metadata_verified", 0),
+        "sources_content_accessed": source_counts.get("content_accessed", 0),
+        "sources_unverifiable": source_counts.get("unverifiable", 0),
+        "citations_total": citations_total,
+        "citations_assessed": citations_assessed,
+        "claims_referenced": claim_counts.get("referenced", 0),
+        "claims_accessed": claim_counts.get("accessed", 0),
+        "claims_supported": claim_counts.get("supports", 0),
+        "claims_partial": claim_counts.get("partial", 0),
+        "claims_contradicted": claim_counts.get("contradicts", 0),
+        "claims_cannot_assess": claim_counts.get("cannot_assess", 0),
+        "claims_unset": claim_counts.get("unset", 0),
+        "claim_outcomes": {
+            claim: dict(counter) for claim, counter in outcomes_by_claim.items()
+        },
+        "events_important_claims_assessed": sorted(fully_covered),
+        "events_important_claims_assessed_count": len(fully_covered),
+        "events_unresolved_evidence_gaps": dict(sorted(unresolved.items())),
+        "events_unresolved_evidence_gaps_count": len(unresolved),
+    }
+
+
 def review_report(
     events: list[dict[str, Any]],
     rows: list[dict[str, str]],
@@ -238,6 +335,8 @@ def review_report(
         report["uncited_sources"] = sorted(
             s.get("id", "?") for s in sources if s.get("id") not in cited
         )
+
+    report["evidence"] = evidence_report(events, sources)
 
     # Remaining work, grouped by problem type.
     remaining: dict[str, list[str]] = {}

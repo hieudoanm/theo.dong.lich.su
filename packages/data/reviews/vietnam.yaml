@@ -1051,13 +1051,16 @@ reviews:
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
+    date: corrected
     identity: confirmed
+    type: corrected
     sources: referenced
-  notes: ''
-  questions: []
+  notes: 'Fixed literal &nbsp entity in title/summary; retitled to the Tây Đô construction event. Corrected year 150 -> 1397 (approximate) and moved era bac-thuoc -> ho-thuoc-minh; type disaster -> administrative_change.'
+  questions:
+  - 'Exact start date of Tây Đô construction (commonly 1397) needs a primary/academic source before promotion to established.'
 - slug: vn-khoi-nghia-chu-dat-156
   status: not_reviewed
   reviewer: ''
