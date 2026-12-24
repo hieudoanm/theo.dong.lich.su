@@ -1,194 +1,242 @@
 schema_version: 1
 reviews:
 - slug: vn-van-lang-2879
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: summary rewritten to mark 2879 BCE as traditional; modern scholarship suggests 7th–6th c. BCE."
   questions: []
 - slug: vn-dong-son-culture-700
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range -700→100 applied."
   questions: []
 - slug: vn-au-lac-257
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 4
   assessments:
     identity: confirmed
+    date: corrected
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: month dropped; calendar→traditional; summary notes modern 208–179 BCE preference; duplicate vn-an-duong-vuong-...-207 removed."
   questions: []
 - slug: vn-co-loa-citadel-257
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 4
   assessments:
     identity: confirmed
+    date: corrected
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
-  questions: []
-- slug: vn-han-conquest-111
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range III–I c. BCE; attribution to An Dương Vương marked traditional."
   questions: []
 - slug: vn-hai-ba-trung-40
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary enriched; 40 AD attested in Hậu Hán thư."
   questions: []
 - slug: vn-ma-vien-43
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: title/summary sharpened; Mã Viện campaign 43 AD well attested."
   questions: []
 - slug: vn-luy-lau-192
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
-    content: rewritten
-    date: precision_reduced
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: disputed_documented
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: 192 is conventional; earliest notice is Khang Thái (3rd c.) via Hậu Hán thư."
   questions: []
 - slug: vn-lady-trieu-248
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: status→traditional: revolt attested 248 in Wu records; protagonist only in later tradition; month dropped."
   questions: []
 - slug: vn-ly-nam-de-544
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
     identity: confirmed
+    date: precision_reduced
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
-  questions: []
-- slug: vn-ly-bon-emperor-544
-  status: content_reviewed
-  reviewer: devin-phase3
-  reviewed_at: '2026-12-24'
-  batch: 3
-  assessments:
-    identity: confirmed
-    content: rewritten
-    type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: kept as canonical Vạn Xuân founding record; duplicate vn-ly-bon-emperor-544 removed; summary notes uprising from 541/542."
   questions: []
 - slug: vn-trieu-quang-phuc-548
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
-    type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary rewritten; tags politics+war."
   questions: []
 - slug: vn-khuc-thua-du-905
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: Đường recognition 907 appended."
   questions: []
 - slug: vn-ngo-quyen-938
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: verified; Nam Hán/Bạch Đằng context noted."
   questions: []
 - slug: vn-dai-co-viet-968
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
-    content: rewritten
+    date: corrected
+    content: confirmed
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: month 12 dropped — ĐVSKTT records year only; precision→year; ĐVSKTT BK1 cited."
   questions: []
 - slug: vn-hoa-lu-capital-968
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: precision→year per ĐVSKTT BK1."
   questions: []
 - slug: vn-le-hoan-980
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
+    date: precision_reduced
     content: rewritten
-    type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: retitled; type→dynastic_transition; lunar year 980; succession context added."
   questions: []
 - slug: vn-ly-cong-uan-1009
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: precision→year lunar; ĐVSKTT BK1/BK2 cited."
   questions: []
 - slug: vn-thang-long-1010
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; lunar month 7/1010."
   questions: []
 - slug: vn-one-pillar-pagoda-1049
   status: not_reviewed
@@ -200,15 +248,17 @@ reviews:
   questions: []
 - slug: vn-ly-thanh-tong-1054
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; Đại Việt naming + lunar month 10/1054."
   questions: []
 - slug: vn-temple-of-literature-1070
   status: not_reviewed
@@ -219,32 +269,46 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-nhu-nguyet-1077
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; Việt–Tống outcome discrepancy documented."
   questions: []
 - slug: vn-nam-quoc-son-ha-1077
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-c-early-independent: status→traditional; attribution/context only in later texts; retitled."
   questions: []
 - slug: vn-tran-thai-tong-1225
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: day-precision lunar date (12/12 Ất Dậu); overlap with vn-tran-dynasty-1226 noted."
   questions: []
 - slug: vn-tran-dynasty-1226
   status: content_reviewed
@@ -259,96 +323,144 @@ reviews:
   notes: phase-3 batch correction
   questions: []
 - slug: vn-bach-dang-1288
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar day-precision date (8/3 Mậu Tý); summary enriched."
   questions: []
 - slug: vn-ho-quy-ly-1400
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 2/1400; summary rewritten."
   questions: []
 - slug: vn-ming-occupation-1407
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 7/1407 (đô hộ establishment); Hồ defeat month 6."
   questions: []
 - slug: vn-lam-son-1418
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 1/1418; Bình Định vương detail."
   questions: []
 - slug: vn-nguyen-trai-1427
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: re-identified: Bình Ngô sách offering 1426 (not 1427 đại cáo — that is vn-binh-ngo-dai-cao-1428); certainty approximate."
+  questions: [The 1426 Lỗi Giang episode rests on later biographical compilations; ĐVSKTT/Lam Sơn thực lục silent.]
+- slug: vn-chi-lang-1427
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
     content: rewritten
     type: corrected
-    identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
-- slug: vn-chi-lang-1427
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: retitled 'Trận Chi Lăng – Xương Giang'; type→military_campaign; lunar 9–10/1427."
   questions: []
 - slug: vn-binh-ngo-dai-cao-1428
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 4/1428; proclamation context added."
   questions: []
 - slug: vn-le-thanh-tong-1460
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
-    content: rewritten
+    date: consistent
+    content: confirmed
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: verified; Thiên Hưng coda appended."
   questions: []
 - slug: vn-hong-duc-code-1483
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: 1483 promulgation mainstream; 1477/start-1428 minority documented in status_note."
   questions: []
 - slug: vn-mac-dynasty-1527
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: type→dynastic_transition; lunar month 6/1527; 'ngụy Mạc' framing noted; duplicate vn-dai-viet-bi-phan-liet-1527 removed."
   questions: []
 - slug: vn-nguyen-lords-1558
   status: not_reviewed
@@ -360,15 +472,17 @@ reviews:
   questions: []
 - slug: vn-trinh-nguyen-war-1627
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten with documented first-strike dispute."
   questions: []
 - slug: vn-gia-dinh-1698
   status: content_reviewed
@@ -382,51 +496,74 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-tay-son-uprising-1771
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; lunar month 2/1771."
   questions: []
 - slug: vn-tay-son-phu-xuan-1776
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: date 1776→1786 (Phú Xuân fell to Tây Sơn in the 1786 campaign; Trịnh took it 1775); retitled; slug retained."
   questions: []
 - slug: vn-quang-trung-1788
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; lunar day 25/11 Mậu Thân."
   questions: []
 - slug: vn-dong-da-1789
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: retitled 'Trận Ngọc Hồi – Đống Đa'; lunar day 5/1 Kỷ Dậu."
   questions: []
 - slug: vn-gia-long-unify-1802
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: null
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten — removed erroneous Rạch Gầm–Xoài Mút attribution; lunar month 5/1802."
   questions: []
 - slug: vn-hue-citadel-1804
   status: content_reviewed
@@ -983,51 +1120,83 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 4
   assessments:
-    content: rewritten
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: summary corrected: Soi Nhụ located in Quảng Ninh (Hạ Long/Bái Tử Long), not Mộc Châu."
   questions: []
 - slug: vn-van-hoa-nguom-23000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: summary expanded with type-site detail; dating under re-evaluation."
   questions: []
 - slug: vn-van-hoa-son-vi-20000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: site count corrected in summary; dating spread documented."
   questions: []
 - slug: vn-van-hoa-hoa-binh-12000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: converted to range ~16000–5500 BCE (18000–7500 BP)."
   questions: []
 - slug: vn-van-hoa-bac-son-10000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: verified; optional range noted."
   questions: []
 - slug: vn-van-hoa-quynh-van-8000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: date corrected -8000 → range 4000–1500 BCE (~6000–3500 BP)."
   questions: []
 - slug: vn-van-hoa-cai-beo-7000
   status: content_reviewed
@@ -1035,51 +1204,83 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 4
   assessments:
-    content: rewritten
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: summary corrected (Cát Bà/Cát Hải) and range date applied."
   questions: []
 - slug: vn-van-hoa-da-but-6000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range 5000–2000 BCE; type site Vĩnh Lộc named."
   questions: []
 - slug: vn-van-hoa-ha-long-3000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: verified."
   questions: []
 - slug: vn-van-hoa-phung-nguyen-2000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: verified."
   questions: []
 - slug: vn-van-hoa-dong-dau-1500
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range 1500–1000 BCE applied."
   questions: []
 - slug: vn-van-hoa-go-mun-1000
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 4
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: verified."
   questions: []
 - slug: vn-chien-tranh-tan-viet-218
   status: content_reviewed
@@ -1087,78 +1288,84 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
-- slug: vn-an-duong-vuong-thon-tinh-van-lang-thanh-lap-quoc-gia-au-207
-  status: content_reviewed
-  reviewer: devin-cli
-  reviewed_at: '2026-12-24'
-  batch: 3
-  assessments:
+    date: corrected
     content: rewritten
-    identity: confirmed
-    sources: referenced
     type: confirmed
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: anachronism fixed: Qin campaign ~214 BCE under Ren Xiao, not a 218 BCE 'Triệu Đà war'; retitled."
   questions: []
 - slug: vn-trieu-da-xam-luoc-nuoc-au-lac-sap-nhap-vao-quoc-gia-nam-179
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
     identity: confirmed
+    date: precision_reduced
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: month dropped; 'bắt vua' softened to defeat/annex."
   questions: []
 - slug: vn-chien-tranh-han-nam-viet-111
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: kept as canonical 111 BC record; duplicate vn-han-conquest-111 removed; year precision."
   questions: []
 - slug: vn-to-ruong-moi-mau-nop-100-thang-thoc-100
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
+    identity: questionable
+    date: corrected
     content: rewritten
-    identity: confirmed
-    sources: referenced
-  notes: ''
-  questions:
-  - year 100 CE looks like an ordering artifact; needs source check
+    type: corrected
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: corrupt 'year 100' record; reassigned to Trần (~1242) per research, status uncertain pending verification."
+  questions: [Verify the 100-thăng/mẫu rate against Trần-era sources before promoting.]
 - slug: vn-ky-binh-co-hon-2-000-chien-ma-tuong-binh-co-hon-100-tho-100
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions: []
-- slug: vn-tuong-nha-tong-bat-hon-100-nguoi-lam-loan-tra-lai-cho-d-100
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
-    content: rewritten
-    identity: confirmed
-    sources: referenced
-  notes: ''
-  questions:
-  - year 100 CE looks like an ordering artifact; needs source check
+    identity: questionable
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: corrupt 'year 100 Bắc thuộc' record; content indicates Đinh era (~968); moved era→ngo-dinh-le, uncertain."
+  questions: ["Locate the ĐVSKTT Đinh-kỷ passage for the 2,000 warhorses / 100 elephants claim."]
+- slug: vn-tuong-nha-tong-bat-hon-100-nguoi-lam-loan-tra-lai-cho-d-100
+  status: partially_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: questionable
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: corrupt 'year 100 Bắc thuộc' record; content indicates Đại Cồ Việt era (~968); moved era→ngo-dinh-le, uncertain."
+  questions: [Verify the Song-general repatriation claim in ĐVSKTT.]
 - slug: vn-cac-thanh-luy-thanh-nha-ho-la-lon-nhat-co-chu-vi-tren-3-150
   status: content_reviewed
   reviewer: devin-cli
@@ -1174,198 +1381,299 @@ reviews:
   questions:
   - 'Exact start date of Tây Đô construction (commonly 1397) needs a primary/academic source before promotion to established.'
 - slug: vn-khoi-nghia-chu-dat-156
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: year 156→157 per Chinese annals."
   questions: []
 - slug: vn-khoi-nghia-luong-long-178
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
     identity: confirmed
+    date: consistent
     content: rewritten
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary corrected per Hậu Hán thư/Lương thư; Chu Tuấn suppression, Lương Long killed 181."
   questions: []
 - slug: vn-khu-lien-khoi-nghia-tach-quan-nhat-nam-thanh-lap-quoc-g-192
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: month dropped (annalistic year only); summary rewritten; 'Khu Liên' name debated."
   questions: []
 - slug: vn-thu-su-giao-chau-dan-hoa-chi-danh-lam-ap-cuop-chau-bau-436
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: summary rewritten with actors/routes; type→military_campaign."
   questions: []
 - slug: vn-khoi-nghia-ly-truong-nhan-468
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary rewritten; Tống recognition noted."
   questions: []
 - slug: vn-tieu-dien-phe-truat-tieu-bao-dung-thanh-lap-nha-luong-502
   status: content_reviewed
-  reviewer: devin-phase3
+  reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
     identity: confirmed
-    content: rewritten
+    date: consistent
+    content: confirmed
     type: confirmed
-    sources: referenced
-  notes: phase-3 batch correction
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: researched; marginal VN relevance noted — retained as succession context."
   questions: []
 - slug: vn-khoi-nghia-ly-bi-542
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary rewritten; conflation with Triệu Quang Phục war noted."
   questions: []
 - slug: vn-chien-tranh-tuy-van-xuan-602
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: retitled 'Tùy diệt Vạn Xuân'; Lưu Phương campaign 602–603."
   questions: []
 - slug: vn-duong-kien-tiep-tuc-thuc-quan-xuong-phia-nam-tien-hanh-605
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: retitled; Sui attack on Lâm Ấp 605; type→military_campaign."
   questions: []
 - slug: vn-van-hoa-oc-eo-630
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range 1–700 CE applied."
   questions: []
 - slug: vn-giao-chau-duoc-doi-thanh-an-nam-do-ho-phu-679
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary names An Nam đô hộ phủ (679) per Đường thư."
+  questions: []
 - slug: vn-khoi-nghia-ly-tu-tien-687
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary corrected: Lưu Diên Hựu killed by Đinh Kiến."
   questions: []
 - slug: vn-khoi-nghia-mai-hac-de-713
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: year 713→722 (Cựu Đường thư/Đại Việt sử); slug retains 713 — flagged."
+  questions: [Confirm 722 vs minority 713 dating in a dedicated study.]
 - slug: vn-duong-tu-huc-bat-ngo-tap-kich-mai-thuc-loan-va-dan-ap-p-723
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: retitled; year 723→722; type→military_campaign."
+  questions: []
 - slug: vn-khoi-nghia-phung-hung-776
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: year 776→791; status→traditional (Chinese sources credit Đỗ Anh Hàn)."
+  questions: []
 - slug: vn-quan-duong-tai-chiem-an-nam-vao-nam-791-791
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary rewritten: end of Dương Chí Trinh autonomy + siege of Tống Bình."
+  questions: []
 - slug: vn-cac-nam-803-va-809-quan-cham-pa-tien-hanh-cuop-pha-vung-803
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 3
+  batch: 4
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-a-ancient-vietnam: range 803–809; summary names Hoàn Vương/Trương Chu per Tân Đường thư."
   questions: []
 - slug: vn-duong-thanh-danh-chiem-tong-binh-va-giet-chet-quan-do-h-820
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: retitled 'Khởi nghĩa Dương Thanh'; year 820→819 (uprising), death disputed 820/828."
+  questions: []
 - slug: vn-an-nam-duoc-doi-ten-thanh-tinh-hai-quan-866
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 3
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: summary names Tĩnh Hải quân (866); type→political_change."
+  questions: []
 - slug: vn-ngo-quyen-xung-vuong-kinh-do-co-loa-939
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-b-chinese-domination: verified; no changes needed."
   questions: []
 - slug: vn-loan-12-su-quan-944
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: disputed_documented
+    content: confirmed
+    type: corrected
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: type→political_change; status→traditional; ĐVSKTT dates the 12-warlord configuration ~966–968."
+  questions: []
 - slug: vn-ngo-xuong-van-lat-do-duong-tam-kha-tro-thanh-nam-tan-vu-950
   status: content_reviewed
   reviewer: devin-cli
@@ -1409,34 +1717,47 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-dat-nuoc-tro-lai-binh-yen-thong-nhat-967
+  status: partially_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-b-chinese-domination: status→uncertain; overlaps Đại Cồ Việt founding 968."
+  questions: [Decide whether this transitional record adds value vs vn-dai-co-viet-968.]
+- slug: vn-nha-dinh-ket-thuc-truyen-duoc-den-doi-thu-hai-tri-vi-12-968
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: retitled as dynasty-span record; range 968–980 lunar."
   questions: []
-- slug: vn-nha-dinh-ket-thuc-truyen-duoc-den-doi-thu-hai-tri-vi-12-968
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-dinh-bo-linh-cho-duc-thai-binh-hung-bao-dong-tien-dau-t-970
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; dating conventional (era-name inference)."
+  questions: []
 - slug: vn-dinh-tien-hoang-sai-su-sang-giao-hao-voi-tong-thai-to-970
   status: needs_source
   reviewer: ''
@@ -1482,14 +1803,19 @@ reviews:
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-dinh-bo-linh-cung-con-trai-bi-sat-hai-979
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; lunar month 10/979."
+  questions: []
 - slug: vn-ham-doi-chiem-thanh-hon-nghin-chiec-do-vua-parameshvara-979
   status: content_reviewed
   reviewer: devin-cli
@@ -1502,12 +1828,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-dinh-lien-qua-tuc-gian-nen-giet-chet-hang-lang-vao-mua-979
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; motive flagged as chronicler's gloss."
   questions: []
 - slug: vn-le-hoan-len-ngoi-vua-thanh-lap-nha-tien-le-980
   status: needs_source
@@ -1519,24 +1851,18 @@ reviews:
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-chien-tranh-tong-viet-981
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments:
-    content: rewritten
-  notes: ''
-  questions: []
-- slug: vn-quan-tong-nhan-co-hoi-dem-quan-sang-muon-cuop-nuoc-981
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: year precision, lunar; duplicate vn-quan-tong-nhan-...-981 removed."
   questions: []
 - slug: vn-vua-le-dai-hanh-than-hanh-di-chinh-phat-chiem-thanh-982
   status: needs_source
@@ -1606,14 +1932,19 @@ reviews:
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-sang-nam-1005-le-hoan-mat-cac-con-tranh-ngoi-trong-nuoc-1005
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: retitled; lunar month 3/1005; succession detail expanded."
+  questions: []
 - slug: vn-le-hoan-sau-24-nam-tri-vi-cung-qua-doi-tai-truong-xuan-1005
   status: content_reviewed
   reviewer: devin-cli
@@ -1626,14 +1957,19 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-le-long-dinh-giet-anh-la-trung-tong-gianh-duoc-ngoi-vua-1006
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: corrected
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: retitled; type→dynastic_transition; lunar year-end 1005."
+  questions: []
 - slug: vn-le-ngoa-trieu-sai-su-dem-bieu-nha-tong-con-te-nguu-thua-1009
   status: needs_source
   reviewer: ''
@@ -1742,12 +2078,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-tranh-viet-chiem-dai-viet-chiem-duoc-3-chau-cua-c-1069
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: retitled with correct 3 châu names (Địa Lý, Ma Linh, Bố Chính — 'châu Của' was an error); lunar year."
   questions: []
 - slug: vn-vua-ly-thanh-tong-than-chinh-danh-cham-pa-tuong-ly-thuo-1069
   status: content_reviewed
@@ -1761,34 +2103,33 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-tranh-tong-viet-1075
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments:
-    content: rewritten
-  notes: ''
-  questions: []
-- slug: vn-su-kien-noi-bat-nhat-dien-ra-tren-dat-quang-tay-vao-cuo-1075
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
+    date: disputed_documented
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: range 1075–1077 lunar; Song-side vs Việt-side dating difference documented."
+  questions: [Reconcile lunar-year boundary between vn-chien-tranh-tong-viet-1075 and vn-sang-dau-nam-1076 in a dedicated chronology note.]
 - slug: vn-khoa-thi-dau-tien-duoc-mo-vao-nam-1075-va-trang-nguyen-1075
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; 'trạng nguyên đầu tiên' marked traditional."
+  questions: []
 - slug: vn-ngay-khi-nha-tong-dang-tap-ket-luc-luong-o-ung-chau-chu-1075
   status: content_reviewed
   reviewer: devin-cli
@@ -1801,30 +2142,47 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: disputed_documented
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: kept as canonical Ung Châu fall record with Song-side lunar dating; duplicate vn-su-kien-noi-bat-nhat-1075 removed."
   questions: []
 - slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; year precision."
   questions: []
 - slug: vn-ly-nhan-tong-ra-lenh-dap-de-song-nhu-nguyet-dai-67-380-1077
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary names sông Như Nguyệt/Cầu; Việt sử lược basis."
+  questions: []
 - slug: vn-quach-quy-chap-nhan-cho-dai-viet-giang-hoa-va-rut-quan-1077
   status: content_reviewed
   reviewer: devin-cli
@@ -1837,23 +2195,32 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-ho-tan-cong-vijaya-va-mien-trung-cham-pa-1080
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-c-early-independent: retitled; status→uncertain (Champa–Khmer event, indirect VN relevance)."
   questions: []
 - slug: vn-ban-hanh-hoi-dien-quy-dinh-cac-phep-tac-chinh-tri-1097
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-c-early-independent: summary rewritten; lunar month 1/1097; ĐVSKTT+CMCB cited."
   questions: []
 - slug: vn-ly-than-tong-qua-doi-khi-moi-23-tuoi-tri-vi-duoc-10-nam-1138
   status: needs_source
@@ -2040,12 +2407,15 @@ reviews:
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): calendar→lunar year; standard campaign dates retained."
   questions: []
 - slug: vn-doi-thanh-dai-an-phu-su-sau-lai-doi-thanh-kinh-su-dai-d-1265
   status: content_reviewed
@@ -2070,15 +2440,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-hoi-nghi-binh-than-trieu-hop-vuong-hau-tram-quan-1282
-  status: date_reviewed
+  status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): calendar→lunar month 10/1282; summary already adequate."
   questions: []
 - slug: vn-chiem-thanh-cu-bo-ba-ma-cac-sang-dang-voi-trang-1282
   status: content_reviewed
@@ -2100,20 +2473,32 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-hoi-nghi-dien-hong-trieu-hop-bo-lao-ca-nuoc-1284
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): calendar→lunar year 1284."
   questions: []
 - slug: vn-chien-tranh-nguyen-mong-dai-viet-lan-2-1285
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): calendar→lunar year; 1285 campaign span noted."
   questions: []
 - slug: vn-toa-do-dem-50-van-quan-tu-van-nam-qua-nuoc-lao-qua-tuc-1285
   status: content_reviewed
@@ -2127,12 +2512,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-tranh-nguyen-mong-dai-viet-lan-3-1287
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): range 1287–1288 lunar; overlaps vn-bach-dang-1288 (campaign vs battle) — both retained."
   questions: []
 - slug: vn-nha-tham-hiem-nguoi-venezia-marco-polo-da-ghe-tham-cham-1288
   status: content_reviewed
@@ -2598,22 +2989,30 @@ reviews:
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 coordinator spot-check (agent-d gap): calendar→lunar year; agent-D table assessment adopted (incursion lunar 4/1406, end lunar 6/1407)."
   questions: []
 - slug: vn-tran-ngoi-xung-gian-dinh-de-lap-nen-nha-hau-tran-1407
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 10/1407 approximate; Hậu Trần span added."
+  questions: []
 - slug: vn-nha-minh-thon-tinh-dai-ngu-dat-lam-quan-giao-chi-trung-1407
   status: not_reviewed
   reviewer: ''
@@ -2645,14 +3044,19 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-nha-hau-tran-bi-nha-minh-danh-bai-1413
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; collapse chronology corrected."
+  questions: []
 - slug: vn-le-loi-thanh-lap-quoc-gia-dai-viet-dat-kinh-do-tai-dong-1428
   status: needs_source
   reviewer: ''
@@ -2681,12 +3085,18 @@ reviews:
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-vu-an-le-chi-vien-1442
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: partial exoneration under Lê Thánh Tông noted."
   questions: []
 - slug: vn-vua-chiem-thanh-la-ma-ha-bi-cai-lai-danh-cuop-chau-hoa-1444
   status: content_reviewed
@@ -2722,14 +3132,19 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chinh-bien-thien-hung-le-thanh-tong-len-ngoi-1459
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; lunar dating."
+  questions: []
 - slug: vn-chiem-thanh-vuot-bien-cuop-pha-quay-nhieu-chau-hoa-1469
   status: content_reviewed
   reviewer: devin-cli
@@ -2750,20 +3165,32 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-tranh-viet-chiem-mien-bac-chiem-thanh-sap-nhap-va-1471
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: verified at identity/chronology level; details flagged for future source work."
   questions: []
 - slug: vn-chien-tranh-dai-viet-lan-xang-1478
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: year 1478→1479 (Kỷ Hợi); duration 1480–1484 noted."
   questions: []
 - slug: vn-le-thanh-tong-tiep-tuc-mo-chien-dich-tien-danh-ai-lao-h-1479
   status: content_reviewed
@@ -2811,24 +3238,19 @@ reviews:
   notes: ''
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
-- slug: vn-dai-viet-bi-phan-liet-1527
+- slug: vn-chien-tranh-le-mac-1533
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
-- slug: vn-chien-tranh-le-mac-1533
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: month dropped; Lê–Mạc war framing; lunar year."
   questions: []
 - slug: vn-nguyen-kim-lap-le-ninh-lam-vua-tai-lap-nha-le-dong-do-t-1533
   status: content_reviewed
@@ -3247,30 +3669,33 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-nguyen-anh-duoc-tuong-do-thanh-nhan-nhon-don-va-lap-lam-1778
-  status: needs_source
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments:
-    content: rewritten
-  notes: ''
-  questions:
-  - summary is biography/geography/title-only; needs event-specific rewrite with sources
-- slug: vn-nguyen-anh-xung-vuong-1780
-  status: disputed
+  status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 1
+  batch: 4
   assessments:
     identity: confirmed
-    date: disputed_documented
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; 'Nhiếp quốc chính' title; lunar dating."
+  questions: []
+- slug: vn-nguyen-anh-xung-vuong-1780
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
     content: confirmed
     type: confirmed
-    sources: referenced
-    historical_status: consistent
-  notes: year disputed 1777 vs 1780; preserved, not resolved
-  questions:
-  - confirm accession year against primary sources
+    sources: accessed
+    historical_status: corrected
+  notes: "phase-7 agent-d-later-medieval: status→established: Đại Nam thực lục supports mùng 1/1 Canh Tý (1780); alternative 1777–78 readings documented."
+  questions: []
 - slug: vn-andre-ton-thu-ngay-1-7-1784-noi-co-tu-10-000-den-12-000-1784
   status: content_reviewed
   reviewer: devin-cli
@@ -3283,23 +3708,32 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-nguyen-hue-pha-tan-quan-xiem-tai-rach-gam-xoai-mut-1785
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: lunar month 1/1785 (đêm 19–20)."
   questions: []
 - slug: vn-nho-viet-nam-vao-cuoi-the-ky-18-1786
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; lunar month 5/1786."
   questions: []
 - slug: vn-vua-le-hien-tong-qua-doi-tho-70-tuoi-1786
   status: needs_source
@@ -3378,12 +3812,15 @@ reviews:
   status: content_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
-  batch: 2
+  batch: 4
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: retitled; lunar day 5/1/1789 (=30/1 Gregorian)."
   questions: []
 - slug: vn-vua-le-chieu-thong-cau-vien-nha-thanh-nham-gianh-lai-qu-1789
   status: content_reviewed
@@ -3408,12 +3845,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-nguyen-hue-qua-doi-con-trai-nguyen-quang-toan-len-ngoi-1792
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 2
-  assessments: {}
-  notes: ''
+  status: content_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 4
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: accessed
+    historical_status: consistent
+  notes: "phase-7 agent-d-later-medieval: summary rewritten; lunar 29/7 Nhâm Tý (=16/9/1792)."
   questions: []
 - slug: vn-mat-dot-ngot-nam-1792-con-la-quang-toan-noi-ngoi-1792
   status: not_reviewed

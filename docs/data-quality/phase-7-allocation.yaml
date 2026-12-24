@@ -1,0 +1,2267 @@
+phase: 7
+title: Historical Evidence Verification — Earlier Vietnamese History
+generated: '2026-12-24'
+target: approximately 60-100 events (112 allocated; evidence quality over quota)
+agents:
+  ancient-vietnam:
+    scope: prehistoric cultures, Văn Lang, Hùng Kings, Âu Lạc, Cổ Loa, Triệu Đà/Nam Việt, early neighbouring-state relations
+    count: 21
+  chinese-domination:
+    scope: Chinese domination periods, Trưng Sisters, Bà Triệu, Lý Bí/Vạn Xuân, Triệu Việt Vương, Phùng Hưng, other uprisings, Ngô Quyền transition
+    count: 34
+  early-independent:
+    scope: Ngô, Đinh, early Lê, Lý dynasties — succession, consolidation, Đại Cồ Việt→Đại Việt, major campaigns
+    count: 25
+  later-medieval:
+    scope: later Trần, Hồ, Ming occupation/Lam Sơn, Lê sơ, Mạc, Lê–Trịnh, Nguyễn lords, Tây Sơn, transition to Nguyễn
+    count: 36
+events:
+- slug: vn-van-lang-2879
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-dong-son-culture-700
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-au-lac-257
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-co-loa-citadel-257
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-han-conquest-111
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-hai-ba-trung-40
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-ma-vien-43
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-luy-lau-192
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-lady-trieu-248
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-ly-nam-de-544
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-ly-bon-emperor-544
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-trieu-quang-phuc-548
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khuc-thua-du-905
+  agent: chinese-domination
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-ngo-quyen-938
+  agent: chinese-domination
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-dai-co-viet-968
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-hoa-lu-capital-968
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-le-hoan-980
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-ly-cong-uan-1009
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-thang-long-1010
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-one-pillar-pagoda-1049
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ly-thanh-tong-1054
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-temple-of-literature-1070
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nhu-nguyet-1077
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-nam-quoc-son-ha-1077
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-tran-thai-tong-1225
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-tran-dynasty-1226
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bach-dang-1288
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-ho-quy-ly-1400
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-ming-occupation-1407
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-lam-son-1418
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-nguyen-trai-1427
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-chi-lang-1427
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-binh-ngo-dai-cao-1428
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-le-thanh-tong-1460
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-hong-duc-code-1483
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-mac-dynasty-1527
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-nguyen-lords-1558
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trinh-nguyen-war-1627
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-gia-dinh-1698
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tay-son-uprising-1771
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-tay-son-phu-xuan-1776
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-quang-trung-1788
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-dong-da-1789
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-gia-long-unify-1802
+  agent: later-medieval
+  period: nha-nguyen-doc-lap
+  status: allocated
+- slug: vn-hue-citadel-1804
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-nam-name-1804
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-gia-long-code-1815
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-da-nang-attack-1858
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-treaty-saigon-1862
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cochinchina-1867
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hanoi-citadel-1882
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-protectorate-1883
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-can-vuong-1885
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-duy-tan-hoi-1904
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phan-chau-trinh-1906
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-chi-minh-1911
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-communist-party-1930
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nghe-tinh-soviets-1930
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-minh-1941
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-japanese-coup-1945
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-august-revolution-1945
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-independence-declaration-1945
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-national-assembly-1946
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-first-indochina-war-1946
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-dien-bien-phu-1954
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-geneva-accords-1954
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-hanoi-liberated-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vietnam-war-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-chi-minh-trail-1959
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-nlf-founded-1960
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-agent-orange-1961
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-gulf-of-tonkin-1964
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-rolling-thunder-1965
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-tet-offensive-1968
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-khe-sanh-1968
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-my-lai-1968
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-paris-accords-1973
+  agent: null
+  period: khang-chien
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-fall-of-saigon-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-reunification-1976
+  agent: null
+  period: thong-nhat-doi-moi
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-cambodia-invasion-1978
+  agent: null
+  period: thong-nhat-doi-moi
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-boat-people-1978
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-doi-moi-1986
+  agent: null
+  period: thong-nhat-doi-moi
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-us-embargo-lifted-1994
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-asean-1995
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-internet-vietnam-1997
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-wto-2007
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vinfast-2017
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-u23-asian-cup-2018
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-covid-vaccination-2021
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-seagames-31-2022
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-van-hoa-soi-nhu-25000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-nguom-23000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-son-vi-20000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-hoa-binh-12000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-bac-son-10000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-quynh-van-8000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-cai-beo-7000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-da-but-6000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-ha-long-3000
+  agent: ancient-vietnam
+  period: tien-su
+  status: allocated
+- slug: vn-van-hoa-phung-nguyen-2000
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-van-hoa-dong-dau-1500
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-van-hoa-go-mun-1000
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-chien-tranh-tan-viet-218
+  agent: ancient-vietnam
+  period: van-lang-au-lac
+  status: allocated
+- slug: vn-an-duong-vuong-thon-tinh-van-lang-thanh-lap-quoc-gia-au-207
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-trieu-da-xam-luoc-nuoc-au-lac-sap-nhap-vao-quoc-gia-nam-179
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-chien-tranh-han-nam-viet-111
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-to-ruong-moi-mau-nop-100-thang-thoc-100
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-ky-binh-co-hon-2-000-chien-ma-tuong-binh-co-hon-100-tho-100
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-tuong-nha-tong-bat-hon-100-nguoi-lam-loan-tra-lai-cho-d-100
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-cac-thanh-luy-thanh-nha-ho-la-lon-nhat-co-chu-vi-tren-3-150
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-chu-dat-156
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-luong-long-178
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khu-lien-khoi-nghia-tach-quan-nhat-nam-thanh-lap-quoc-g-192
+  agent: ancient-vietnam
+  period: bac-thuoc
+  status: allocated
+- slug: vn-thu-su-giao-chau-dan-hoa-chi-danh-lam-ap-cuop-chau-bau-436
+  agent: ancient-vietnam
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-ly-truong-nhan-468
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-tieu-dien-phe-truat-tieu-bao-dung-thanh-lap-nha-luong-502
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-ly-bi-542
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-chien-tranh-tuy-van-xuan-602
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-duong-kien-tiep-tuc-thuc-quan-xuong-phia-nam-tien-hanh-605
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-van-hoa-oc-eo-630
+  agent: ancient-vietnam
+  period: bac-thuoc
+  status: allocated
+- slug: vn-giao-chau-duoc-doi-thanh-an-nam-do-ho-phu-679
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-ly-tu-tien-687
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-mai-hac-de-713
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-duong-tu-huc-bat-ngo-tap-kich-mai-thuc-loan-va-dan-ap-p-723
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-khoi-nghia-phung-hung-776
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-quan-duong-tai-chiem-an-nam-vao-nam-791-791
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-cac-nam-803-va-809-quan-cham-pa-tien-hanh-cuop-pha-vung-803
+  agent: ancient-vietnam
+  period: bac-thuoc
+  status: allocated
+- slug: vn-duong-thanh-danh-chiem-tong-binh-va-giet-chet-quan-do-h-820
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-an-nam-duoc-doi-ten-thanh-tinh-hai-quan-866
+  agent: chinese-domination
+  period: bac-thuoc
+  status: allocated
+- slug: vn-ngo-quyen-xung-vuong-kinh-do-co-loa-939
+  agent: chinese-domination
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-loan-12-su-quan-944
+  agent: chinese-domination
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-ngo-xuong-van-lat-do-duong-tam-kha-tro-thanh-nam-tan-vu-950
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguoi-khmer-lan-dau-tan-cong-cham-pa-tai-vung-kauthara-950
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ngo-xuong-ngap-chet-954
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ngo-xuong-van-chet-con-ngo-xuong-ngap-la-ngo-xuong-xi-n-965
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dat-nuoc-tro-lai-binh-yen-thong-nhat-967
+  agent: chinese-domination
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-nha-dinh-ket-thuc-truyen-duoc-den-doi-thu-hai-tri-vi-12-968
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-dinh-bo-linh-cho-duc-thai-binh-hung-bao-dong-tien-dau-t-970
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-dinh-tien-hoang-sai-su-sang-giao-hao-voi-tong-thai-to-970
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sang-nam-972-tien-hoang-lai-sai-con-ca-dinh-lien-di-su-972
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-dinh-ban-quy-dinh-ao-mu-cho-cac-quan-van-vo-975
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nam-sau-977-ong-lai-sai-su-sang-mung-vua-tong-moi-la-to-977
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dinh-bo-linh-lap-con-ut-la-hang-lang-lam-thai-tu-978
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dinh-bo-linh-cung-con-trai-bi-sat-hai-979
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-ham-doi-chiem-thanh-hon-nghin-chiec-do-vua-parameshvara-979
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dinh-lien-qua-tuc-gian-nen-giet-chet-hang-lang-vao-mua-979
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-le-hoan-len-ngoi-vua-thanh-lap-nha-tien-le-980
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-tong-viet-981
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-quan-tong-nhan-co-hoi-dem-quan-sang-muon-cuop-nuoc-981
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-vua-le-dai-hanh-than-hanh-di-chinh-phat-chiem-thanh-982
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-tong-lai-cu-tong-cao-di-su-dai-co-viet-lan-nua-990
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-harivarman-ii-so-hai-nam-994-lai-sai-chau-la-che-cai-sa-994
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-tong-lai-phong-le-hoan-lam-giao-chi-quan-vuong-995
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-tong-lai-gia-phong-vua-le-lam-nam-binh-vuong-997
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-dai-hanh-lai-than-di-danh-ha-dong-dep-duoc-tat-ca-49-999
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-le-sai-hoang-tu-le-minh-de-di-su-tong-1004
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sang-nam-1005-le-hoan-mat-cac-con-tranh-ngoi-trong-nuoc-1005
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-le-hoan-sau-24-nam-tri-vi-cung-qua-doi-tai-truong-xuan-1005
+  agent: null
+  period: ngo-dinh-le
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-long-dinh-giet-anh-la-trung-tong-gianh-duoc-ngoi-vua-1006
+  agent: early-independent
+  period: ngo-dinh-le
+  status: allocated
+- slug: vn-le-ngoa-trieu-sai-su-dem-bieu-nha-tong-con-te-nguu-thua-1009
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-long-dinh-lai-than-di-danh-cac-chau-hoan-duong-thach-1009
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trieu-than-de-nghi-xin-dao-kenh-dap-duong-va-dung-cot-b-1009
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ong-da-ban-hanh-chieu-doi-do-vao-mua-xuan-nam-1010-1010
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-ly-thai-to-sai-khai-thien-vuong-ly-phat-ma-va-dao-t-1020
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-lon-nhat-la-bien-loan-ho-nung-nhung-nam-1038-1041-1038
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-con-vua-chiem-thanh-la-dia-ba-lat-va-lac-thuan-sa-dau-l-1039
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-giu-trai-bo-chinh-cua-nuoc-chiem-thanh-la-bo-linh-1040
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-giac-gio-song-nghia-la-nhan-gio-song-ma-di-cuop-chiem-t-1043
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-voi-ly-do-tien-de-mat-di-den-nay-da-16-nam-roi-ma-chiem-1044
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cham-pa-quay-nhieu-bien-gioi-dai-viet-1068
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-viet-chiem-dai-viet-chiem-duoc-3-chau-cua-c-1069
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-vua-ly-thanh-tong-than-chinh-danh-cham-pa-tuong-ly-thuo-1069
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-tong-viet-1075
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-su-kien-noi-bat-nhat-dien-ra-tren-dat-quang-tay-vao-cuo-1075
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-khoa-thi-dau-tien-duoc-mo-vao-nam-1075-va-trang-nguyen-1075
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-ngay-khi-nha-tong-dang-tap-ket-luc-luong-o-ung-chau-chu-1075
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-ly-nhan-tong-ra-lenh-dap-de-song-nhu-nguyet-dai-67-380-1077
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-quach-quy-chap-nhan-cho-dai-viet-giang-hoa-va-rut-quan-1077
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-tan-cong-vijaya-va-mien-trung-cham-pa-1080
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-ban-hanh-hoi-dien-quy-dinh-cac-phep-tac-chinh-tri-1097
+  agent: early-independent
+  period: nha-ly
+  status: allocated
+- slug: vn-ly-than-tong-qua-doi-khi-moi-23-tuoi-tri-vi-duoc-10-nam-1138
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-do-anh-vu-qua-doi-1158
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-ly-lai-xay-ra-viec-thay-ngoi-thai-tu-1174
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-anh-tong-qua-doi-khi-moi-40-tuoi-tri-vi-duoc-36-nam-1175
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-cham-jaya-indravarman-iv-dan-dau-mot-cuoc-tap-kich-1177
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-giua-nam-1179-khi-cao-tong-moi-len-6-tuoi-thi-thai-uy-t-1179
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cham-pa-mo-rong-pham-vi-thuong-mai-toi-tan-philippines-1200
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cao-tong-trieu-pham-du-ve-thang-long-1209
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khong-lau-sau-nam-1210-cao-tong-qua-doi-luc-38-tuoi-1210
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thai-tu-ly-sam-len-ngoi-su-goi-la-ly-hue-tong-1211
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-doan-thuong-phoi-hop-voi-quan-trieu-dinh-dung-do-voi-tr-1213
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hue-tong-sach-phong-ngu-nu-tran-thi-lam-thuan-trinh-phu-1216
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tran-thua-dem-binh-thuyen-tien-danh-nguyen-non-o-bac-gi-1218
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cac-thu-linh-pham-di-va-hoang-ca-o-nam-sach-qua-doi-1219
+  agent: null
+  period: nha-ly
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-sang-cong-dai-viet-1228
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khi-nha-tran-thanh-lap-nguyen-non-danh-bai-giet-chet-do-1228
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nhung-khong-lau-sau-cuoi-nam-1229-nguyen-non-om-chet-lu-1229
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-tran-thai-tong-than-chinh-danh-chiem-thanh-bat-duoc-1252
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thai-tong-doi-nien-hieu-la-nguyen-phong-1252
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-nguyen-mong-dai-viet-lan-1-1258
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-doi-thanh-dai-an-phu-su-sau-lai-doi-thanh-kinh-su-dai-d-1265
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-sai-che-nang-tra-diep-sang-cong-1279
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hoi-nghi-binh-than-trieu-hop-vuong-hau-tram-quan-1282
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-chiem-thanh-cu-bo-ba-ma-cac-sang-dang-voi-trang-1282
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dvsktt-chep-bay-gio-nam-1282-co-ca-sau-den-song-lo-1282
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hoi-nghi-dien-hong-trieu-hop-bo-lao-ca-nuoc-1284
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-chien-tranh-nguyen-mong-dai-viet-lan-2-1285
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-toa-do-dem-50-van-quan-tu-van-nam-qua-nuoc-lao-qua-tuc-1285
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-nguyen-mong-dai-viet-lan-3-1287
+  agent: later-medieval
+  period: nha-tran
+  status: allocated
+- slug: vn-nha-tham-hiem-nguoi-venezia-marco-polo-da-ghe-tham-cham-1288
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thuong-hoang-thanh-tong-bang-ha-huong-duong-50-tuoi-1290
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-sang-cong-dai-viet-1293
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-cho-che-bo-dai-sang-dai-viet-dang-hien-vang-1305
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-che-man-chet-1307
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-tran-anh-tong-than-chinh-di-danh-chiem-thanh-vi-cho-1311
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chua-chiem-la-che-chi-jaya-sinhavarman-iv-danh-tra-nhun-1311
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-bi-nguoi-xiem-xam-luoc-vua-dai-viet-cho-qua-1313
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-tran-minh-tong-sai-hue-vu-dai-vuong-tran-quoc-chan-1318
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-che-nang-tiep-tuc-dem-quan-danh-pha-nhung-van-khong-ket-1318
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tran-minh-tong-sai-hue-tuc-vuong-tran-dai-nien-1306-136-1326
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-chiem-thanh-la-che-a-nan-chet-1342
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nam-1342-thien-ninh-cong-chua-con-minh-tong-lay-chinh-t-1342
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-pham-nguyen-hang-sang-su-chiem-thanh-trach-hoi-ve-viec-1345
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-che-mo-con-che-a-nan-nguoi-chiem-thanh-chay-sang-dai-vi-1352
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dai-viet-dem-dai-binh-di-danh-chiem-thanh-de-dua-che-mo-1353
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thuong-hoang-minh-tong-bang-ha-huong-duong-59-tuoi-1358
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-chiem-che-bong-nga-vuot-bien-danh-vao-cua-bien-di-l-1361
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-chiem-tiep-tuc-tan-cong-hoa-chau-1362
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-chiem-cuop-phu-lam-binh-bi-quan-phu-pham-a-song-da-1366
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-tran-du-tong-sai-tran-the-hung-do-tu-binh-cam-quan-1367
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-che-bong-nga-sai-muc-ba-ma-sang-doi-lai-dat-bien-gioi-h-1368
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tu-cua-bien-dai-an-nghia-hung-nam-dinh-ngay-nay-che-bon-1371
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nhieu-cuoc-bac-phat-cua-quan-doi-cham-pa-tu-nam-1371-de-1371
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-che-bong-nga-mot-lan-nua-tan-cong-hoa-chau-1376
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-tran-xuat-phat-1376
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-lai-dua-tran-huc-ke-dau-hang-nay-den-cuop-p-1378
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguoi-chiem-ra-nghe-an-dien-chau-thanh-hoa-cuop-cua-bat-1380
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chiem-thanh-tan-cong-thanh-hoa-1382
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dau-nam-trieu-dinh-dai-viet-sai-le-quy-ly-thong-linh-th-1383
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-chiem-tan-cong-thanh-hoa-1389
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-do-tuong-tran-khat-chan-dai-thang-quan-chiem-thanh-o-ha-1390
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-quy-ly-sai-vien-tuong-coi-quan-ta-thanh-duc-hoang-ph-1391
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nghe-hoang-bang-ha-huong-tho-74-tuoi-1394
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phat-hanh-tien-giay-thong-bao-hoi-sao-theo-chu-truong-c-1396
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trieu-dinh-sai-tuong-chi-huy-quan-long-tiep-la-tran-tun-1396
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-quy-ly-ep-tran-thuan-tong-doi-do-ve-tay-do-1397
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tuong-chiem-thanh-la-che-da-biet-cung-voi-em-la-mo-hoa-1397
+  agent: null
+  period: nha-tran
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-viet-chiem-1400
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-quy-ly-mo-khoa-thi-thai-hoc-sinh-1400
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-lap-kho-thuong-binh-du-tru-thoc-de-on-dinh-kinh-te-1401
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-ho-han-thuong-dem-dai-quan-di-danh-chiem-thanh-1402
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-han-thuong-sai-dai-tuong-quan-pham-nguyen-khoi-lam-t-1403
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-han-thuong-sai-bo-le-thi-chon-nhan-tai-do-duoc-170-n-1405
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-han-thuong-lenh-cho-nhung-noi-dau-nguon-o-cac-tran-n-1405
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-dai-ngu-dai-minh-1406
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-tran-ngoi-xung-gian-dinh-de-lap-nen-nha-hau-tran-1407
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-nha-minh-thon-tinh-dai-ngu-dat-lam-quan-giao-chi-trung-1407
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-chiem-thanh-la-ba-dich-lai-dem-quan-danh-dai-ngu-da-1407
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nhung-nam-1409-gian-dinh-de-nghe-loi-giem-pha-giet-2-tu-1409
+  agent: null
+  period: ho-thuoc-minh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-hau-tran-bi-nha-minh-danh-bai-1413
+  agent: later-medieval
+  period: ho-thuoc-minh
+  status: allocated
+- slug: vn-le-loi-thanh-lap-quoc-gia-dai-viet-dat-kinh-do-tai-dong-1428
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nhan-co-hoi-vua-le-thai-to-mat-vua-chiem-thanh-la-bo-de-1433
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-su-chiem-thanh-mang-thu-va-le-vat-sang-cong-dai-viet-de-1434
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vu-an-le-chi-vien-1442
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-vua-chiem-thanh-la-ma-ha-bi-cai-lai-danh-cuop-chau-hoa-1444
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-chiem-thanh-lai-danh-chau-ho-vay-thanh-an-dung-1445
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thai-hau-nguyen-thi-anh-sai-le-thu-le-kha-le-khac-phuc-1446
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chinh-bien-thien-hung-le-thanh-tong-len-ngoi-1459
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-chiem-thanh-vuot-bien-cuop-pha-quay-nhieu-chau-hoa-1469
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-8-vua-chiem-thanh-la-ban-la-tra-toan-dich-than-de-1470
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-viet-chiem-mien-bac-chiem-thanh-sap-nhap-va-1471
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-chien-tranh-dai-viet-lan-xang-1478
+  agent: later-medieval
+  period: nha-le-so
+  status: allocated
+- slug: vn-le-thanh-tong-tiep-tuc-mo-chien-dich-tien-danh-ai-lao-h-1479
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khi-vua-le-thanh-tong-bang-ha-dai-viet-nhanh-chong-roi-1497
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-tran-tuan-1511
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-tran-cao-1516
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khung-hoang-cuoi-nha-le-so-va-noi-chien-1516
+  agent: null
+  period: nha-le-so
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dai-viet-bi-phan-liet-1527
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-le-mac-1533
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-nguyen-kim-lap-le-ninh-lam-vua-tai-lap-nha-le-dong-do-t-1533
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-minh-the-tong-giao-quan-cho-mao-ba-on-chuan-bi-tien-xuo-1537
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-mac-dang-bieu-sang-nha-minh-xin-hang-1539
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bat-dau-danh-dau-moc-binh-thuong-hoa-trong-quan-he-mac-1542
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-nha-le-ve-nuoc-danh-chiem-tay-do-thanh-hoa-1543
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-mac-kinh-dien-dep-duoc-pham-tu-nghi-1551
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-mac-tuyen-tong-mat-con-la-mac-mau-hop-moi-2-tuoi-len-no-1562
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-quang-bi-bi-giu-toi-19-nam-tai-trung-quoc-nam-1566-m-1566
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trinh-kiem-lai-giao-cho-hoang-tran-thu-not-quang-nam-1570
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trinh-kiem-chet-hai-con-trinh-coi-trinh-tung-tranh-ngoi-1570
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hoang-dung-ke-giet-duoc-tuong-mac-la-mac-lap-bao-vao-da-1572
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vi-du-nam-1572-sau-khi-nhieu-phen-bi-nan-binh-dao-thi-t-1572
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-mac-kinh-dien-mat-em-la-mac-don-nhuong-len-thay-lam-phu-1580
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trinh-tung-dem-quan-bac-tien-ap-sat-thanh-thang-long-1591
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-le-trung-hung-danh-bai-nha-mac-len-nam-quyen-dieu-h-1592
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-mac-rut-chay-len-cao-bang-1592
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thanh-nha-mac-o-tinh-cao-bang-la-thanh-na-lu-khi-nha-ma-1594
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-the-tong-doi-do-ve-dong-kinh-1597
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cam-chua-bau-1600
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-do-nguoi-chiem-thanh-lan-chiem-bien-ai-chua-nguyen-hoan-1611
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-hoang-ta-the-sau-55-nam-gay-dung-va-cai-quan-phu-1613
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trinh-trang-len-noi-ngoi-cha-la-trinh-tung-vua-qua-doi-1623
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-chiem-thanh-po-rome-cuoi-cong-nu-ngoc-khoa-con-gai-1631
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khi-nha-minh-mat-1644-cac-vua-nam-minh-tan-du-nha-minh-1644
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-co-nhung-giai-doan-bat-dau-tu-nam-1651-quan-nguyen-da-c-1651
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-chiem-la-ba-tranh-xam-pham-bien-canh-chua-hien-nguy-1653
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-toi-nam-1677-viec-tran-giu-cao-bang-cua-ho-mac-moi-cham-1677
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-le-trung-hung-danh-bai-hoan-toan-nha-mac-1683
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vua-cham-ten-ba-tranh-da-tan-cong-vao-phu-dien-ninh-va-1692
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chua-nguyen-phuc-chu-cho-thanh-lap-khu-tu-tri-thuan-tha-1693
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phuc-khoat-ra-lenh-truy-thu-thue-cua-ca-nhung-nguoi-bo-1741
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-toi-nam-1765-lai-co-lenh-truy-thu-thue-con-thieu-cua-10-1765
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bao-cao-ve-viec-tay-son-lap-6-don-tren-vung-thuong-dao-1771
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-binh-nam-1774
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-trinh-den-bac-bo-chinh-1774
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tong-phuoc-hiep-chia-binh-lam-hai-dao-keo-ra-phu-yen-1775
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-trinh-tiep-tuc-di-ve-phia-nam-vuot-deo-hai-van-vao-1775
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hoang-ton-duong-sau-do-cung-dung-ke-tron-thoat-theo-chu-1777
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-nhac-cu-nguyen-hue-lam-tuong-danh-gia-dinh-lan-t-1777
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-duoi-su-chi-huy-cua-nguyen-hue-quan-tay-son-lai-danh-qu-1777
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-nhac-xung-hoang-de-dat-nien-hieu-thai-duc-lap-le-1778
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-chiem-binh-thuan-1778
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-duoc-tuong-do-thanh-nhan-nhon-don-va-lap-lam-1778
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-nguyen-anh-xung-vuong-1780
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-andre-ton-thu-ngay-1-7-1784-noi-co-tu-10-000-den-12-000-1784
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-hue-pha-tan-quan-xiem-tai-rach-gam-xoai-mut-1785
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-nho-viet-nam-vao-cuoi-the-ky-18-1786
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-vua-le-hien-tong-qua-doi-tho-70-tuoi-1786
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ong-cu-nguyen-hue-lam-tong-chi-huy-danh-ra-bac-1786
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-tay-son-do-vu-van-nham-chi-huy-tien-ra-bac-1787
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tai-cung-dinh-cua-vua-louis-xvi-ba-da-loc-da-lam-trung-1787
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-nhac-tu-bo-de-hieu-chi-xung-tay-son-vuong-1788
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-chieu-thong-da-bo-kinh-do-luu-vong-1788
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-gras-de-preville-thuyen-truong-tau-pandour-cua-phap-o-g-1788
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trua-mong-5-tet-ky-dau-1789-quan-tay-son-tien-vao-thang-1789
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-vua-le-chieu-thong-cau-vien-nha-thanh-nham-gianh-lai-qu-1789
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-10-1791-tay-son-chiem-xong-van-tuong-1791
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-hue-qua-doi-con-trai-nguyen-quang-toan-len-ngoi-1792
+  agent: later-medieval
+  period: phan-tranh
+  status: allocated
+- slug: vn-mat-dot-ngot-nam-1792-con-la-quang-toan-noi-ngoi-1792
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-dem-quan-danh-nguyen-nhac-1793
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-chiem-duoc-quy-nhon-tuong-vu-tuan-dau-hang-1800
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-nguyen-chiem-duoc-kinh-do-phu-xuan-hue-cua-tay-son-1801
+  agent: null
+  period: phan-tranh
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-danh-bai-nha-tay-son-len-ngoi-vua-dat-nien-h-1802
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tay-son-chiem-lai-thanh-quy-nhon-vo-tanh-tu-van-1802
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-noi-day-da-vach-1803
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-anh-doi-ten-nuoc-thanh-viet-nam-1804
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-phan-ba-vanh-1821
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khi-le-van-duyet-tu-tran-vua-minh-menh-dem-quan-chiem-k-1832
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-viet-xiem-1833
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-nam-thon-tinh-chan-lap-dat-lam-tran-tay-thanh-1836
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-minh-mang-doi-ten-nuoc-thanh-dai-nam-1839
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-rut-quan-khoi-tran-tay-thanh-xiem-dat-ang-duong-len-ngo-1841
+  agent: null
+  period: nha-nguyen-doc-lap
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-phap-dai-nam-1858
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bao-loan-ven-bien-1861
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-trung-truc-danh-chim-tau-hi-vong-cua-phap-1861
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cuoc-khang-chien-cua-binh-tay-dai-nguyen-soai-truong-di-1862
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chinh-bien-chay-voi-1866
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nha-nguyen-cat-nam-ky-luc-tinh-nhuong-cho-phap-1867
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hoa-uoc-giap-than-ket-thuc-chien-tranh-phap-dai-nam-tri-1884
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thuc-dan-phap-thanh-lap-lien-bang-dong-duong-gom-bac-ky-1887
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sap-nhap-lao-vao-lien-bang-dong-duong-1893
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sap-nhap-quang-chau-loan-vao-lien-bang-dong-duong-1898
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-lien-bang-dong-duong-doi-thu-do-ve-ha-noi-1902
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phong-trao-duy-tan-1906
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phong-trao-chong-suu-thue-trung-ky-1908
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-100-000-nguoi-viet-bi-ep-sang-chau-au-chien-dau-cho-pha-1914
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-thai-nguyen-1917
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-ai-quoc-gui-yeu-sach-cua-nhan-dan-an-nam-toi-hoi-1919
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-mat-tham-phap-bat-coc-ong-tai-thuong-hai-va-ap-giai-ve-1925
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-20-000-thanh-nien-viet-nam-bi-cuong-buc-phuc-vu-phap-tr-1939
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-doi-nhat-ban-tien-vao-dong-duong-1940
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-nam-tuyen-truyen-giai-phong-quan-duoc-thanh-lap-1944
+  agent: null
+  period: thuoc-dia
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bao-dai-thoai-vi-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phat-dong-phong-trao-binh-dan-hoc-vu-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tran-van-giau-keu-goi-nam-bo-khang-chien-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thanh-lap-de-quoc-viet-nam-phu-thuoc-de-quoc-nhat-ban-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-phap-no-sung-tai-sai-gon-bat-dau-cuoc-chien-tranh-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-khoi-nghia-ba-to-tai-quang-ngai-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-minh-to-chuc-bieu-tinh-va-gianh-chinh-quyen-tai-sa-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nan-doi-gay-ra-cai-chet-cua-2-trieu-nguoi-trong-dan-so-1945
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phap-lap-nen-cong-hoa-tu-tri-nam-ky-thuoc-lien-hiep-pha-1946
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chinh-phu-lien-hiep-lam-thoi-viet-nam-thanh-lap-tren-co-1946
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vu-an-on-nhu-hau-am-muu-cua-viet-nam-quoc-dan-dang-nham-1946
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-dich-viet-bac-thu-dong-1947-1947
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-cuoc-chien-dau-giua-viet-minh-va-quan-phap-da-ket-thuc-1947
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hiep-dinh-vinh-ha-long-accords-de-la-baie-d-along-phap-1948
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hiep-uoc-elysee-phap-cong-nhan-chinh-phu-quoc-gia-viet-1949
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hiep-dinh-chinh-thuc-co-hieu-luc-vao-ngay-14-thang-6-na-1949
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-dich-bien-gioi-1950
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-my-bat-dau-can-thiep-quan-su-vao-viet-nam-1950
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-1-trung-quoc-va-lien-xo-cong-nhan-viet-nam-dan-ch-1950
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-phap-bat-dau-xay-dung-can-cu-tai-dien-bien-phu-1953
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-luat-cai-cach-ruong-dat-duoc-ho-chu-tich-phe-chuan-va-c-1953
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ngo-dinh-diem-duoc-chon-lam-thu-tuong-quoc-gia-viet-nam-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-lien-minh-seato-duoc-lap-ra-nham-muc-dich-ngan-chan-su-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-30-thang-12-nam-1954-lien-bang-dong-duong-chinh-thuc-bi-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-that-bai-cua-quan-phap-dat-nuoc-bi-chia-cat-thanh-hai-m-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phia-vnch-chua-tung-ky-ket-ban-hiep-dinh-geneve-1954-va-1954
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-my-bat-dau-vien-tro-truc-tiep-cho-viet-nam-cong-hoa-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ngo-dinh-diem-tu-choi-tham-gia-tong-tuyen-cu-thong-nhat-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quoc-gia-viet-nam-chinh-thuc-rut-lui-khoi-khoi-lien-hie-1955
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-bao-nhan-van-bi-dong-cua-1956
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chu-tich-ho-chi-minh-gui-thu-cho-dong-bao-va-can-bo-nhi-1956
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-viet-nam-cong-hoa-tuyen-bo-thanh-lap-duoc-hoa-ky-va-cac-1956
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-2-hoi-nghi-trung-uong-dang-lao-dong-viet-nam-lan-1956
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phong-trao-dong-khoi-1959
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-phong-trao-dong-khoi-o-ben-tre-1960
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-9-dai-hoi-dai-bieu-toan-quoc-lan-3-cua-dang-1960
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ke-hoach-chien-tranh-dac-biet-1961
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thanh-lap-quan-giai-phong-mien-nam-viet-nam-1961
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-su-kien-phat-dan-tai-hue-1963
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-giai-phong-chien-thang-trong-tran-ap-bac-lan-dau-t-1963
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tran-binh-gia-1964
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-khanh-dao-chinh-lat-do-chinh-quyen-cua-duong-van-1964
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-vinh-bac-bo-cho-phep-t-1964
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-loi-dung-su-kien-vinh-bac-bo-de-tra-dua-my-thuc-hien-ch-1964
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-va-4-thang-8-my-dung-nen-su-kien-vinh-bac-bo-cho-rang-t-1964
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ke-hoach-chien-tranh-cuc-bo-cua-my-1965
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-10-thang-6-den-11-thang-7-tran-dong-xoai-1965
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-my-bat-dau-dua-quan-vao-tham-chien-tai-mien-nam-viet-na-1965
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-8-chien-dich-starlite-chien-dich-quan-su-tren-bo-1965
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-9-bau-cu-quoc-hoi-lap-hien-viet-nam-cong-hoa-1966
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-24-thang-11-chien-dich-attleboro-tai-phia-tay-bac-dau-t-1966
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-6-thang-3-chien-dich-masher-white-wing-tai-bong-son-an-1966
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-26-thang-1-chien-dich-cedar-falls-tai-cu-chi-1967
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-14-thang-5-chien-dich-junction-city-tai-chien-khu-c-tay-1967
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quoc-hoi-lap-hien-viet-nam-cong-hoa-thong-qua-hien-phap-1967
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-ke-hoach-viet-nam-hoa-chien-tranh-cua-my-1968
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tong-thong-johnson-tuyen-bo-cham-dut-nem-bom-mien-bac-v-1968
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chu-tich-ho-chi-minh-tu-tran-1969
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chinh-phu-cach-mang-lam-thoi-cong-hoa-mien-nam-viet-nam-1969
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-24-thang-3-chien-dich-lam-son-719-tai-ha-lao-1971
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-27-thang-6-chien-dich-tri-thien-1972
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sinh-vien-phan-chien-viet-nam-nguyen-thai-binh-bi-ban-c-1972
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-doi-tong-thong-phai-du-1973
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hai-chien-hoang-sa-viet-nam-cong-hoa-mat-toan-bo-quan-d-1974
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thang-9-quoc-hoi-my-chi-chap-thuan-chi-700-trieu-usd-vi-1974
+  agent: null
+  period: khang-chien
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-dich-ho-chi-minh-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-qlvnch-bo-quang-duc-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-binh-thuan-that-thu-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-tran-xuan-loc-bat-dau-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-qlvnch-bo-tinh-lam-dong-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-qgp-chiem-duoc-quang-tri-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-qgp-tien-vao-hue-sau-3-ngay-ban-phao-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-quan-doi-nhan-dan-viet-nam-tan-cong-ban-me-thuot-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-so-chi-huy-quan-doan-2-qlvnch-rut-khoi-nha-trang-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-nguyen-thanh-trung-lai-may-bay-f-5e-nem-bom-dinh-doc-la-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-dich-duong-14-phuoc-long-cua-quan-giai-phong-than-1975
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-gia-nhap-lien-hop-quoc-1977
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-chien-tranh-bien-gioi-phia-bac-1979
+  agent: null
+  period: thong-nhat-doi-moi
+  status: already_reviewed
+  note: Phase 5 batch 1 evidence verification
+- slug: vn-ke-hoach-cm-12-1981
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-le-thanh-khoi-tai-ban-cuon-sach-tren-voi-nhieu-bo-sung-1981
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-xung-dot-truong-sa-trung-quoc-chien-duoc-da-gac-ma-viet-1988
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-binh-thuong-hoa-quan-he-voi-trung-quoc-1991
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-binh-thuong-hoa-quan-he-voi-my-1995
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-gia-nhap-apec-1998
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-unesco-da-cong-nhan-thanh-nha-ho-o-tinh-thanh-hoa-la-di-2011
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-thong-qua-hien-phap-2013-hien-phap-hien-hanh-cua-viet-n-2013
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-vu-ha-gian-khoan-hai-duong-981-2014
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dai-dich-covid-19-2020
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-hue-thanh-thanh-pho-truc-thuoc-trung-uong-2025
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-sap-nhap-cac-tinh-thanh-va-phuong-xa-bo-cap-huyen-2025
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase
+- slug: vn-dong-nai-thanh-thanh-pho-truc-thuoc-trung-uong-2026
+  agent: null
+  period: thong-nhat-doi-moi
+  status: excluded
+  note: outside Phase 7 target; deferred to a future phase

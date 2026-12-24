@@ -78,6 +78,7 @@ def test_reviewed_at_must_be_real_iso_calendar_date():
 
 def test_reviewer_and_reviewed_at_must_be_supplied_together():
     document = _document()
+    document["reviews"][0]["reviewed_at"] = ""
     document["reviews"][0]["reviewer"] = "test-reviewer"
     errors = validate_reviews(document, _slugs(document))
     assert any("reviewer and reviewed_at must be supplied together" in error for error in errors)
