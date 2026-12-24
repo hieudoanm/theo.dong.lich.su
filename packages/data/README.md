@@ -44,16 +44,21 @@ Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
 - `schema_version` is enforced: `2` (legacy flat `year`/`month`/`sources`)
   and `3` (structured `date`/`citations`/source registry) are supported;
   anything else is a fatal validation error.
-- Never invent dates, months, or source metadata — express uncertainty via
-  `date.certainty`, `historical_status`, and `verification: pending`.
+- Never invent dates, months, source metadata, locators, reviewer identities,
+  or verification timestamps — express uncertainty via `date.certainty`,
+  `historical_status`, `verification: pending`, or partial claim outcomes.
 - Validation rules live in `pipeline.py` — malformed events must fail the
   build, not the page. Errors are fatal; warnings are editorial.
+- The dataset is Vietnam-only. Prefer Vietnamese institutional evidence;
+  foreign sources may be used only as evidence for Vietnamese events when
+  they are the strongest available primary or official evidence.
 - Runtime dependencies stay minimal (currently `pyyaml` only).
 
 See `docs/05-data-model.md` for the schema,
 `docs/data-quality/phase-2-design.md` for the v3 design rationale,
 `docs/data-quality/phase-4-design.md` for the review-record model and
-source-verification lifecycle, and
+source-verification lifecycle, `docs/data-quality/phase-5-design.md` for
+claim-level evidence verification and the first modern-history batch, and
 `docs/data-quality/source-verification-guidelines.md` for review rules.
 Review statuses in the ledger describe editorial progress, never
 historical truth.

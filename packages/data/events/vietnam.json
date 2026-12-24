@@ -12219,7 +12219,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-012",
+          "source": "src-luutru-gov-vn-024",
           "supports": [
             "date",
             "title",
@@ -12227,8 +12227,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 1 key dates",
-          "note": "Triển lãm NARA ghi ngày 19/12/1946 là khởi đầu Chiến tranh Đông Dương lần thứ nhất tại miền Bắc Việt Nam.",
+          "locator": "Phần giới thiệu tài liệu về Lời kêu gọi toàn quốc kháng chiến",
+          "note": "Tài liệu lưu trữ quốc gia xác nhận ngày 19/12/1946 Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến, mở đầu cuộc kháng chiến toàn quốc.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -12241,7 +12241,7 @@
       "month": 12,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-1-4"
+        "https://luutru.gov.vn/tai-lieu-luu-tru-ve-ngay-toan-quoc-khang-chien-bao-quan-tai-trung-tam-luu-tru-quoc-gia-iii.htm"
       ]
     },
     {
@@ -12819,7 +12819,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-012",
+          "source": "src-baochinhphu-vn-025",
           "supports": [
             "date",
             "title",
@@ -12827,8 +12827,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 2 key dates",
-          "note": "NARA ghi khoảng 13/3–7/5/1954 là thời gian Việt Minh đánh bại Pháp tại Điện Biên Phủ.",
+          "locator": "Các đoạn về đợt 1 từ 13/3 đến 17/3/1954 và đợt 3 kết thúc chiều 7/5/1954",
+          "note": "Cổng Chính phủ xác nhận chiến dịch mở màn ngày 13/3/1954 và kết thúc bằng tổng công kích chiều 7/5/1954.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -12841,7 +12841,7 @@
       "month": 3,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-1-4"
+        "https://baochinhphu.vn/chien-dich-dien-bien-phu-3-dot-tan-cong-ac-liet-10224050209051285.htm"
       ]
     },
     {
@@ -12897,7 +12897,7 @@
         "calendar": "gregorian",
         "display": "ngày 20 tháng 7 năm 1954"
       },
-      "summary": "Hiệp định đình chiến tại Việt Nam được ký ngày 20 tháng 7 năm 1954 trong khuôn khổ Hội nghị Genève, quy định ngừng chiến sự và tạm phân chia hai khu vực quân sự chờ tổng tuyển cử.",
+      "summary": "Hiệp định đình chiến tại Việt Nam được ký ngày 20 tháng 7 năm 1954 trong khuôn khổ Hội nghị Genève, quy định ngừng chiến sự và tạm phân chia hai khu vực quân sự theo giới tuyến quân sự tạm thời.",
       "tags": [
         "politics"
       ],
@@ -12906,7 +12906,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-avalon-law-yale-edu-013",
+          "source": "src-mofa-treaty-vn-026",
           "supports": [
             "date",
             "title",
@@ -12914,8 +12914,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Agreement on the Cessation of Hostilities in Viet-Nam, especially Articles 1–6 and the Final Declaration reference",
-          "note": "Văn bản hiệp định đình chiến xác nhận ngày 20/7/1954, giới tuyến quân sự tạm thời và mục tiêu ngừng chiến sự; đây là văn kiện ký kết, không phải toàn bộ tuyên bố cuối cùng ngày 21/7.",
+          "locator": "Bản ghi điều ước HB4524: ngày ký 20/07/1954, ngày hiệu lực 22/07/1954",
+          "note": "Cơ sở dữ liệu điều ước của Bộ Ngoại giao xác nhận Hiệp định đình chỉ chiến sự ở Việt Nam ký ngày 20/7/1954; tuyên bố cuối cùng ngày 21/7 vẫn là văn kiện riêng.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -12928,7 +12928,7 @@
       "month": 7,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://avalon.law.yale.edu/20th_century/inch001.asp"
+        "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4524/hiep-dinh-dinh-chi-chien-su-o-viet-nam"
       ]
     },
     {
@@ -13352,15 +13352,16 @@
       "date": {
         "start": {
           "year": 1959,
-          "month": 5
+          "month": 5,
+          "day": 19
         },
         "end": null,
-        "precision": "month",
+        "precision": "day",
         "certainty": "established",
         "calendar": "gregorian",
-        "display": "tháng 5 năm 1959"
+        "display": "ngày 19 tháng 5 năm 1959"
       },
-      "summary": "Tháng 5 năm 1959, miền Bắc bắt đầu xây dựng hệ thống đường vận chuyển qua Lào, sau này được gọi là đường mòn Hồ Chí Minh, để đưa người và vật tư vào miền Nam.",
+      "summary": "Ngày 19 tháng 5 năm 1959, Đoàn công tác quân sự đặc biệt 559 được giao nhiệm vụ mở tuyến vận chuyển Trường Sơn chi viện cho miền Nam; hệ thống này sau được gọi là đường mòn Hồ Chí Minh.",
       "tags": [
         "war"
       ],
@@ -13369,7 +13370,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-012",
+          "source": "src-qdnd-vn-027",
           "supports": [
             "date",
             "title",
@@ -13377,8 +13378,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 2 key dates",
-          "note": "NARA ghi việc xây dựng đường mòn Hồ Chí Minh bắt đầu tháng 5/1959 trên lãnh thổ Lào; nguồn không hỗ trợ tháng 1/1959 như dữ liệu cũ.",
+          "locator": "Đoạn mở đầu về ngày 19-5-1959 và nhiệm vụ của Đoàn 559",
+          "note": "Báo Quân đội nhân dân xác nhận ngày 19/5/1959 Thường trực Tổng Quân ủy giao nhiệm vụ cho Đoàn 559 mở đường vận chuyển chi viện cho miền Nam.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -13387,11 +13388,11 @@
       "wiki": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_trail",
       "difficulty": 4,
       "year": 1959,
-      "date_label": "tháng 5 năm 1959",
+      "date_label": "ngày 19 tháng 5 năm 1959",
       "month": 5,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-1-4"
+        "https://www.qdnd.vn/phong-su-dieu-tra/dieu-tra/duong-truong-son-con-duong-huyen-thoai-478434"
       ]
     },
     {
@@ -14445,7 +14446,7 @@
         "calendar": "gregorian",
         "display": "ngày 31 tháng 1 năm 1968"
       },
-      "summary": "Trong dịp Tết Mậu Thân, bắt đầu ngày 31 tháng 1 năm 1968, khoảng 70.000 quân miền Bắc và Mặt trận Dân tộc Giải phóng tấn công hơn 100 thành phố, thị xã ở miền Nam.",
+      "summary": "Vào đêm 30 rạng sáng ngày 31 tháng 1 năm 1968, quân và dân miền Nam đồng loạt nổ súng, mở màn cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân.",
       "tags": [
         "war"
       ],
@@ -14454,7 +14455,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-014",
+          "source": "src-baochinhphu-vn-028",
           "supports": [
             "date",
             "title",
@@ -14462,8 +14463,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 7 narrative, opening paragraph and key dates",
-          "note": "NARA xác nhận ngày 31/1/1968, quy mô khoảng 70.000 quân và hơn 100 đô thị bị tấn công.",
+          "locator": "Đoạn phát biểu tại lễ kỷ niệm về đêm 30 rạng sáng 31/1/1968",
+          "note": "Cổng Chính phủ xác nhận đêm 30 rạng sáng 31/1/1968 quân và dân đồng loạt nổ súng trên toàn miền Nam, mở màn Tổng tiến công và nổi dậy Xuân Mậu Thân.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -14476,7 +14477,7 @@
       "month": 1,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-5-8"
+        "https://baochinhphu.vn/long-trong-ky-niem-50-nam-cuoc-tong-tien-cong-va-noi-day-xuan-mau-than-1968-102234159.htm"
       ]
     },
     {
@@ -14541,6 +14542,21 @@
           "source": "src-britannica-com-001"
         },
         {
+          "source": "src-qdnd-vn-031",
+          "supports": [
+            "date",
+            "title",
+            "summary",
+            "type",
+            "historical_status"
+          ],
+          "locator": "Đoạn mở đầu xác định ngày 16-3-1968, đơn vị và địa danh Sơn Mỹ",
+          "note": "Báo Quân đội nhân dân xác nhận vụ thảm sát Sơn Mỹ/Mỹ Lai xảy ra ngày 16/3/1968 và mô tả đơn vị Mỹ tiến vào Tịnh Khê, Sơn Tịnh.",
+          "claim_status": "supports",
+          "reviewer": "devin-cli",
+          "verified_at": "2026-12-24"
+        },
+        {
           "source": "src-loc-gov-016",
           "supports": [
             "date",
@@ -14563,6 +14579,7 @@
       "month": 3,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
+        "https://www.qdnd.vn/chinh-tri/tin-tuc/son-my-noi-dau-ngan-doi-khong-the-quen-421783",
         "https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf"
       ]
     },
@@ -14865,7 +14882,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-017",
+          "source": "src-baochinhphu-vn-029",
           "supports": [
             "date",
             "title",
@@ -14873,8 +14890,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 11 narrative and key dates",
-          "note": "NARA xác nhận Hiệp định Hòa bình Paris được ký ngày 27/1/1973 và lệnh ngừng bắn bắt đầu ngày hôm sau.",
+          "locator": "Các đoạn mở đầu và phần nêu ký tắt 23/1, ký chính thức 27/1/1973",
+          "note": "Cổng Chính phủ xác nhận Hiệp định Paris về Việt Nam được ký chính thức ngày 27/1/1973 giữa bốn bên tại Paris.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -14887,7 +14904,7 @@
       "month": 1,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-9-12"
+        "https://baochinhphu.vn/hiep-dinh-paris-moc-son-thang-loi-tren-ba-mat-tran-chinh-tri-quan-su-va-ngoai-giao-10210302.htm"
       ]
     },
     {
@@ -15297,7 +15314,7 @@
           "source": "src-britannica-com-001"
         },
         {
-          "source": "src-archives-gov-017",
+          "source": "src-baochinhphu-vn-030",
           "supports": [
             "date",
             "title",
@@ -15305,8 +15322,8 @@
             "type",
             "historical_status"
           ],
-          "locator": "Episode 12 narrative and key dates",
-          "note": "NARA xác nhận xe tăng miền Bắc tiến vào dinh ngày 30/4/1975 sau khi Tổng thống Thiệu từ chức và cuộc di tản cuối cùng bắt đầu; nguồn không dùng cách gọi “được giải phóng”.",
+          "locator": "Chú thích ảnh và các đoạn mở đầu về 10h45 ngày 30/4/1975",
+          "note": "Cổng Chính phủ xác nhận xe tăng quân giải phóng tiến vào Dinh Độc Lập ngày 30/4/1975, đánh dấu thắng lợi giải phóng miền Nam và thống nhất đất nước.",
           "claim_status": "supports",
           "reviewer": "devin-cli",
           "verified_at": "2026-12-24"
@@ -15319,7 +15336,7 @@
       "month": 4,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
-        "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-9-12"
+        "https://baochinhphu.vn/tam-voc-gia-tri-co-ban-cua-chien-thang-30-4-1975-102220428093316501.htm"
       ]
     },
     {
@@ -15538,6 +15555,18 @@
           "source": "src-britannica-com-001"
         },
         {
+          "source": "src-qdnd-vn-033",
+          "supports": [
+            "summary",
+            "context"
+          ],
+          "locator": "Các đoạn về tấn công biên giới Tây Nam ngày 23-12-1978 và tổng phản công",
+          "note": "Báo Quân đội nhân dân trình bày bối cảnh theo khung chiến tranh bảo vệ biên giới Tây Nam và quân tình nguyện; nguồn không xác nhận ngày 25/12 là ngày lực lượng Việt Nam tiến vào Campuchia.",
+          "claim_status": "partial",
+          "reviewer": "devin-cli",
+          "verified_at": "2026-12-24"
+        },
+        {
           "source": "src-history-state-gov-021",
           "supports": [
             "date",
@@ -15560,6 +15589,7 @@
       "month": 12,
       "sources": [
         "https://www.britannica.com/place/Vietnam",
+        "https://www.qdnd.vn/ho-so-su-kien/70-nam-quan-doi-nhan-dan-viet-nam-anh-hung/quan-doi-viet-nam-cam-pu-chia-ke-vai-sat-canh-bao-ve-doc-lap-dat-nuoc-261620",
         "https://history.state.gov/historicaldocuments/frus1977-80v22/d36"
       ]
     },
@@ -15594,6 +15624,18 @@
           "source": "src-vi-wikipedia-org-004"
         },
         {
+          "source": "src-baochinhphu-vn-032",
+          "supports": [
+            "date",
+            "summary"
+          ],
+          "locator": "Đoạn mở đầu về bài hát được sáng tác trong đêm đầu tiên của trận chiến ngày 17/2/1979",
+          "note": "Cổng Chính phủ xác nhận chiến sự bùng nổ ở biên giới phía Bắc ngày 17/2/1979, nhưng bài viết không xác nhận ngày kết thúc 16/3/1979.",
+          "claim_status": "partial",
+          "reviewer": "devin-cli",
+          "verified_at": "2026-12-24"
+        },
+        {
           "source": "src-hoover-org-022",
           "supports": [
             "date",
@@ -15616,6 +15658,7 @@
       "month": 2,
       "sources": [
         "https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam",
+        "https://baochinhphu.vn/bai-ca-ra-tran-chien-dau-vi-doc-lap-tu-do-102251803.htm",
         "https://www.hoover.org/research/1979-sino-vietnamese-war-and-its-consequences"
       ]
     },
@@ -16486,26 +16529,6 @@
       "verification": "content_accessed"
     },
     {
-      "id": "src-avalon-law-yale-edu-013",
-      "url": "https://avalon.law.yale.edu/20th_century/inch001.asp",
-      "title": "Agreement on the Cessation of Hostilities in Viet-Nam, July 20, 1954",
-      "author": "United States Department of State, Historical Division",
-      "publisher": "Yale Law School, Lillian Goldman Law Library, Avalon Project",
-      "source_type": "primary",
-      "language": "en",
-      "verification": "content_accessed"
-    },
-    {
-      "id": "src-archives-gov-014",
-      "url": "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-5-8",
-      "title": "Remembering Vietnam: Episodes 5–8",
-      "publisher": "U.S. National Archives and Records Administration",
-      "year": 2019,
-      "source_type": "archival",
-      "language": "en",
-      "verification": "content_accessed"
-    },
-    {
       "id": "src-history-state-gov-015",
       "url": "https://history.state.gov/historicaldocuments/frus1964-68v02/d175",
       "title": "Editorial Note on Operation Rolling Thunder, Foreign Relations of the United States, 1964–1968, Volume II",
@@ -16523,16 +16546,6 @@
       "publisher": "Library of Congress",
       "year": 1974,
       "source_type": "primary",
-      "language": "en",
-      "verification": "content_accessed"
-    },
-    {
-      "id": "src-archives-gov-017",
-      "url": "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-9-12",
-      "title": "Remembering Vietnam: Episodes 9–12",
-      "publisher": "U.S. National Archives and Records Administration",
-      "year": 2019,
-      "source_type": "archival",
       "language": "en",
       "verification": "content_accessed"
     },
@@ -16594,6 +16607,104 @@
       "title": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng",
       "publisher": "Tư liệu Văn kiện Đảng Cộng sản Việt Nam",
       "source_type": "archival",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-luutru-gov-vn-024",
+      "url": "https://luutru.gov.vn/tai-lieu-luu-tru-ve-ngay-toan-quoc-khang-chien-bao-quan-tai-trung-tam-luu-tru-quoc-gia-iii.htm",
+      "title": "Tài liệu lưu trữ về Ngày toàn quốc kháng chiến bảo quản tại Trung tâm Lưu trữ quốc gia III",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "source_type": "archival",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-baochinhphu-vn-025",
+      "url": "https://baochinhphu.vn/chien-dich-dien-bien-phu-3-dot-tan-cong-ac-liet-10224050209051285.htm",
+      "title": "Chiến dịch Điện Biên Phủ: 3 đợt tấn công ác liệt",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "year": 2024,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-mofa-treaty-vn-026",
+      "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4524/hiep-dinh-dinh-chi-chien-su-o-viet-nam",
+      "title": "Hiệp định đình chỉ chiến sự ở Việt nam",
+      "publisher": "Bộ Ngoại giao Việt Nam, Cơ sở dữ liệu Điều ước quốc tế",
+      "year": 1954,
+      "source_type": "primary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-qdnd-vn-027",
+      "url": "https://www.qdnd.vn/phong-su-dieu-tra/dieu-tra/duong-truong-son-con-duong-huyen-thoai-478434",
+      "title": "Đường Trường Sơn — Con đường huyền thoại!",
+      "publisher": "Báo Quân đội nhân dân",
+      "year": 2014,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-baochinhphu-vn-028",
+      "url": "https://baochinhphu.vn/long-trong-ky-niem-50-nam-cuoc-tong-tien-cong-va-noi-day-xuan-mau-than-1968-102234159.htm",
+      "title": "Long trọng kỷ niệm 50 năm cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "year": 2018,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-baochinhphu-vn-029",
+      "url": "https://baochinhphu.vn/hiep-dinh-paris-moc-son-thang-loi-tren-ba-mat-tran-chinh-tri-quan-su-va-ngoai-giao-10210302.htm",
+      "title": "Hiệp định Paris: Mốc son thắng lợi trên ba mặt trận chính trị, quân sự và ngoại giao",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "year": 2008,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-baochinhphu-vn-030",
+      "url": "https://baochinhphu.vn/tam-voc-gia-tri-co-ban-cua-chien-thang-30-4-1975-102220428093316501.htm",
+      "title": "Tầm vóc, giá trị cơ bản của Chiến thắng 30/4/1975",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "year": 2022,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-qdnd-vn-031",
+      "url": "https://www.qdnd.vn/chinh-tri/tin-tuc/son-my-noi-dau-ngan-doi-khong-the-quen-421783",
+      "title": "Sơn Mỹ — nỗi đau ngàn đời không thể quên",
+      "publisher": "Báo Quân đội nhân dân",
+      "year": 2012,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-baochinhphu-vn-032",
+      "url": "https://baochinhphu.vn/bai-ca-ra-tran-chien-dau-vi-doc-lap-tu-do-102251803.htm",
+      "title": "Bài ca ra trận: Chiến đấu vì độc lập tự do",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "year": 2019,
+      "source_type": "secondary",
+      "language": "vi",
+      "verification": "content_accessed"
+    },
+    {
+      "id": "src-qdnd-vn-033",
+      "url": "https://www.qdnd.vn/ho-so-su-kien/70-nam-quan-doi-nhan-dan-viet-nam-anh-hung/quan-doi-viet-nam-cam-pu-chia-ke-vai-sat-canh-bao-ve-doc-lap-dat-nuoc-261620",
+      "title": "Quân đội Việt Nam — Cam-pu-chia kề vai sát cánh bảo vệ độc lập đất nước",
+      "publisher": "Báo Quân đội nhân dân",
+      "source_type": "secondary",
       "language": "vi",
       "verification": "content_accessed"
     }
