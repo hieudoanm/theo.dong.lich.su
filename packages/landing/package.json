@@ -1,0 +1,83 @@
+{
+  "name": "@theo-dong-lich-su/landing",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam",
+  "keywords": [
+    "lich-su-viet-nam",
+    "vietnam-history",
+    "timeline-game",
+    "education"
+  ],
+  "homepage": "https://hieudoanm.github.io/theo.dong.lich.su/",
+  "bugs": {
+    "url": "https://github.com/hieudoanm/theo.dong.lich.su/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/hieudoanm/theo.dong.lich.su.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "data:build": "cd ../data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --cache --write .",
+    "format:check": "prettier --cache --check .",
+    "test": "vitest run",
+    "predev": "pnpm data:build && rimraf .next && (kill-port 3000 || true)",
+    "dev": "next dev --turbopack -p 3000",
+    "prebuild": "pnpm data:build && rimraf .next out",
+    "build": "next build",
+    "prestart": "(kill-port 3000 || true)",
+    "start": "next start",
+    "lint:check": "eslint .",
+    "test:coverage": "vitest run --coverage",
+    "e2e:capture": "node e2e/screenshots.e2e.ts",
+    "e2e:play": "node e2e/play.e2e.ts",
+    "data:graph-validate": "cd ../data && uv run tdls-data graph-validate",
+    "data:graph-report": "cd ../data && uv run tdls-data graph-report",
+    "data:graph-build": "cd ../data && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json"
+  },
+  "dependencies": {
+    "html-to-image": "2.3.7",
+    "motion": "15.0.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.5",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "babel-plugin-react-compiler": "1.0.0",
+    "daisyui": "5.8.3",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "jsdom": "31.3.0",
+    "kill-port": "2.0.1",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "rimraf": "6.1.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  },
+  "type": "module"
+}

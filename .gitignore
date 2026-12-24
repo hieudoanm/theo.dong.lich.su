@@ -1,0 +1,26 @@
+.turbo/
+node_modules/
+
+# macOS
+.DS_Store
+
+# tracers
+.tracers/cache/
+
+# builds & coverage
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.next/
+
+# Python (packages/data — uv project)
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# generated content build (packages/data -> landing)
+packages/landing/src/data/

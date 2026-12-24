@@ -1,0 +1,25 @@
+# Theo Dòng Lịch Sử / Through the Years
+
+> Vietnamese-history timeline game — place historical events in their correct positions on the timeline. Free, runs entirely in the browser. Vietnamese and English UI.
+
+- Repository: https://github.com/hieudoanm/theo.dong.lich.su
+- Site: https://hieudoanm.github.io/theo.dong.lich.su/
+- Data: 502 Vietnamese historical events (prehistory to modern day) across 13 eras, open data at `packages/data/events/vietnam.yaml` (schema v3: structured dates, event types, source registry, citations)
+- Sitemap: https://hieudoanm.github.io/theo.dong.lich.su/sitemap.xml
+
+## Play
+
+- `/` — home page, game introduction
+- `/play/` — game screen: pick a mode, number of cards, start a round
+- `/eras/` — index of 13 Vietnamese historical eras
+- `/eras/[slug]/` — era detail with its events
+- `/events/[slug]/` — event detail (year, summary, difficulty, references)
+
+## Data notes
+
+Each event has: `slug`, `title`, `year`, `date_label`, `era`, `summary`,
+`tags` (war, science, politics, sports, music, film, technology, space,
+culture, medicine), `sources` (reference URLs) and `difficulty` (1–5).
+Dates carry `precision` and `certainty` metadata; `approximate` dates are
+ordering estimates, not verified chronology. Wikipedia links are discovery
+aids, not authoritative sources.

@@ -1,0 +1,50 @@
+{
+  "name": "@theo-dong-lich-su/workspace",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam",
+  "license": "MIT",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "build": "pnpm --filter @theo-dong-lich-su/landing build",
+    "clean": "rimraf packages/landing/.next packages/landing/out",
+    "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json",
+    "data:test": "cd packages/data && uv run pytest",
+    "data:validate": "cd packages/data && uv run tdls-data validate",
+    "data:review-ledger": "cd packages/data && uv run tdls-data review-ledger",
+    "data:review-report": "cd packages/data && uv run tdls-data review-report",
+    "dev": "pnpm --filter @theo-dong-lich-su/landing dev",
+    "format": "pnpm -r --if-present format",
+    "format:check": "pnpm -r --if-present format:check",
+    "lint": "pnpm --filter @theo-dong-lich-su/landing lint",
+    "predev": "kill-port 3000 || true",
+    "test": "pnpm --filter @theo-dong-lich-su/landing test",
+    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck",
+    "data:review-check": "cd packages/data && uv run tdls-data review-check",
+    "data:graph-validate": "cd packages/data && uv run tdls-data graph-validate",
+    "data:graph-report": "cd packages/data && uv run tdls-data graph-report",
+    "data:graph-build": "cd packages/data && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "husky": "9.1.7",
+    "kill-port": "2.0.1",
+    "lint-staged": "17.7.1",
+    "prettier": "3.10.3",
+    "rimraf": "6.1.6",
+    "prettier-plugin-tailwindcss": "0.8.1"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,mdx,css,scss,html,yml,yaml}": "prettier --cache --write"
+  },
+  "prepare": "husky || true"
+}

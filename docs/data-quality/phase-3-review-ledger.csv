@@ -1,0 +1,503 @@
+slug,review_status,identity_status,date_status,content_status,type_status,source_status,historical_status,reviewed_by,reviewed_at,notes
+vn-van-hoa-soi-nhu-25000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-nguom-23000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-son-vi-20000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-hoa-binh-12000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-bac-son-10000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-quynh-van-8000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-cai-beo-7000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-da-but-6000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-ha-long-3000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-lang-2879,not_reviewed,unassessed,traditional,unreviewed,provisional,referenced_only,traditional,,,
+vn-van-hoa-phung-nguyen-2000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-dong-dau-1500,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-go-mun-1000,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dong-son-culture-700,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-au-lac-257,content_reviewed,unassessed,traditional,rewritten,reviewed,referenced_only,traditional,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-co-loa-citadel-257,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-chien-tranh-tan-viet-218,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-trieu-da-207,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-an-duong-vuong-thon-tinh-van-lang-thanh-lap-quoc-gia-au-207,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-trieu-da-xam-luoc-nuoc-au-lac-sap-nhap-vao-quoc-gia-nam-179,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-tcn-ong-danh-bai-an-duong-vuong-va-sap-nhap-au-lac-vao-179,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-han-conquest-111,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-han-nam-viet-111,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-hai-ba-trung-40,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ma-vien-43,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-to-ruong-moi-mau-nop-100-thang-thoc-100,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-ky-binh-co-hon-2-000-chien-ma-tuong-binh-co-hon-100-tho-100,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tuong-nha-tong-bat-hon-100-nguoi-lam-loan-tra-lai-cho-d-100,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-cac-thanh-luy-thanh-nha-ho-la-lon-nhat-co-chu-vi-tren-3-150,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-khoi-nghia-chu-dat-156,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-luong-long-178,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-luy-lau-192,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khu-lien-khoi-nghia-tach-quan-nhat-nam-thanh-lap-quoc-g-192,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ton-quyen-xung-de-lap-nuoc-dong-ngo-ly-khai-nha-han-229,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-lady-trieu-248,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-tan-ngo-280,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-luu-du-ep-tan-cung-de-nhuong-ngoi-lap-ra-nha-luu-tong-420,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-thu-su-giao-chau-dan-hoa-chi-danh-lam-ap-cuop-chau-bau-436,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-ly-truong-nhan-468,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tieu-dao-thanh-phe-luu-chuan-tu-lam-vua-thanh-lap-nha-n-479,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tieu-dien-phe-truat-tieu-bao-dung-thanh-lap-nha-luong-502,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-khoi-nghia-ly-bi-542,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ly-nam-de-544,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-ly-bon-emperor-544,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-trieu-quang-phuc-548,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-chien-tranh-tuy-van-xuan-602,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-duong-kien-tiep-tuc-thuc-quan-xuong-phia-nam-tien-hanh-605,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ly-uyen-ep-duong-huu-nhuong-ngoi-618,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ly-uyen-tuyen-bo-thanh-lap-nha-duong-618,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nhung-co-kha-nang-thanh-nay-xay-tu-nha-duong-618-802-618,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-du-vay-vao-nam-618-duong-cao-to-da-lat-do-nha-tuy-va-la-618,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-van-hoa-oc-eo-630,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-giao-chau-duoc-doi-thanh-an-nam-do-ho-phu-679,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khoi-nghia-ly-tu-tien-687,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-mai-hac-de-713,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-duong-tu-huc-bat-ngo-tap-kich-mai-thuc-loan-va-dan-ap-p-723,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-phung-hung-776,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-quan-duong-tai-chiem-an-nam-vao-nam-791-791,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-cac-nam-803-va-809-quan-cham-pa-tien-hanh-cuop-pha-vung-803,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-duong-thanh-danh-chiem-tong-binh-va-giet-chet-quan-do-h-820,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-an-nam-duoc-doi-ten-thanh-tinh-hai-quan-866,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khuc-thua-du-905,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bach-dang-stakes-938,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-quyen-938,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-quyen-xung-vuong-kinh-do-co-loa-939,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-loan-12-su-quan-944,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ngo-xuong-van-lat-do-duong-tam-kha-tro-thanh-nam-tan-vu-950,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguoi-khmer-lan-dau-tan-cong-cham-pa-tai-vung-kauthara-950,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-xuong-ngap-chet-954,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ngo-xuong-van-chet-con-ngo-xuong-ngap-la-ngo-xuong-xi-n-965,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-dat-nuoc-tro-lai-binh-yen-thong-nhat-967,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nha-dinh-ket-thuc-truyen-duoc-den-doi-thu-hai-tri-vi-12-968,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dinh-bo-linh-968,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-hoa-lu-capital-968,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dai-co-viet-968,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-dinh-bo-linh-cho-duc-thai-binh-hung-bao-dong-tien-dau-t-970,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-dinh-tien-hoang-sai-su-sang-giao-hao-voi-tong-thai-to-970,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-sang-nam-972-tien-hoang-lai-sai-con-ca-dinh-lien-di-su-972,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-dinh-ban-quy-dinh-ao-mu-cho-cac-quan-van-vo-975,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nam-sau-977-ong-lai-sai-su-sang-mung-vua-tong-moi-la-to-977,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dinh-bo-linh-lap-con-ut-la-hang-lang-lam-thai-tu-978,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-dinh-bo-linh-cung-con-trai-bi-sat-hai-979,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ham-doi-chiem-thanh-hon-nghin-chiec-do-vua-parameshvara-979,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-dinh-lien-qua-tuc-gian-nen-giet-chet-hang-lang-vao-mua-979,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-hoan-980,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-le-hoan-len-ngoi-vua-thanh-lap-nha-tien-le-980,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-chien-tranh-tong-viet-981,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quan-tong-nhan-co-hoi-dem-quan-sang-muon-cuop-nuoc-981,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-le-dai-hanh-than-hanh-di-chinh-phat-chiem-thanh-982,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-tong-lai-cu-tong-cao-di-su-dai-co-viet-lan-nua-990,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-harivarman-ii-so-hai-nam-994-lai-sai-chau-la-che-cai-sa-994,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nha-tong-lai-phong-le-hoan-lam-giao-chi-quan-vuong-995,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-tong-lai-gia-phong-vua-le-lam-nam-binh-vuong-997,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-le-dai-hanh-lai-than-di-danh-ha-dong-dep-duoc-tat-ca-49-999,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-le-sai-hoang-tu-le-minh-de-di-su-tong-1004,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-sang-nam-1005-le-hoan-mat-cac-con-tranh-ngoi-trong-nuoc-1005,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-le-hoan-sau-24-nam-tri-vi-cung-qua-doi-tai-truong-xuan-1005,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-le-long-dinh-giet-anh-la-trung-tong-gianh-duoc-ngoi-vua-1006,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-le-ngoa-trieu-sai-su-dem-bieu-nha-tong-con-te-nguu-thua-1009,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-le-long-dinh-lai-than-di-danh-cac-chau-hoan-duong-thach-1009,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-trieu-than-de-nghi-xin-dao-kenh-dap-duong-va-dung-cot-b-1009,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ly-cong-uan-1009,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ong-da-ban-hanh-chieu-doi-do-vao-mua-xuan-nam-1010-1010,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-thang-long-1010,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-ly-thai-to-sai-khai-thien-vuong-ly-phat-ma-va-dao-t-1020,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-lon-nhat-la-bien-loan-ho-nung-nhung-nam-1038-1041-1038,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-con-vua-chiem-thanh-la-dia-ba-lat-va-lac-thuan-sa-dau-l-1039,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-giu-trai-bo-chinh-cua-nuoc-chiem-thanh-la-bo-linh-1040,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-giac-gio-song-nghia-la-nhan-gio-song-ma-di-cuop-chiem-t-1043,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-voi-ly-do-tien-de-mat-di-den-nay-da-16-nam-roi-ma-chiem-1044,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-one-pillar-pagoda-1049,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ly-thanh-tong-1054,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-cham-pa-quay-nhieu-bien-gioi-dai-viet-1068,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-viet-chiem-dai-viet-chiem-duoc-3-chau-cua-c-1069,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-ly-thanh-tong-than-chinh-danh-cham-pa-tuong-ly-thuo-1069,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-temple-of-literature-1070,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-tong-viet-1075,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-su-kien-noi-bat-nhat-dien-ra-tren-dat-quang-tay-vao-cuo-1075,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-khoa-thi-dau-tien-duoc-mo-vao-nam-1075-va-trang-nguyen-1075,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ngay-khi-nha-tong-dang-tap-ket-luc-luong-o-ung-chau-chu-1075,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quoc-tu-giam-1076,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ly-nhan-tong-ra-lenh-dap-de-song-nhu-nguyet-dai-67-380-1077,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nhu-nguyet-1077,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quach-quy-chap-nhan-cho-dai-viet-giang-hoa-va-rut-quan-1077,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nam-quoc-son-ha-1077,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-tan-cong-vijaya-va-mien-trung-cham-pa-1080,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ban-hanh-hoi-dien-quy-dinh-cac-phep-tac-chinh-tri-1097,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ly-than-tong-qua-doi-khi-moi-23-tuoi-tri-vi-duoc-10-nam-1138,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-do-anh-vu-qua-doi-1158,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-ly-lai-xay-ra-viec-thay-ngoi-thai-tu-1174,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-anh-tong-qua-doi-khi-moi-40-tuoi-tri-vi-duoc-36-nam-1175,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-cham-jaya-indravarman-iv-dan-dau-mot-cuoc-tap-kich-1177,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-giua-nam-1179-khi-cao-tong-moi-len-6-tuoi-thi-thai-uy-t-1179,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-cham-pa-mo-rong-pham-vi-thuong-mai-toi-tan-philippines-1200,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-cao-tong-trieu-pham-du-ve-thang-long-1209,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khong-lau-sau-nam-1210-cao-tong-qua-doi-luc-38-tuoi-1210,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-thai-tu-ly-sam-len-ngoi-su-goi-la-ly-hue-tong-1211,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-doan-thuong-phoi-hop-voi-quan-trieu-dinh-dung-do-voi-tr-1213,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hue-tong-sach-phong-ngu-nu-tran-thi-lam-thuan-trinh-phu-1216,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-tran-thua-dem-binh-thuyen-tien-danh-nguyen-non-o-bac-gi-1218,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-cac-thu-linh-pham-di-va-hoang-ca-o-nam-sach-qua-doi-1219,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tran-thai-tong-1225,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-tran-dynasty-1226,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-chiem-thanh-sang-cong-dai-viet-1228,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khi-nha-tran-thanh-lap-nguyen-non-danh-bai-giet-chet-do-1228,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nhung-khong-lau-sau-cuoi-nam-1229-nguyen-non-om-chet-lu-1229,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-tran-thai-tong-than-chinh-danh-chiem-thanh-bat-duoc-1252,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thai-tong-doi-nien-hieu-la-nguyen-phong-1252,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-nguyen-mong-dai-viet-lan-1-1258,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-mongol-invasion-1258,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-1267-1269-1270-chiem-thanh-sang-cong-dai-viet-1262,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-doi-thanh-dai-an-phu-su-sau-lai-doi-thanh-kinh-su-dai-d-1265,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chiem-thanh-sai-che-nang-tra-diep-sang-cong-1279,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hoi-nghi-binh-than-trieu-hop-vuong-hau-tram-quan-1282,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chiem-thanh-cu-bo-ba-ma-cac-sang-dang-voi-trang-1282,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-dvsktt-chep-bay-gio-nam-1282-co-ca-sau-den-song-lo-1282,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hoi-nghi-dien-hong-trieu-hop-bo-lao-ca-nuoc-1284,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-mongol-invasion-1285,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-nguyen-mong-dai-viet-lan-2-1285,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-toa-do-dem-50-van-quan-tu-van-nam-qua-nuoc-lao-qua-tuc-1285,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-tranh-nguyen-mong-dai-viet-lan-3-1287,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nha-tham-hiem-nguoi-venezia-marco-polo-da-ghe-tham-cham-1288,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hung-dao-1288,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bach-dang-1288,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thuong-hoang-thanh-tong-bang-ha-huong-duong-50-tuoi-1290,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chiem-thanh-sang-cong-dai-viet-1293,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-chiem-thanh-cho-che-bo-dai-sang-dai-viet-dang-hien-vang-1305,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-che-man-chet-1307,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-tran-anh-tong-than-chinh-di-danh-chiem-thanh-vi-cho-1311,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chua-chiem-la-che-chi-jaya-sinhavarman-iv-danh-tra-nhun-1311,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chiem-thanh-bi-nguoi-xiem-xam-luoc-vua-dai-viet-cho-qua-1313,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-tran-minh-tong-sai-hue-vu-dai-vuong-tran-quoc-chan-1318,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-che-nang-tiep-tuc-dem-quan-danh-pha-nhung-van-khong-ket-1318,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-tran-minh-tong-sai-hue-tuc-vuong-tran-dai-nien-1306-136-1326,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-chiem-thanh-la-che-a-nan-chet-1342,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nam-1342-thien-ninh-cong-chua-con-minh-tong-lay-chinh-t-1342,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-pham-nguyen-hang-sang-su-chiem-thanh-trach-hoi-ve-viec-1345,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-che-mo-con-che-a-nan-nguoi-chiem-thanh-chay-sang-dai-vi-1352,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-dai-viet-dem-dai-binh-di-danh-chiem-thanh-de-dua-che-mo-1353,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thuong-hoang-minh-tong-bang-ha-huong-duong-59-tuoi-1358,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-chiem-che-bong-nga-vuot-bien-danh-vao-cua-bien-di-l-1361,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-chiem-tiep-tuc-tan-cong-hoa-chau-1362,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-quan-chiem-cuop-phu-lam-binh-bi-quan-phu-pham-a-song-da-1366,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-vua-tran-du-tong-sai-tran-the-hung-do-tu-binh-cam-quan-1367,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-che-bong-nga-sai-muc-ba-ma-sang-doi-lai-dat-bien-gioi-h-1368,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tu-cua-bien-dai-an-nghia-hung-nam-dinh-ngay-nay-che-bon-1371,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nhieu-cuoc-bac-phat-cua-quan-doi-cham-pa-tu-nam-1371-de-1371,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-che-bong-nga-mot-lan-nua-tan-cong-hoa-chau-1376,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-tran-xuat-phat-1376,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-chiem-thanh-lai-dua-tran-huc-ke-dau-hang-nay-den-cuop-p-1378,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguoi-chiem-ra-nghe-an-dien-chau-thanh-hoa-cuop-cua-bat-1380,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chiem-thanh-tan-cong-thanh-hoa-1382,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dau-nam-trieu-dinh-dai-viet-sai-le-quy-ly-thong-linh-th-1383,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-quan-chiem-tan-cong-thanh-hoa-1389,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-do-tuong-tran-khat-chan-dai-thang-quan-chiem-thanh-o-ha-1390,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-le-quy-ly-sai-vien-tuong-coi-quan-ta-thanh-duc-hoang-ph-1391,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nghe-hoang-bang-ha-huong-tho-74-tuoi-1394,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-phat-hanh-tien-giay-thong-bao-hoi-sao-theo-chu-truong-c-1396,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-trieu-dinh-sai-tuong-chi-huy-quan-long-tiep-la-tran-tun-1396,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ho-quy-ly-ep-tran-thuan-tong-doi-do-ve-tay-do-1397,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-tuong-chiem-thanh-la-che-da-biet-cung-voi-em-la-mo-hoa-1397,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-tranh-viet-chiem-1400,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-quy-ly-mo-khoa-thi-thai-hoc-sinh-1400,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ho-quy-ly-1400,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-lap-kho-thuong-binh-du-tru-thoc-de-on-dinh-kinh-te-1401,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-ho-han-thuong-dem-dai-quan-di-danh-chiem-thanh-1402,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-han-thuong-sai-dai-tuong-quan-pham-nguyen-khoi-lam-t-1403,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ho-han-thuong-sai-bo-le-thi-chon-nhan-tai-do-duoc-170-n-1405,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ho-han-thuong-lenh-cho-nhung-noi-dau-nguon-o-cac-tran-n-1405,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-tranh-dai-ngu-dai-minh-1406,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-tran-ngoi-xung-gian-dinh-de-lap-nen-nha-hau-tran-1407,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-minh-thon-tinh-dai-ngu-dat-lam-quan-giao-chi-trung-1407,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-chiem-thanh-la-ba-dich-lai-dem-quan-danh-dai-ngu-da-1407,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-ming-occupation-1407,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nhung-nam-1409-gian-dinh-de-nghe-loi-giem-pha-giet-2-tu-1409,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nha-hau-tran-bi-nha-minh-danh-bai-1413,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-lam-son-1418,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-trai-1427,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chi-lang-1427,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-loi-thanh-lap-quoc-gia-dai-viet-dat-kinh-do-tai-dong-1428,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-binh-ngo-dai-cao-1428,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-dynasty-1428,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nhan-co-hoi-vua-le-thai-to-mat-vua-chiem-thanh-la-bo-de-1433,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-su-chiem-thanh-mang-thu-va-le-vat-sang-cong-dai-viet-de-1434,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vu-an-le-chi-vien-1442,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vua-chiem-thanh-la-ma-ha-bi-cai-lai-danh-cuop-chau-hoa-1444,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-chiem-thanh-lai-danh-chau-ho-vay-thanh-an-dung-1445,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thai-hau-nguyen-thi-anh-sai-le-thu-le-kha-le-khac-phuc-1446,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chinh-bien-thien-hung-le-thanh-tong-len-ngoi-1459,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-thanh-tong-1460,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-chiem-thanh-vuot-bien-cuop-pha-quay-nhieu-chau-hoa-1469,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-thang-8-vua-chiem-thanh-la-ban-la-tra-toan-dich-than-de-1470,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-viet-chiem-mien-bac-chiem-thanh-sap-nhap-va-1471,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-dai-viet-lan-xang-1478,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-thanh-tong-tiep-tuc-mo-chien-dich-tien-danh-ai-lao-h-1479,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hong-duc-code-1483,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khi-vua-le-thanh-tong-bang-ha-dai-viet-nhanh-chong-roi-1497,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khoi-nghia-tran-tuan-1511,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-tran-cao-1516,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-khung-hoang-cuoi-nha-le-so-va-noi-chien-1516,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dai-viet-bi-phan-liet-1527,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-mac-dynasty-1527,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-le-mac-1533,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-kim-lap-le-ninh-lam-vua-tai-lap-nha-le-dong-do-t-1533,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-minh-the-tong-giao-quan-cho-mao-ba-on-chuan-bi-tien-xuo-1537,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-mac-dang-bieu-sang-nha-minh-xin-hang-1539,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-bat-dau-danh-dau-moc-binh-thuong-hoa-trong-quan-he-mac-1542,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-quan-nha-le-ve-nuoc-danh-chiem-tay-do-thanh-hoa-1543,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-mac-kinh-dien-dep-duoc-pham-tu-nghi-1551,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-lords-1558,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-mac-tuyen-tong-mat-con-la-mac-mau-hop-moi-2-tuoi-len-no-1562,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-le-quang-bi-bi-giu-toi-19-nam-tai-trung-quoc-nam-1566-m-1566,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-trinh-kiem-lai-giao-cho-hoang-tran-thu-not-quang-nam-1570,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-trinh-kiem-chet-hai-con-trinh-coi-trinh-tung-tranh-ngoi-1570,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-hoang-dung-ke-giet-duoc-tuong-mac-la-mac-lap-bao-vao-da-1572,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vi-du-nam-1572-sau-khi-nhieu-phen-bi-nan-binh-dao-thi-t-1572,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-mac-kinh-dien-mat-em-la-mac-don-nhuong-len-thay-lam-phu-1580,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-trinh-tung-dem-quan-bac-tien-ap-sat-thanh-thang-long-1591,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-nha-le-trung-hung-danh-bai-nha-mac-len-nam-quyen-dieu-h-1592,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-ho-mac-rut-chay-len-cao-bang-1592,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thanh-nha-mac-o-tinh-cao-bang-la-thanh-na-lu-khi-nha-ma-1594,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-the-tong-doi-do-ve-dong-kinh-1597,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-cam-chua-bau-1600,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-do-nguoi-chiem-thanh-lan-chiem-bien-ai-chua-nguyen-hoan-1611,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-hoang-ta-the-sau-55-nam-gay-dung-va-cai-quan-phu-1613,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-trinh-trang-len-noi-ngoi-cha-la-trinh-tung-vua-qua-doi-1623,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-trinh-nguyen-war-1627,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-vua-chiem-thanh-po-rome-cuoi-cong-nu-ngoc-khoa-con-gai-1631,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-khi-nha-minh-mat-1644-cac-vua-nam-minh-tan-du-nha-minh-1644,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-co-nhung-giai-doan-bat-dau-tu-nam-1651-quan-nguyen-da-c-1651,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-chiem-la-ba-tranh-xam-pham-bien-canh-chua-hien-nguy-1653,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-toi-nam-1677-viec-tran-giu-cao-bang-cua-ho-mac-moi-cham-1677,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nha-le-trung-hung-danh-bai-hoan-toan-nha-mac-1683,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vua-cham-ten-ba-tranh-da-tan-cong-vao-phu-dien-ninh-va-1692,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chua-nguyen-phuc-chu-cho-thanh-lap-khu-tu-tri-thuan-tha-1693,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-gia-dinh-1698,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phuc-khoat-ra-lenh-truy-thu-thue-cua-ca-nhung-nguoi-bo-1741,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-toi-nam-1765-lai-co-lenh-truy-thu-thue-con-thieu-cua-10-1765,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tay-son-uprising-1771,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bao-cao-ve-viec-tay-son-lap-6-don-tren-vung-thuong-dao-1771,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-dat-nuoc-met-moi-vi-chien-tranh-nay-da-tim-duoc-duong-t-1771,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-tranh-binh-nam-1774,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quan-trinh-den-bac-bo-chinh-1774,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-tong-phuoc-hiep-chia-binh-lam-hai-dao-keo-ra-phu-yen-1775,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-trinh-tiep-tuc-di-ve-phia-nam-vuot-deo-hai-van-vao-1775,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-tay-son-phu-xuan-1776,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hoang-ton-duong-sau-do-cung-dung-ke-tron-thoat-theo-chu-1777,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-nhac-cu-nguyen-hue-lam-tuong-danh-gia-dinh-lan-t-1777,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-duoi-su-chi-huy-cua-nguyen-hue-quan-tay-son-lai-danh-qu-1777,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-nhac-xung-hoang-de-dat-nien-hieu-thai-duc-lap-le-1778,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-anh-chiem-binh-thuan-1778,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-anh-duoc-tuong-do-thanh-nhan-nhon-don-va-lap-lam-1778,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-nguyen-anh-xung-vuong-1780,disputed,unassessed,disputed,unreviewed,provisional,referenced_only,disputed,devin-phase3,2025-12-24,Historical dispute documented in status_note
+vn-andre-ton-thu-ngay-1-7-1784-noi-co-tu-10-000-den-12-000-1784,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-nguyen-hue-pha-tan-quan-xiem-tai-rach-gam-xoai-mut-1785,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nho-viet-nam-vao-cuoi-the-ky-18-1786,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vua-le-hien-tong-qua-doi-tho-70-tuoi-1786,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-ong-cu-nguyen-hue-lam-tong-chi-huy-danh-ra-bac-1786,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-quan-tay-son-do-vu-van-nham-chi-huy-tien-ra-bac-1787,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-tai-cung-dinh-cua-vua-louis-xvi-ba-da-loc-da-lam-trung-1787,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-nhac-tu-bo-de-hieu-chi-xung-tay-son-vuong-1788,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-le-chieu-thong-da-bo-kinh-do-luu-vong-1788,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-gras-de-preville-thuyen-truong-tau-pandour-cua-phap-o-g-1788,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quang-trung-1788,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dong-da-1789,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-trua-mong-5-tet-ky-dau-1789-quan-tay-son-tien-vao-thang-1789,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-vua-le-chieu-thong-cau-vien-nha-thanh-nham-gianh-lai-qu-1789,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thang-10-1791-tay-son-chiem-xong-van-tuong-1791,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-letondal-ngay-14-9-1791-giam-muc-ba-da-loc-viet-1791,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-hue-qua-doi-con-trai-nguyen-quang-toan-len-ngoi-1792,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-mat-dot-ngot-nam-1792-con-la-quang-toan-noi-ngoi-1792,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-anh-dem-quan-danh-nguyen-nhac-1793,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-nguyen-anh-chiem-duoc-quy-nhon-tuong-vu-tuan-dau-hang-1800,needs_source,questionable,established_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-quan-nguyen-chiem-duoc-kinh-do-phu-xuan-hue-cua-tay-son-1801,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-anh-danh-bai-nha-tay-son-len-ngoi-vua-dat-nien-h-1802,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-tay-son-chiem-lai-thanh-quy-nhon-vo-tanh-tu-van-1802,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-gia-long-unify-1802,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-nguyen-dynasty-1802,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-noi-day-da-vach-1803,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-anh-doi-ten-nuoc-thanh-viet-nam-1804,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-hue-citadel-1804,content_reviewed,unassessed,approximate_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-viet-nam-name-1804,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-gia-long-code-1815,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-khoi-nghia-phan-ba-vanh-1821,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khi-le-van-duyet-tu-tran-vua-minh-menh-dem-quan-chiem-k-1832,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-tranh-viet-xiem-1833,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-viet-nam-thon-tinh-chan-lap-dat-lam-tran-tay-thanh-1836,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-minh-mang-doi-ten-nuoc-thanh-dai-nam-1839,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-rut-quan-khoi-tran-tay-thanh-xiem-dat-ang-duong-len-ngo-1841,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-chien-tranh-phap-dai-nam-1858,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-da-nang-attack-1858,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bao-loan-ven-bien-1861,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-trung-truc-danh-chim-tau-hi-vong-cua-phap-1861,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-cuoc-khang-chien-cua-binh-tay-dai-nguyen-soai-truong-di-1862,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-treaty-saigon-1862,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chinh-bien-chay-voi-1866,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nha-nguyen-cat-nam-ky-luc-tinh-nhuong-cho-phap-1867,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-cochinchina-1867,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hanoi-citadel-1882,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-protectorate-1883,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hoa-uoc-giap-than-ket-thuc-chien-tranh-phap-dai-nam-tri-1884,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-can-vuong-1885,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thuc-dan-phap-thanh-lap-lien-bang-dong-duong-gom-bac-ky-1887,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-sap-nhap-lao-vao-lien-bang-dong-duong-1893,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-sap-nhap-quang-chau-loan-vao-lien-bang-dong-duong-1898,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-lien-bang-dong-duong-doi-thu-do-ve-ha-noi-1902,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-duy-tan-hoi-1904,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-phan-chau-trinh-1906,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phong-trao-duy-tan-1906,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phong-trao-chong-suu-thue-trung-ky-1908,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-chi-minh-1911,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-100-000-nguoi-viet-bi-ep-sang-chau-au-chien-dau-cho-pha-1914,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-khoi-nghia-thai-nguyen-1917,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-ai-quoc-gui-yeu-sach-cua-nhan-dan-an-nam-toi-hoi-1919,needs_source,questionable,established_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-mat-tham-phap-bat-coc-ong-tai-thuong-hai-va-ap-giai-ve-1925,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-communist-party-1930,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nghe-tinh-soviets-1930,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-20-000-thanh-nien-viet-nam-bi-cuong-buc-phuc-vu-phap-tr-1939,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-quan-doi-nhat-ban-tien-vao-dong-duong-1940,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-viet-minh-1941,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-viet-nam-tuyen-truyen-giai-phong-quan-duoc-thanh-lap-1944,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bao-dai-thoai-vi-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phat-dong-phong-trao-binh-dan-hoc-vu-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-japanese-coup-1945,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tran-van-giau-keu-goi-nam-bo-khang-chien-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thanh-lap-de-quoc-viet-nam-phu-thuoc-de-quoc-nhat-ban-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quan-phap-no-sung-tai-sai-gon-bat-dau-cuoc-chien-tranh-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khoi-nghia-ba-to-tai-quang-ngai-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-august-revolution-1945,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-independence-declaration-1945,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-viet-minh-to-chuc-bieu-tinh-va-gianh-chinh-quyen-tai-sa-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nan-doi-gay-ra-cai-chet-cua-2-trieu-nguoi-trong-dan-so-1945,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-national-assembly-1946,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-phap-lap-nen-cong-hoa-tu-tri-nam-ky-thuoc-lien-hiep-pha-1946,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-chi-minh-va-dai-dien-chinh-phu-cong-hoa-phap-j-1946,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-chinh-phu-lien-hiep-lam-thoi-viet-nam-thanh-lap-tren-co-1946,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-vu-an-on-nhu-hau-am-muu-cua-viet-nam-quoc-dan-dang-nham-1946,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chinh-phu-vndcch-sau-do-da-phat-dong-tan-cong-cac-vi-tr-1946,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-first-indochina-war-1946,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chien-dich-viet-bac-thu-dong-1947-1947,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-cuoc-chien-dau-giua-viet-minh-va-quan-phap-da-ket-thuc-1947,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hiep-dinh-vinh-ha-long-accords-de-la-baie-d-along-phap-1948,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hiep-uoc-elysee-phap-cong-nhan-chinh-phu-quoc-gia-viet-1949,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hiep-dinh-chinh-thuc-co-hieu-luc-vao-ngay-14-thang-6-na-1949,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-chien-dich-bien-gioi-1950,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-my-bat-dau-can-thiep-quan-su-vao-viet-nam-1950,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thang-1-trung-quoc-va-lien-xo-cong-nhan-viet-nam-dan-ch-1950,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quan-phap-bat-dau-xay-dung-can-cu-tai-dien-bien-phu-1953,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-luat-cai-cach-ruong-dat-duoc-ho-chu-tich-phe-chuan-va-c-1953,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-dinh-diem-duoc-chon-lam-thu-tuong-quoc-gia-viet-nam-1954,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hiep-dinh-geneve-ve-cham-dut-chien-tranh-o-dong-duong-d-1954,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-lien-minh-seato-duoc-lap-ra-nham-muc-dich-ngan-chan-su-1954,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-dien-bien-phu-1954,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-geneva-accords-1954,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phia-vnch-chua-tung-ky-ket-ban-hiep-dinh-geneve-1954-va-1954,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hanoi-liberated-1954,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-that-bai-cua-quan-phap-dat-nuoc-bi-chia-cat-thanh-hai-m-1954,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-30-thang-12-nam-1954-lien-bang-dong-duong-chinh-thuc-bi-1954,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-vietnam-war-1955,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-my-bat-dau-vien-tro-truc-tiep-cho-viet-nam-cong-hoa-1955,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ngo-dinh-diem-tu-choi-tham-gia-tong-tuyen-cu-thong-nhat-1955,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-quoc-gia-viet-nam-chinh-thuc-rut-lui-khoi-khoi-lien-hie-1955,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-bao-nhan-van-bi-dong-cua-1956,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chu-tich-ho-chi-minh-gui-thu-cho-dong-bao-va-can-bo-nhi-1956,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-viet-nam-cong-hoa-tuyen-bo-thanh-lap-duoc-hoa-ky-va-cac-1956,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thang-2-hoi-nghi-trung-uong-dang-lao-dong-viet-nam-lan-1956,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ho-chi-minh-trail-1959,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phong-trao-dong-khoi-1959,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-phong-trao-dong-khoi-o-ben-tre-1960,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thang-9-dai-hoi-dai-bieu-toan-quoc-lan-3-cua-dang-1960,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nlf-founded-1960,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ke-hoach-chien-tranh-dac-biet-1961,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thanh-lap-quan-giai-phong-mien-nam-viet-nam-1961,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-agent-orange-1961,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-su-kien-phat-dan-tai-hue-1963,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quan-giai-phong-chien-thang-trong-tran-ap-bac-lan-dau-t-1963,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tran-binh-gia-1964,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-nguyen-khanh-dao-chinh-lat-do-chinh-quyen-cua-duong-van-1964,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quoc-hoi-my-thong-qua-nghi-quyet-vinh-bac-bo-cho-phep-t-1964,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-loi-dung-su-kien-vinh-bac-bo-de-tra-dua-my-thuc-hien-ch-1964,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-va-4-thang-8-my-dung-nen-su-kien-vinh-bac-bo-cho-rang-t-1964,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-gulf-of-tonkin-1964,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ke-hoach-chien-tranh-cuc-bo-cua-my-1965,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-10-thang-6-den-11-thang-7-tran-dong-xoai-1965,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-rolling-thunder-1965,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-us-combat-troops-1965,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-my-bat-dau-dua-quan-vao-tham-chien-tai-mien-nam-viet-na-1965,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thang-8-chien-dich-starlite-chien-dich-quan-su-tren-bo-1965,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-6-thang-3-chien-dich-masher-white-wing-tai-bong-son-an-1966,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thang-9-bau-cu-quoc-hoi-lap-hien-viet-nam-cong-hoa-1966,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-24-thang-11-chien-dich-attleboro-tai-phia-tay-bac-dau-t-1966,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-26-thang-1-chien-dich-cedar-falls-tai-cu-chi-1967,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quoc-hoi-lap-hien-viet-nam-cong-hoa-thong-qua-hien-phap-1967,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-14-thang-5-chien-dich-junction-city-tai-chien-khu-c-tay-1967,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-tet-offensive-1968,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-khe-sanh-1968,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-my-lai-1968,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ke-hoach-viet-nam-hoa-chien-tranh-cua-my-1968,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-tong-thong-johnson-tuyen-bo-cham-dut-nem-bom-mien-bac-v-1968,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chu-tich-ho-chi-minh-tu-tran-1969,needs_source,questionable,approximate_unverified,bio_intro,provisional,referenced_only,established,,,"Summary is a biographical/dynasty introduction, not event-specific"
+vn-thanh-lap-cong-hoa-mien-nam-viet-nam-thu-do-tay-ninh-1969,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-chinh-phu-cach-mang-lam-thoi-cong-hoa-mien-nam-viet-nam-1969,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-24-thang-3-chien-dich-lam-son-719-tai-ha-lao-1971,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-dich-dien-bien-phu-tren-khong-1972,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-sinh-vien-phan-chien-viet-nam-nguyen-thai-binh-bi-ban-c-1972,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-27-thang-6-chien-dich-tri-thien-1972,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-29-thang-12-12-ngay-dem-cua-chien-dich-linebacker-ii-ne-1972,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-paris-accords-1973,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hiep-dinh-paris-my-rut-quan-khoi-viet-nam-1973,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-quoc-hoi-my-thong-qua-nghi-quyet-doi-tong-thong-phai-du-1973,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-hai-chien-hoang-sa-viet-nam-cong-hoa-mat-toan-bo-quan-d-1974,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-thang-9-quoc-hoi-my-chi-chap-thuan-chi-700-trieu-usd-vi-1974,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-dich-ho-chi-minh-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-qlvnch-bo-quang-duc-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-binh-thuan-that-thu-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-fall-of-saigon-1975,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-tran-xuan-loc-bat-dau-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-qlvnch-bo-tinh-lam-dong-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-qgp-chiem-duoc-quang-tri-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-qgp-tien-vao-hue-sau-3-ngay-ban-phao-1975,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-quan-doi-nhan-dan-viet-nam-tan-cong-ban-me-thuot-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-so-chi-huy-quan-doan-2-qlvnch-rut-khoi-nha-trang-1975,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-nguyen-thanh-trung-lai-may-bay-f-5e-nem-bom-dinh-doc-la-1975,needs_source,questionable,approximate_unverified,thin,provisional,referenced_only,established,,,Summary identical to title
+vn-chien-dich-duong-14-phuoc-long-cua-quan-giai-phong-than-1975,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-reunification-1976,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-gia-nhap-lien-hop-quoc-1977,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-boat-people-1978,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-cambodia-invasion-1978,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-chien-tranh-bien-gioi-phia-bac-1979,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-ke-hoach-cm-12-1981,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-le-thanh-khoi-tai-ban-cuon-sach-tren-voi-nhieu-bo-sung-1981,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-doi-moi-1986,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-xung-dot-truong-sa-trung-quoc-chien-duoc-da-gac-ma-viet-1988,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-binh-thuong-hoa-quan-he-voi-trung-quoc-1991,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-us-embargo-lifted-1994,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-binh-thuong-hoa-quan-he-voi-my-1995,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-asean-1995,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-internet-vietnam-1997,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-gia-nhap-apec-1998,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-viec-gia-long-nho-vu-khi-nho-dai-bac-cua-phap-nho-chinh-1998,not_reviewed,unassessed,approximate_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-wto-2007,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-unesco-da-cong-nhan-thanh-nha-ho-o-tinh-thanh-hoa-la-di-2011,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-thong-qua-hien-phap-2013-hien-phap-hien-hanh-cua-viet-n-2013,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vu-ha-gian-khoan-hai-duong-981-2014,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-vinfast-2017,not_reviewed,unassessed,established_unverified,truncated,provisional,referenced_only,established,,,Summary lacks terminal punctuation
+vn-u23-asian-cup-2018,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-dai-dich-covid-19-2020,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-covid-vaccination-2021,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-seagames-31-2022,content_reviewed,unassessed,established_unverified,rewritten,reviewed,referenced_only,established,devin-phase3,2025-12-24,Phase 3 batch: summary rewritten event-specific; type reviewed
+vn-sap-nhap-cac-tinh-thanh-va-phuong-xa-bo-cap-huyen-2025,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-hue-thanh-thanh-pho-truc-thuoc-trung-uong-2025,not_reviewed,unassessed,approximate_unverified,unreviewed,provisional,referenced_only,established,,,
+vn-dong-nai-thanh-thanh-pho-truc-thuoc-trung-uong-2026,not_reviewed,unassessed,established_unverified,unreviewed,provisional,referenced_only,established,,,

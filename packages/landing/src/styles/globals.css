@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+
+@plugin 'daisyui' {
+  themes:
+    theo-light --default,
+    theo-dark;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'theo-light';
+  default: true;
+  prefersdark: false;
+  color-scheme: 'light';
+  --color-base-100: #ffffff;
+  --color-base-200: #f5f5f5;
+  --color-base-300: #d4d4d4;
+  --color-base-content: #111111;
+  --color-primary: #111111;
+  --color-primary-content: #ffffff;
+  --color-secondary: #525252;
+  --color-secondary-content: #ffffff;
+  --color-accent: #404040;
+  --color-accent-content: #ffffff;
+  --color-neutral: #525252;
+  --color-neutral-content: #ffffff;
+  --color-info: #404040;
+  --color-info-content: #ffffff;
+  --color-success: #16a34a;
+  --color-success-content: #ffffff;
+  --color-warning: #facc15;
+  --color-warning-content: #422006;
+  --color-error: #dc2626;
+  --color-error-content: #ffffff;
+  --radius-selector: 9999px;
+  --radius-field: 9999px;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'theo-dark';
+  default: false;
+  prefersdark: true;
+  color-scheme: 'dark';
+  --color-base-100: #0a0a0a;
+  --color-base-200: #171717;
+  --color-base-300: #2e2e2e;
+  --color-base-content: #f5f5f5;
+  --color-primary: #f5f5f5;
+  --color-primary-content: #111111;
+  --color-secondary: #a3a3a3;
+  --color-secondary-content: #111111;
+  --color-accent: #d4d4d4;
+  --color-accent-content: #111111;
+  --color-neutral: #737373;
+  --color-neutral-content: #111111;
+  --color-info: #d4d4d4;
+  --color-info-content: #111111;
+  --color-success: #4ade80;
+  --color-success-content: #052e16;
+  --color-warning: #facc15;
+  --color-warning-content: #422006;
+  --color-error: #f87171;
+  --color-error-content: #450a0a;
+  --radius-selector: 9999px;
+  --radius-field: 9999px;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+body {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+.font-display {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-feedback {
+  animation: reveal-in 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

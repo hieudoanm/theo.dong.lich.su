@@ -1,0 +1,2271 @@
+schema_version: knowledge-graph/v1
+graph_id: vietnam-history-initial
+entities:
+- id: person-trung-trac
+  type: person
+  name: Trưng Trắc
+  name_variants:
+  - 徵側
+  - Zheng Ce
+  description: Nữ lãnh đạo khởi nghĩa năm 40 cùng Trưng Nhị theo truyền thống và thư tịch Hán.
+  identity_status: approved
+- id: person-trung-nhi
+  type: person
+  name: Trưng Nhị
+  name_variants:
+  - 徵貳
+  - Zheng Er
+  description: Nữ lãnh đạo khởi nghĩa năm 40 cùng Trưng Trắc.
+  identity_status: approved
+- id: person-ma-vien
+  type: person
+  name: Mã Viện
+  name_variants:
+  - 馬援
+  - Ma Yuan
+  description: Tướng nhà Đông Hán chỉ huy chiến dịch đánh dập lực lượng Hai Bà Trưng năm 43.
+  identity_status: approved
+- id: person-dinh-bo-linh
+  type: person
+  name: Đinh Bộ Lĩnh
+  name_variants:
+  - Đinh Tiên Hoàng
+  - 丁部領
+  description: Người thống nhất các sứ quân và mở đầu nhà nước Đại Cồ Việt năm 968.
+  identity_status: approved
+- id: person-ly-cong-uan
+  type: person
+  name: Lý Công Uẩn
+  name_variants:
+  - Lý Thái Tổ
+  - 李公蘊
+  description: Vua sáng lập nhà Lý, về sau được gọi là Lý Thái Tổ.
+  identity_status: approved
+- id: person-nguyen-hue
+  type: person
+  name: Nguyễn Huệ
+  name_variants:
+  - Quang Trung
+  - 阮惠
+  description: Hoàng đế Quang Trung, người chỉ huy quân Tây Sơn trong chiến dịch đánh tan quân Thanh năm
+    1789.
+  identity_status: approved
+- id: person-ho-chi-minh
+  type: person
+  name: Hồ Chí Minh
+  name_variants:
+  - Nguyễn Ái Quốc
+  - 阮必成
+  description: Chủ tịch Việt Nam Dân chủ Cộng hòa; người đọc Tuyên ngôn độc lập và kêu gọi toàn quốc kháng
+    chiến.
+  identity_status: approved
+- id: person-jean-sainteny
+  type: person
+  name: Jean Sainteny
+  name_variants: []
+  description: Đại diện Pháp ký Hiệp định sơ bộ ngày 6 tháng 3 năm 1946 với Hồ Chí Minh.
+  identity_status: approved
+- id: person-bao-dai
+  type: person
+  name: Bảo Đại
+  name_variants:
+  - Nguyễn Phúc Vĩnh Thụy
+  - 保大
+  description: Quốc trưởng Quốc gia Việt Nam trong giai đoạn 1949–1955.
+  identity_status: approved
+- id: person-ngo-dinh-diem
+  type: person
+  name: Ngô Đình Diệm
+  name_variants: []
+  description: Tổng thống đầu tiên của Việt Nam Cộng hòa, bị lật đổ trong cuộc đảo chính năm 1963.
+  identity_status: approved
+- id: polity-dong-han
+  type: polity
+  name: Nhà Đông Hán
+  name_variants:
+  - Eastern Han
+  - 東漢
+  description: Triều đại Hán giai đoạn Đông Hán, quyền lực đô hộ bị khởi nghĩa Hai Bà Trưng thách thức
+    và sau đó tái lập.
+  identity_status: approved
+- id: polity-dai-viet
+  type: polity
+  name: Đại Việt
+  name_variants:
+  - Đại Cồ Việt
+  - 大越
+  - 大瞿越
+  description: Nhà nước Việt trung đại; giai đoạn đầu mang quốc hiệu Đại Cồ Việt. Ranh giới liên tục giữa
+    các quốc hiệu là vấn đề danh pháp, không phải một nhà nước hoàn toàn mới.
+  identity_status: provisional
+- id: polity-drv
+  type: polity
+  name: Việt Nam Dân chủ Cộng hòa
+  name_variants:
+  - Việt Nam Dân chủ Cộng hoà
+  - Democratic Republic of Vietnam
+  - Bắc Việt Nam
+  description: Nhà nước được tuyên bố thành lập ngày 2 tháng 9 năm 1945; trong chiến tranh là chính thể
+    miền Bắc.
+  identity_status: approved
+- id: polity-france
+  type: polity
+  name: Pháp
+  name_variants:
+  - French Republic
+  - Đệ tứ Cộng hòa Pháp
+  description: Quốc gia thực dân/đối tác đàm phán và bên tham chiến trong chiến tranh Đông Dương lần thứ
+    nhất.
+  identity_status: approved
+- id: polity-state-vietnam
+  type: polity
+  name: Quốc gia Việt Nam
+  name_variants:
+  - State of Vietnam
+  - Quốc gia Việt Nam (1949–1955)
+  description: Chính quyền liên kết trong Liên hiệp Pháp do Pháp hậu thuẫn, đứng đầu là Bảo Đại.
+  identity_status: approved
+- id: polity-rvn
+  type: polity
+  name: Việt Nam Cộng hòa
+  name_variants:
+  - Republic of Vietnam
+  - Nam Việt Nam
+  description: Chính thể được Ngô Đình Diệm tuyên bố thành lập ngày 26 tháng 10 năm 1955.
+  identity_status: approved
+- id: polity-us
+  type: polity
+  name: Hoa Kỳ
+  name_variants:
+  - United States
+  - Mỹ
+  - Hợp chúng quốc Hoa Kỳ
+  description: Quốc gia can thiệp quân sự trong chiến tranh Việt Nam.
+  identity_status: approved
+- id: dynasty-dinh
+  type: dynasty
+  name: Nhà Đinh
+  name_variants:
+  - Đinh dynasty
+  - nhà Đinh
+  description: Triều đại mở đầu sau khi Đinh Bộ Lĩnh thống nhất các sứ quân.
+  identity_status: approved
+- id: dynasty-ly
+  type: dynasty
+  name: Nhà Lý
+  name_variants:
+  - Lý dynasty
+  - triều Lý
+  description: Triều đại do Lý Công Uẩn mở đầu năm 1009.
+  identity_status: approved
+- id: organization-viet-minh
+  type: organization
+  name: Việt Minh
+  name_variants:
+  - Việt Nam Độc lập Đồng minh
+  description: Lực lượng chính trị–quân sự chủ lực của kháng chiến chống Pháp trong giai đoạn Điện Biên
+    Phủ.
+  identity_status: approved
+- id: organization-qdndvn
+  type: organization
+  name: Quân đội nhân dân Việt Nam
+  name_variants:
+  - People's Army of Vietnam
+  - PAVN
+  description: Lực lượng vũ trang chính quy của Việt Nam Dân chủ Cộng hòa.
+  identity_status: approved
+- id: organization-usmc
+  type: organization
+  name: Thủy quân lục chiến Hoa Kỳ
+  name_variants:
+  - United States Marine Corps
+  - USMC
+  description: Lực lượng Hoa Kỳ giữ căn cứ Khe Sanh trong cuộc vây hãm năm 1968.
+  identity_status: approved
+- id: organization-quan-tay-son
+  type: organization
+  name: Quân Tây Sơn
+  name_variants:
+  - Tây Sơn army
+  description: Lực lượng Tây Sơn do Quang Trung chỉ huy trong chiến dịch năm 1789.
+  identity_status: approved
+- id: organization-quan-thanh
+  type: organization
+  name: Đạo viện binh nhà Thanh
+  name_variants:
+  - Qing expeditionary force
+  - 清軍
+  description: Đạo quân nhà Thanh do Tôn Sĩ Nghị chỉ huy trong chiến dịch năm 1789; đây là lực lượng chiến
+    dịch, không phải một danh xưng quân đội thường trực duy nhất.
+  identity_status: provisional
+- id: place-me-linh
+  type: place
+  name: Mê Linh
+  name_variants: []
+  description: Nơi Hai Bà Trưng nổi dậy theo biên chế hiện hữu của sự kiện năm 40.
+  identity_status: approved
+- id: place-hoa-lu
+  type: place
+  name: Hoa Lư
+  name_variants: []
+  description: Kinh đô đầu tiên của Đại Cồ Việt sau khi Đinh Bộ Lĩnh thống nhất các sứ quân.
+  identity_status: approved
+- id: place-dong-da
+  type: place
+  name: Đống Đa
+  name_variants:
+  - Khương Thượng
+  description: Khu vực đồn Khương Thượng/Đống Đa trong chiến thắng Ngọc Hồi–Đống Đa năm 1789.
+  identity_status: approved
+- id: place-quang-truong-ba-dinh
+  type: place
+  name: Quảng trường Ba Đình
+  name_variants:
+  - Ba Đình Square
+  description: Địa điểm Hồ Chí Minh đọc Tuyên ngôn độc lập ngày 2 tháng 9 năm 1945.
+  identity_status: approved
+- id: place-ha-noi
+  type: place
+  name: Hà Nội
+  name_variants:
+  - Thăng Long
+  - Đại La
+  - Hanoi
+  - 昇龍
+  description: Đô thị trung tâm được gọi là Đại La/Thăng Long trong lịch sử trung đại và Hà Nội trong
+    giai đoạn hiện đại; một thực thể địa lý được dùng cho cả hai tên gọi theo nguyên tắc không tách trùng
+    lặp địa danh.
+  identity_status: approved
+- id: place-dien-bien-phu
+  type: place
+  name: Điện Biên Phủ
+  name_variants: []
+  description: Địa điểm chiến dịch then chốt năm 1953–1954.
+  identity_status: approved
+- id: place-sai-gon
+  type: place
+  name: Sài Gòn
+  name_variants:
+  - Saigon
+  - Thành phố Hồ Chí Minh
+  description: Trung tâm chính trị của chính quyền miền Nam và địa điểm cuộc đảo chính năm 1963.
+  identity_status: approved
+- id: place-khe-sanh
+  type: place
+  name: Khe Sanh
+  name_variants:
+  - Khe Sanh Combat Base
+  description: Căn cứ và vùng chiến đấu bị bao vây năm 1968.
+  identity_status: approved
+- id: place-hai-phong
+  type: place
+  name: Hải Phòng
+  name_variants:
+  - Haiphong
+  description: Một trong các khu vực bị không kích trong chiến dịch Linebacker II.
+  identity_status: approved
+- id: event-vn-hai-ba-trung-40
+  type: event
+  name: Khởi nghĩa Hai Bà Trưng
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-hai-ba-trung-40` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-hai-ba-trung-40
+- id: event-vn-ma-vien-43
+  type: event
+  name: Mã Viện dẹp loạn Hai Bà Trưng
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-ma-vien-43` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-ma-vien-43
+- id: event-vn-dai-co-viet-968
+  type: event
+  name: Đại Cồ Việt được thành lập
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-dai-co-viet-968` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-dai-co-viet-968
+- id: event-vn-ly-cong-uan-1009
+  type: event
+  name: Lý Công Uẩn sáng lập nhà Lý
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-ly-cong-uan-1009` trong bộ dữ liệu hiện
+    có.
+  identity_status: approved
+  event_slug: vn-ly-cong-uan-1009
+- id: event-vn-dong-da-1789
+  type: event
+  name: Trận Ngọc Hồi – Đống Đa
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-dong-da-1789` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-dong-da-1789
+- id: event-vn-independence-declaration-1945
+  type: event
+  name: Tuyên ngôn độc lập
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-independence-declaration-1945` trong bộ
+    dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-independence-declaration-1945
+- id: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  type: event
+  name: Hiệp định sơ bộ ngày 6 tháng 3 năm 1946
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+- id: event-vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
+  type: event
+  name: Hồ Chí Minh kêu gọi Toàn quốc kháng chiến
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
+- id: event-vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+  type: event
+  name: Quốc gia Việt Nam hình thành
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+- id: event-vn-dien-bien-phu-1954
+  type: event
+  name: Chiến dịch Điện Biên Phủ
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-dien-bien-phu-1954` trong bộ dữ liệu hiện
+    có.
+  identity_status: approved
+  event_slug: vn-dien-bien-phu-1954
+- id: event-vn-hanoi-liberated-1954
+  type: event
+  name: Tiếp quản Hà Nội năm 1954
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-hanoi-liberated-1954` trong bộ dữ liệu hiện
+    có.
+  identity_status: approved
+  event_slug: vn-hanoi-liberated-1954
+- id: event-vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+  type: event
+  name: Trưng cầu dân ý Bảo Đại–Diệm
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+- id: event-vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+  type: event
+  name: Thành lập Việt Nam Cộng hòa
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+- id: event-vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+  type: event
+  name: Đảo chính năm 1963
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+- id: event-vn-khe-sanh-1968
+  type: event
+  name: Cuộc vây hãm Khe Sanh
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-khe-sanh-1968` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-khe-sanh-1968
+- id: event-vn-chien-dich-dien-bien-phu-tren-khong-1972
+  type: event
+  name: Chiến dịch Linebacker II
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-chien-dich-dien-bien-phu-tren-khong-1972`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+- id: place-giao-chi
+  type: place
+  name: Giao Chỉ
+  name_variants:
+  - Jiaozhi
+  - 交趾
+  description: Khu vực/quận Giao Chỉ thời Bắc thuộc trong biên chế các sự kiện Hai Bà Trưng và Mã Viện.
+  identity_status: approved
+- id: organization-coup-generals-1963
+  type: organization
+  name: Nhóm tướng lĩnh đảo chính 1963
+  name_variants:
+  - 1963 coup generals
+  description: Nhóm tướng lĩnh Việt Nam Cộng hòa phát động đảo chính ngày 1/11/1963; thành phần và phân
+    vai cụ thể cần biên chế riêng.
+  identity_status: provisional
+- id: person-ly-thuong-kiet
+  type: person
+  name: Lý Thường Kiệt
+  name_variants:
+  - 李常傑
+  - Ngô Tuấn
+  description: Tướng nhà Lý, người chỉ huy chính của Đại Việt trong chiến tranh Tống–Việt 1075–1077.
+  identity_status: approved
+- id: person-ly-nhan-tong
+  type: person
+  name: Lý Nhân Tông
+  name_variants:
+  - Lý Càn Đức
+  - 李仁宗
+  description: Hoàng đế nhà Lý trong thời kỳ lập Quốc Tử Giám.
+  identity_status: approved
+- id: person-ly-thanh-tong
+  type: person
+  name: Lý Thánh Tông
+  name_variants:
+  - Lý Nhật Tôn
+  - 李聖宗
+  description: Hoàng đế nhà Lý gắn với việc xây dựng Văn Miếu theo biên chế hiện có.
+  identity_status: approved
+- id: person-le-hoan
+  type: person
+  name: Lê Hoàn
+  name_variants:
+  - Lê Đại Hành
+  - 黎桓
+  description: Hoàng đế đầu nhà Tiền Lê, lên ngôi năm 980.
+  identity_status: approved
+- id: person-ton-si-nghi
+  type: person
+  name: Tôn Sĩ Nghị
+  name_variants:
+  - 孫士毅
+  - Sun Shiyi
+  description: Tướng nhà Thanh chỉ huy đạo viện binh bị quân Tây Sơn đánh tan năm 1789.
+  identity_status: approved
+- id: person-phung-hung
+  type: person
+  name: Phùng Hưng
+  name_variants:
+  - Bố Cái Đại Vương
+  - 馮興
+  description: Nhân vật được truyền thống Việt gắn với khởi nghĩa chống nhà Đường; danh tính và vai trò
+    có khác biệt với ghi chép Đường.
+  identity_status: provisional
+- id: person-ba-trieu
+  type: person
+  name: Bà Triệu
+  name_variants:
+  - Triệu Ẩu
+  - Triệu Thị Trinh
+  - 趙嫗
+  description: Nữ thủ lĩnh theo truyền thống Việt của khởi nghĩa năm 248; nhân vật chỉ rõ trong sử liệu
+    muộn.
+  identity_status: provisional
+- id: institution-quoc-tu-giam
+  type: institution
+  name: Quốc Tử Giám
+  name_variants:
+  - 國子監
+  description: Cơ quan giáo dục cao cấp được lập dưới triều Lý Nhân Tông theo biên chế hiện có.
+  identity_status: approved
+- id: institution-van-mieu
+  type: institution
+  name: Văn Miếu
+  name_variants:
+  - 文廟
+  - Văn Miếu – Quốc Tử Giám
+  description: Công trình thờ Khổng Tử được xây dưới triều Lý Thánh Tông theo biên chế hiện có; sự kiện
+    gốc chưa được rà soát đầy đủ.
+  identity_status: provisional
+- id: polity-nha-tong
+  type: polity
+  name: Nhà Tống
+  name_variants:
+  - Song dynasty
+  - 北宋
+  description: Triều đại Trung Hoa đối chiến với Đại Việt trong chiến tranh 1075–1077.
+  identity_status: provisional
+- id: polity-nha-duong
+  type: polity
+  name: Nhà Đường
+  name_variants:
+  - Tang dynasty
+  - 唐朝
+  description: Triều đại Trung Hoa cai trị An Nam trong bối cảnh các cuộc khởi nghĩa thế kỷ VIII.
+  identity_status: provisional
+- id: polity-dong-ngo
+  type: polity
+  name: Nhà Đông Ngô
+  name_variants:
+  - Eastern Wu
+  - 東吳
+  description: Chính quyền Trung Hoa thời Tam quốc đối đầu với khởi nghĩa năm 248 theo truyền thống Việt.
+  identity_status: provisional
+- id: event-vn-chien-tranh-tong-viet-1075
+  type: event
+  name: Chiến tranh Tống–Việt lần thứ hai
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-chien-tranh-tong-viet-1075` trong bộ dữ
+    liệu hiện có.
+  identity_status: approved
+  event_slug: vn-chien-tranh-tong-viet-1075
+- id: event-vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
+  type: event
+  name: Quân Lý hạ thành Ung Châu
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
+- id: event-vn-nhu-nguyet-1077
+  type: event
+  name: Trận sông Như Nguyệt
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-nhu-nguyet-1077` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-nhu-nguyet-1077
+- id: event-vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+  type: event
+  name: Lý Nhân Tông lập Quốc Tử Giám
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076`
+    trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+- id: event-vn-temple-of-literature-1070
+  type: event
+  name: Văn Miếu được thành lập
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-temple-of-literature-1070` trong bộ dữ liệu
+    hiện có.
+  identity_status: provisional
+  event_slug: vn-temple-of-literature-1070
+- id: event-vn-khoi-nghia-phung-hung-776
+  type: event
+  name: Khởi nghĩa Phùng Hưng
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-khoi-nghia-phung-hung-776` trong bộ dữ liệu
+    hiện có.
+  identity_status: provisional
+  event_slug: vn-khoi-nghia-phung-hung-776
+- id: event-vn-lady-trieu-248
+  type: event
+  name: Khởi nghĩa Bà Triệu
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-lady-trieu-248` trong bộ dữ liệu hiện có.
+  identity_status: provisional
+  event_slug: vn-lady-trieu-248
+- id: event-vn-loan-12-su-quan-944
+  type: event
+  name: Loạn 12 sứ quân
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-loan-12-su-quan-944` trong bộ dữ liệu hiện
+    có.
+  identity_status: provisional
+  event_slug: vn-loan-12-su-quan-944
+- id: event-vn-le-hoan-980
+  type: event
+  name: Lê Hoàn lên ngôi, lập nhà Tiền Lê
+  name_variants: []
+  description: Thực thể đồ thị đại diện cho sự kiện chuẩn `vn-le-hoan-980` trong bộ dữ liệu hiện có.
+  identity_status: approved
+  event_slug: vn-le-hoan-980
+relationships:
+- id: rel-trung-trac-participated-hai-ba-trung
+  source: person-trung-trac
+  type: participated_in
+  target: event-vn-hai-ba-trung-40
+  valid_time:
+    start:
+      year: 40
+    end:
+      year: 43
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-hai-ba-trung-40
+    source_id: src-hhs-nahf-038
+    claim_id: participants
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, đoạn ghi xuất thân Mê Linh của Trưng Trắc
+    note: Trưng Trắc là một trong hai lãnh đạo được nêu trực tiếp của cuộc khởi nghĩa.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Trưng Trắc là một trong hai lãnh đạo được nêu trực tiếp của cuộc khởi nghĩa.
+- id: rel-trung-nhi-participated-hai-ba-trung
+  source: person-trung-nhi
+  type: participated_in
+  target: event-vn-hai-ba-trung-40
+  valid_time:
+    start:
+      year: 40
+    end:
+      year: 43
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-hai-ba-trung-40
+    source_id: src-hhs-nahf-038
+    claim_id: participants
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, đoạn ghi xuất thân Mê Linh của Trưng Trắc
+    note: Trưng Nhị là một trong hai lãnh đạo được nêu trực tiếp của cuộc khởi nghĩa.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Trưng Nhị là một trong hai lãnh đạo được nêu trực tiếp của cuộc khởi nghĩa.
+- id: rel-hai-ba-trung-occurred-me-linh
+  source: event-vn-hai-ba-trung-40
+  type: occurred_at
+  target: place-me-linh
+  valid_time: null
+  evidence:
+  - event_slug: vn-hai-ba-trung-40
+    source_id: src-hhs-nahf-038
+    claim_id: location
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, đoạn ghi xuất thân Mê Linh của Trưng Trắc
+    note: Tóm tắt sự kiện đã rà soát xác định nơi nổi dậy là Mê Linh.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Mê Linh là nơi khởi phát cuộc khởi nghĩa trong biên chế sự kiện hiện có.
+- id: rel-trung-trac-fought-dong-han
+  source: person-trung-trac
+  type: fought_against
+  target: polity-dong-han
+  valid_time:
+    start:
+      year: 40
+    end:
+      year: 43
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-hai-ba-trung-40
+    source_id: src-hhs-nahf-038
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, mục Giao Chỉ về Trưng Trắc và Trưng Nhị
+      khởi binh
+    note: Lực lượng do Trưng Trắc đứng đầu đánh đuổi quan lại Đông Hán và chống lại quyền đô hộ của triều
+      đình.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lực lượng do Trưng Trắc đứng đầu đánh đuổi quan lại Đông Hán và chống lại quyền đô hộ của triều
+    đình.
+- id: rel-trung-nhi-fought-dong-han
+  source: person-trung-nhi
+  type: fought_against
+  target: polity-dong-han
+  valid_time:
+    start:
+      year: 40
+    end:
+      year: 43
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-hai-ba-trung-40
+    source_id: src-hhs-nahf-038
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, mục Giao Chỉ về Trưng Trắc và Trưng Nhị
+      khởi binh
+    note: Lực lượng do Trưng Nhị đứng đầu cùng chị gái chống lại quyền đô hộ Đông Hán.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lực lượng do Trưng Nhị đứng đầu cùng chị gái chống lại quyền đô hộ Đông Hán.
+- id: rel-ma-vien-led-ma-vien-43
+  source: event-vn-ma-vien-43
+  type: led_by
+  target: person-ma-vien
+  valid_time: null
+  evidence:
+  - event_slug: vn-ma-vien-43
+    source_id: src-hhs-nahf-038
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, phần Mã Viện dẹp cuộc khởi nghĩa
+    note: Mã Viện là người chỉ huy chiến dịch năm 43 được mô tả trong sự kiện.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Mã Viện là người chỉ huy chiến dịch năm 43 được mô tả trong sự kiện.
+- id: rel-dong-han-controlled-giao-chi-43
+  source: polity-dong-han
+  type: controlled
+  target: place-giao-chi
+  valid_time:
+    start:
+      year: 43
+    end: null
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-ma-vien-43
+    source_id: src-hhs-nahf-038
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, phần Mã Viện dẹp cuộc khởi nghĩa
+    note: Quan hệ chỉ khẳng định quyền cai trị của nhà Hán được tái lập tại Giao Chỉ sau năm 43; nó không
+      suy ra chi tiết hành chính tại từng thành trì.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Quan hệ chỉ khẳng định quyền cai trị của nhà Hán được tái lập tại Giao Chỉ sau năm 43; nó không
+    suy ra chi tiết hành chính tại từng thành trì.
+- id: rel-dinh-bo-linh-founded-dai-viet
+  source: person-dinh-bo-linh
+  type: founded
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 968
+    end: null
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dai-co-viet-968
+    source_id: src-dvsktt-bk1-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: 'Đại Việt sử ký toàn thư, Bản Kỷ 1, mục năm Mậu Thìn 968: vua lên ngôi, đặt quốc hiệu Đại
+      Cồ Việt'
+    note: Sau khi thống nhất các sứ quân, Đinh Bộ Lĩnh mở đầu nhà nước lúc đó mang quốc hiệu Đại Cồ Việt.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Sau khi thống nhất các sứ quân, Đinh Bộ Lĩnh mở đầu nhà nước lúc đó mang quốc hiệu Đại Cồ Việt.
+- id: rel-dai-viet-event-resulted-dynasty-dinh
+  source: event-vn-dai-co-viet-968
+  type: resulted_in
+  target: dynasty-dinh
+  valid_time: null
+  evidence:
+  - event_slug: vn-dai-co-viet-968
+    source_id: src-dvsktt-bk1-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: 'Đại Việt sử ký toàn thư, Bản Kỷ 1, mục năm Mậu Thìn 968: vua lên ngôi, đặt quốc hiệu Đại
+      Cồ Việt'
+    note: Sự kiện năm 968 mở đầu triều đại nhà Đinh.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Sự kiện năm 968 mở đầu triều đại nhà Đinh.
+- id: rel-hoa-lu-capital-dai-viet
+  source: place-hoa-lu
+  type: capital_of
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 968
+    end: null
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-hoa-lu-capital-968
+    source_id: src-dvsktt-bk1-034
+    claim_id: location
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 1, đoạn về việc chọn Hoa Lư và xây thành, hào, cung điện
+    note: Hoa Lư được chọn làm kinh đô của Đại Cồ Việt năm 968. Điểm kết thúc chính xác của vai trò này
+      cần biên chế riêng.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Hoa Lư được chọn làm kinh đô của Đại Cồ Việt năm 968. Điểm kết thúc chính xác của vai trò này
+    cần biên chế riêng.
+- id: rel-ly-cong-uan-founded-dynasty-ly
+  source: person-ly-cong-uan
+  type: founded
+  target: dynasty-ly
+  valid_time:
+    start:
+      year: 1009
+    end: null
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-ly-cong-uan-1009
+    source_id: src-dvsktt-bk2-035
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 2, mở đầu đời Lý Thái Tổ về việc lên ngôi và đổi niên hiệu
+      Thuận Thiên
+    note: Lý Công Uẩn được suy tôn lên ngôi và mở đầu nhà Lý năm 1009.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Công Uẩn được suy tôn lên ngôi và mở đầu nhà Lý năm 1009.
+- id: rel-ly-event-resulted-dynasty-ly
+  source: event-vn-ly-cong-uan-1009
+  type: resulted_in
+  target: dynasty-ly
+  valid_time: null
+  evidence:
+  - event_slug: vn-ly-cong-uan-1009
+    source_id: src-dvsktt-bk2-035
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 2, mở đầu đời Lý Thái Tổ về việc lên ngôi và đổi niên hiệu
+      Thuận Thiên
+    note: Sự kiện lên ngôi năm 1009 mở đầu triều Lý.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Sự kiện lên ngôi năm 1009 mở đầu triều Lý.
+- id: rel-ly-cong-uan-moved-capital-thang-long
+  source: person-ly-cong-uan
+  type: moved_capital_to
+  target: place-ha-noi
+  valid_time:
+    start:
+      year: 1010
+      month: 7
+    end: null
+    precision: month
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-thang-long-1010
+    source_id: src-dvsktt-bk2-035
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: 'Đại Việt sử ký toàn thư, Bản Kỷ 2, mục Thuận Thiên nguyên niên: tháng 7 dời đô từ Hoa Lư
+      về Đại La và đổi tên Thăng Long'
+    note: Lý Công Uẩn ban chiếu dời đô từ Hoa Lư về Đại La và đổi tên Thăng Long; thực thể đồ thị dùng
+      Hà Nội với các biến thể tên lịch sử.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Công Uẩn ban chiếu dời đô từ Hoa Lư về Đại La và đổi tên Thăng Long; thực thể đồ thị dùng
+    Hà Nội với các biến thể tên lịch sử.
+- id: rel-dong-da-led-by-nguyen-hue
+  source: event-vn-dong-da-1789
+  type: led_by
+  target: person-nguyen-hue
+  valid_time: null
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    claim_id: participants
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, các đoạn về Quang Trung đích huy và Tôn Sĩ Nghị chỉ huy quân Thanh
+    note: Quang Trung đích huy đạo quân Tây Sơn trong chiến dịch.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Quang Trung đích huy đạo quân Tây Sơn trong chiến dịch.
+- id: rel-nguyen-hue-commanded-tay-son-army
+  source: person-nguyen-hue
+  type: commanded
+  target: organization-quan-tay-son
+  valid_time:
+    start:
+      year: 1789
+      month: 1
+      day: 28
+    end:
+      year: 1789
+      month: 1
+      day: 30
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    claim_id: participants
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, các đoạn về Quang Trung đích huy và Tôn Sĩ Nghị chỉ huy quân Thanh
+    note: Tương quan hệ được giới hạn trong chiến dịch 1789, không phải mọi giai đoạn binh nghiệp của
+      Nguyễn Huệ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Tương quan hệ được giới hạn trong chiến dịch 1789, không phải mọi giai đoạn binh nghiệp của Nguyễn
+    Huệ.
+- id: rel-tay-son-fought-quan-thanh-1789
+  source: organization-quan-tay-son
+  type: fought_against
+  target: organization-quan-thanh
+  valid_time:
+    start:
+      year: 1789
+      month: 1
+      day: 28
+    end:
+      year: 1789
+      month: 1
+      day: 30
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    claim_id: participants
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, các đoạn về Quang Trung đích huy và Tôn Sĩ Nghị chỉ huy quân Thanh
+    note: Hai bên giao chiến trực tiếp trong chiến dịch Ngọc Hồi–Đống Đa.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Hai bên giao chiến trực tiếp trong chiến dịch Ngọc Hồi–Đống Đa.
+- id: rel-dong-da-occurred-dong-da
+  source: event-vn-dong-da-1789
+  type: occurred_at
+  target: place-dong-da
+  valid_time: null
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, các đoạn diễn biến Hà Hồi, Ngọc Hồi và Khương Thượng
+    note: Đống Đa/Khương Thượng là một trong các vị trí chiến đấu trung tâm của chiến dịch.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Đống Đa/Khương Thượng là một trong các vị trí chiến đấu trung tâm của chiến dịch.
+- id: rel-hcm-participated-independence-declaration
+  source: person-ho-chi-minh
+  type: participated_in
+  target: event-vn-independence-declaration-1945
+  valid_time: null
+  evidence:
+  - event_slug: vn-independence-declaration-1945
+    source_id: src-chinhphu-vn-010
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Văn bản và thông tin chính thức về Tuyên ngôn độc lập
+    note: Hồ Chí Minh là người đọc Tuyên ngôn độc lập.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Hồ Chí Minh là người đọc Tuyên ngôn độc lập.
+- id: rel-independence-resulted-drv
+  source: event-vn-independence-declaration-1945
+  type: resulted_in
+  target: polity-drv
+  valid_time: null
+  evidence:
+  - event_slug: vn-independence-declaration-1945
+    source_id: src-chinhphu-vn-010
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Tuyên ngôn độc lập ngày 2/9/1945
+    note: Tuyên ngôn tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Tuyên ngôn tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa.
+- id: rel-independence-occurred-ba-dinh
+  source: event-vn-independence-declaration-1945
+  type: occurred_at
+  target: place-quang-truong-ba-dinh
+  valid_time: null
+  evidence:
+  - event_slug: vn-independence-declaration-1945
+    source_id: src-chinhphu-vn-010
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Thông tin chính thức về Tuyên ngôn
+    note: Sự kiện diễn ra tại Quảng trường Ba Đình.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Sự kiện diễn ra tại Quảng trường Ba Đình.
+- id: rel-hcm-participated-preliminary-accord
+  source: person-ho-chi-minh
+  type: participated_in
+  target: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  valid_time: null
+  evidence:
+  - event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+    source_id: src-baochinhphu-vn-034
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hồ Chí Minh là một trong hai người ký hiệp định sơ bộ.
+- id: rel-sainteny-participated-preliminary-accord
+  source: person-jean-sainteny
+  type: participated_in
+  target: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  valid_time: null
+  evidence:
+  - event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+    source_id: src-baochinhphu-vn-034
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Jean Sainteny ký hiệp định với tư cách đại diện Pháp.
+- id: rel-drv-participated-preliminary-accord
+  source: polity-drv
+  type: participated_in
+  target: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  valid_time: null
+  evidence:
+  - event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+    source_id: src-baochinhphu-vn-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Việt Nam Dân chủ Cộng hòa là một bên ký kết của hiệp định.
+- id: rel-france-participated-preliminary-accord
+  source: polity-france
+  type: participated_in
+  target: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  valid_time: null
+  evidence:
+  - event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+    source_id: src-baochinhphu-vn-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Pháp là một bên ký kết của hiệp định.
+- id: rel-preliminary-accord-occurred-hanoi
+  source: event-vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+  type: occurred_at
+  target: place-ha-noi
+  valid_time: null
+  evidence:
+  - event_slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
+    source_id: src-baochinhphu-vn-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hiệp định được ký tại Hà Nội.
+- id: rel-hcm-participated-resistance-call
+  source: person-ho-chi-minh
+  type: participated_in
+  target: event-vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
+  valid_time: null
+  evidence:
+  - event_slug: vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
+    source_id: src-luutru-gov-vn-024
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hồ Chí Minh là tác giả/người phát ra lời kêu gọi; dùng `participated_in` vì không có loại quan
+    hệ xuất bản văn kiện riêng.
+- id: rel-bao-dai-ruled-state-vietnam
+  source: person-bao-dai
+  type: ruled
+  target: polity-state-vietnam
+  valid_time:
+    start:
+      year: 1949
+      month: 7
+      day: 1
+    end:
+      year: 1955
+      month: 10
+      day: 26
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+    source_id: src-history-state-gov-037
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  - event_slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+    source_id: src-history-state-gov-042
+    claim_id: outcome
+    evidence_mode: claim_linked
+    locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Bảo Đại đứng đầu Quốc gia Việt Nam; vai trò chấm dứt trong quá trình chuyển sang thể chế cộng
+    hòa sau trưng cầu dân ý.
+- id: rel-bao-dai-participated-referendum
+  source: person-bao-dai
+  type: participated_in
+  target: event-vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+  valid_time: null
+  evidence:
+  - event_slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+    source_id: src-history-state-gov-042
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Document 278, các phần “Conduct” và “Significance of the Result”
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Bảo Đại là một trong hai lựa chọn nguyên thủ của cuộc bỏ phiếu; “tham gia” nghĩa là bên tranh
+    chấp trong thiết kế trưng cầu.
+- id: rel-ngo-dinh-diem-participated-referendum
+  source: person-ngo-dinh-diem
+  type: participated_in
+  target: event-vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+  valid_time: null
+  evidence:
+  - event_slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+    source_id: src-history-state-gov-042
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Document 278, các phần “Conduct” và “Significance of the Result”
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Ngô Đình Diệm là một trong hai lựa chọn nguyên thủ và chính quyền của ông tổ chức cuộc bỏ phiếu.
+- id: rel-referendum-contributed-republic-proclamation
+  source: event-vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
+  type: contributed_to
+  target: event-vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+  valid_time: null
+  evidence:
+  - event_slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+    source_id: src-history-state-gov-042
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Kết quả trưng cầu là cơ sở chính trị trực tiếp được sử dụng cho tuyên bố thành lập chế độ cộng
+    hòa.
+- id: rel-proclamation-resulted-rvn
+  source: event-vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+  type: resulted_in
+  target: polity-rvn
+  valid_time: null
+  evidence:
+  - event_slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+    source_id: src-history-state-gov-042
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Tuyên bố ngày 26/10/1955 thành lập Việt Nam Cộng hòa.
+- id: rel-ngo-dinh-diem-ruled-rvn
+  source: person-ngo-dinh-diem
+  type: ruled
+  target: polity-rvn
+  valid_time:
+    start:
+      year: 1955
+      month: 10
+      day: 26
+    end:
+      year: 1963
+      month: 11
+      day: 1
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
+    source_id: src-history-state-gov-042
+    claim_id: chronology
+    evidence_mode: claim_linked
+    locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  - event_slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+    source_id: src-history-state-gov-063
+    claim_id: outcome
+    evidence_mode: claim_linked
+    locator: Document 290, các đoạn về việc Diệm và Nhu rời dinh, bị bắt và bị bắn
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Ngô Đình Diệm nhận chức tổng thống khi Việt Nam Cộng hòa được tuyên bố và bị lật đổ trong cuộc
+    đảo chính năm 1963.
+- id: rel-coup-occurred-sai-gon
+  source: event-vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+  type: occurred_at
+  target: place-sai-gon
+  valid_time: null
+  evidence:
+  - event_slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+    source_id: src-history-state-gov-044
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: FRUS telegram ngày 1/11/1963
+    note: Cuộc đảo chính phát động tại Sài Gòn.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Cuộc đảo chính phát động tại Sài Gòn.
+- id: rel-coup-overthrew-ngo-dinh-diem
+  source: organization-coup-generals-1963
+  type: overthrew
+  target: person-ngo-dinh-diem
+  valid_time:
+    start:
+      year: 1963
+      month: 11
+      day: 1
+    end:
+      year: 1963
+      month: 11
+      day: 1
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+    source_id: src-history-state-gov-044
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Nhóm tướng lĩnh Việt Nam Cộng hòa phát động cuộc đảo chính lật đổ chính quyền Ngô Đình Diệm.
+- id: rel-viet-minh-fought-france-dien-bien-phu
+  source: organization-viet-minh
+  type: fought_against
+  target: polity-france
+  valid_time:
+    start:
+      year: 1954
+      month: 3
+      day: 13
+    end:
+      year: 1954
+      month: 5
+      day: 7
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dien-bien-phu-1954
+    source_id: src-baochinhphu-vn-025
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bài viết Chính phủ về ba đợt tấn công Điện Biên Phủ
+    note: Quân Việt Minh và lực lượng Pháp là hai bên giao chiến trực tiếp tại Điện Biên Phủ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Quân Việt Minh và lực lượng Pháp là hai bên giao chiến trực tiếp tại Điện Biên Phủ.
+- id: rel-dien-bien-phu-occurred-there
+  source: event-vn-dien-bien-phu-1954
+  type: occurred_at
+  target: place-dien-bien-phu
+  valid_time: null
+  evidence:
+  - event_slug: vn-dien-bien-phu-1954
+    source_id: src-baochinhphu-vn-025
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bài viết Chính phủ về chiến dịch Điện Biên Phủ
+    note: Chiến dịch diễn ra tại Điện Biên Phủ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Chiến dịch diễn ra tại Điện Biên Phủ.
+- id: rel-hanoi-takeover-occurred-hanoi
+  source: event-vn-hanoi-liberated-1954
+  type: occurred_at
+  target: place-ha-noi
+  valid_time: null
+  evidence:
+  - event_slug: vn-hanoi-liberated-1954
+    source_id: src-baochinhphu-vn-062
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Các đoạn về tiếp quản từ 2/10–9/10 và đại quân vào Hà Nội ngày 10/10/1954
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Sự kiện chuyển giao kiểm soát diễn ra tại Hà Nội.
+- id: rel-qdndvn-fought-usmc-khe-sanh
+  source: organization-qdndvn
+  type: fought_against
+  target: organization-usmc
+  valid_time:
+    start:
+      year: 1968
+      month: 1
+      day: 21
+    end:
+      year: 1968
+      month: 4
+      day: 8
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-khe-sanh-1968
+    source_id: src-usmcu-edu-050
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Quân đội nhân dân Việt Nam và lực lượng thủy quân lục chiến Hoa Kỳ là hai bên đối địch trực tiếp
+    trong cuộc vây hãm căn cứ.
+- id: rel-qdndvn-participated-khe-sanh
+  source: organization-qdndvn
+  type: participated_in
+  target: event-vn-khe-sanh-1968
+  valid_time:
+    start:
+      year: 1968
+      month: 1
+      day: 21
+    end:
+      year: 1968
+      month: 4
+      day: 8
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-khe-sanh-1968
+    source_id: src-usmcu-edu-050
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Lực lượng QĐNDVN thực hiện pháo kích và vây lấn quanh Khe Sanh.
+- id: rel-usmc-participated-khe-sanh
+  source: organization-usmc
+  type: participated_in
+  target: event-vn-khe-sanh-1968
+  valid_time:
+    start:
+      year: 1968
+      month: 1
+      day: 21
+    end:
+      year: 1968
+      month: 4
+      day: 8
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-khe-sanh-1968
+    source_id: src-usmcu-edu-050
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Căn cứ bị bao vây là căn cứ của thủy quân lục chiến Hoa Kỳ.
+- id: rel-khe-sanh-occurred-khe-sanh
+  source: event-vn-khe-sanh-1968
+  type: occurred_at
+  target: place-khe-sanh
+  valid_time: null
+  evidence:
+  - event_slug: vn-khe-sanh-1968
+    source_id: src-usmcu-edu-050
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Sự kiện xảy ra tại căn cứ và vùng Khe Sanh.
+- id: rel-us-fought-drv-linebacker-ii
+  source: polity-us
+  type: fought_against
+  target: polity-drv
+  valid_time:
+    start:
+      year: 1972
+      month: 12
+      day: 18
+    end:
+      year: 1972
+      month: 12
+      day: 29
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+    source_id: src-afhistory-af-mil-053
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: 1972 - Operation Linebacker II fact sheet
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hoa Kỳ tiến hành không kích chiến lược trên miền Bắc Việt Nam trong khi miền Bắc phòng thủ; quan
+    hệ được giới hạn trong chiến dịch này.
+- id: rel-linebacker-occurred-ha-noi
+  source: event-vn-chien-dich-dien-bien-phu-tren-khong-1972
+  type: occurred_at
+  target: place-ha-noi
+  valid_time: null
+  evidence:
+  - event_slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+    source_id: src-afhistory-af-mil-053
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: 1972 - Operation Linebacker II fact sheet
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hà Nội là một trong các khu vực mục tiêu của chiến dịch.
+- id: rel-linebacker-occurred-hai-phong
+  source: event-vn-chien-dich-dien-bien-phu-tren-khong-1972
+  type: occurred_at
+  target: place-hai-phong
+  valid_time: null
+  evidence:
+  - event_slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+    source_id: src-afhistory-af-mil-053
+    claim_id: principal-actions
+    evidence_mode: claim_linked
+    locator: 1972 - Operation Linebacker II fact sheet
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Hải Phòng là một trong các khu vực mục tiêu của chiến dịch.
+- id: rel-state-formation-resulted-state-vietnam
+  source: event-vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+  type: resulted_in
+  target: polity-state-vietnam
+  valid_time: null
+  evidence:
+  - event_slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
+    source_id: src-history-state-gov-037
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+    assessment_status: supports
+  status: supported
+  notes: Tiến trình tháng 3–7/1949 tạo thành chính quyền Quốc gia Việt Nam.
+- id: rel-viet-minh-participated-dien-bien-phu
+  source: organization-viet-minh
+  type: participated_in
+  target: event-vn-dien-bien-phu-1954
+  valid_time:
+    start:
+      year: 1954
+      month: 3
+      day: 13
+    end:
+      year: 1954
+      month: 5
+      day: 7
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dien-bien-phu-1954
+    source_id: src-baochinhphu-vn-025
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bài viết Chính phủ về ba đợt tấn công Điện Biên Phủ
+    note: Thực thể là một bên trực tiếp tham chiến trong chiến dịch; vai trò cụ thể được thể hiện bằng
+      quan hệ đối đầu riêng.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Thực thể là một bên trực tiếp tham chiến trong chiến dịch; vai trò cụ thể được thể hiện bằng
+    quan hệ đối đầu riêng.
+- id: rel-france-participated-dien-bien-phu
+  source: polity-france
+  type: participated_in
+  target: event-vn-dien-bien-phu-1954
+  valid_time:
+    start:
+      year: 1954
+      month: 3
+      day: 13
+    end:
+      year: 1954
+      month: 5
+      day: 7
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dien-bien-phu-1954
+    source_id: src-baochinhphu-vn-025
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bài viết Chính phủ về ba đợt tấn công Điện Biên Phủ
+    note: Thực thể là một bên trực tiếp tham chiến trong chiến dịch; vai trò cụ thể được thể hiện bằng
+      quan hệ đối đầu riêng.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Thực thể là một bên trực tiếp tham chiến trong chiến dịch; vai trò cụ thể được thể hiện bằng
+    quan hệ đối đầu riêng.
+- id: rel-coup-generals-participated-coup
+  source: organization-coup-generals-1963
+  type: participated_in
+  target: event-vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+  valid_time:
+    start:
+      year: 1963
+      month: 11
+      day: 1
+    end:
+      year: 1963
+      month: 11
+      day: 2
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
+    source_id: src-history-state-gov-044
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+    note: Nhóm tướng lĩnh là chủ thể phát động đảo chính; biên chế không quy kết trách nhiệm cá nhân trong
+      việc sát hại Diệm và Nhu.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-24'
+  status: supported
+  notes: Nhóm tướng lĩnh là chủ thể phát động đảo chính; biên chế không quy kết trách nhiệm cá nhân trong
+    việc sát hại Diệm và Nhu.
+- id: rel-dinh-bo-linh-ruled-dai-viet
+  source: person-dinh-bo-linh
+  type: ruled
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 968
+    end:
+      year: 979
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-dai-co-viet-968
+    source_id: src-dvsktt-bk1-034
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: 'Đại Việt sử ký toàn thư, Bản Kỷ 1, mục năm Mậu Thìn 968: vua lên ngôi, đặt quốc hiệu Đại
+      Cồ Việt'
+    note: Đinh Bộ Lĩnh là vua đầu nhà Đinh của Đại Cồ Việt; mốc kết thúc là năm ông bị sát hại.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  - event_slug: vn-dinh-bo-linh-cung-con-trai-bi-sat-hai-979
+    source_id: src-dvsktt-bk1-034
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: ĐVSKTT Bản kỷ I, tháng 10 năm 979
+    note: Đinh Bộ Lĩnh là vua đầu nhà Đinh của Đại Cồ Việt; mốc kết thúc là năm ông bị sát hại.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Đinh Bộ Lĩnh là vua đầu nhà Đinh của Đại Cồ Việt; mốc kết thúc là năm ông bị sát hại.
+- id: rel-ly-cong-uan-ruled-dai-viet
+  source: person-ly-cong-uan
+  type: ruled
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 1009
+    end: null
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-ly-cong-uan-1009
+    source_id: src-dvsktt-bk2-035
+    claim_id: event-identity
+    evidence_mode: claim_linked
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 2, mở đầu đời Lý Thái Tổ về việc lên ngôi và đổi niên hiệu
+      Thuận Thiên
+    note: Lý Công Uẩn được suy tôn lên ngôi năm 1009. Điểm kết thúc triều đại cá nhân chưa được biên chế
+      trong đồ thị ban đầu, nên không ghi ngày kết thúc.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Công Uẩn được suy tôn lên ngôi năm 1009. Điểm kết thúc triều đại cá nhân chưa được biên chế
+    trong đồ thị ban đầu, nên không ghi ngày kết thúc.
+- id: rel-tong-viet-1075-led-by-ly-thuong-kiet
+  source: event-vn-chien-tranh-tong-viet-1075
+  type: led_by
+  target: person-ly-thuong-kiet
+  valid_time: null
+  evidence:
+  - event_slug: vn-chien-tranh-tong-viet-1075
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, niên biểu chiến tranh Tống–Việt 1075–1077
+    note: ĐVSKTT ghi Lý Thường Kiệt là người chỉ huy chính trong cuộc chiến.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Thường Kiệt là người chỉ huy chính của Đại Việt trong chiến tranh Tống–Việt.
+- id: rel-ly-thuong-kiet-participated-tong-viet-1075
+  source: person-ly-thuong-kiet
+  type: participated_in
+  target: event-vn-chien-tranh-tong-viet-1075
+  valid_time:
+    start:
+      year: 1075
+    end:
+      year: 1077
+    precision: year
+    certainty: approximate
+    calendar: lunar
+  evidence:
+  - event_slug: vn-chien-tranh-tong-viet-1075
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, niên biểu chiến tranh Tống–Việt 1075–1077
+    note: Đoạn niên biểu xác nhận vai trò trực tiếp của Lý Thường Kiệt.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Thường Kiệt tham gia và chỉ huy cuộc chiến 1075–1077.
+- id: rel-ly-thuong-kiet-participated-ung-chau-1076
+  source: person-ly-thuong-kiet
+  type: participated_in
+  target: event-vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
+  valid_time:
+    start:
+      year: 1076
+    end: null
+    precision: year
+    certainty: approximate
+    calendar: lunar
+  evidence:
+  - event_slug: vn-sang-dau-nam-1076-quan-ly-ha-thanh-ung-chau-1076
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục hạ thành Ung Châu
+    note: Nguồn xác nhận Lý Thường Kiệt gắn với chiến dịch Ung Châu; khác biệt niên biểu Việt–Tống không
+      ảnh hưởng vai trò tham gia.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Thường Kiệt tham gia chiến dịch đánh Ung Châu.
+- id: rel-nhu-nguyet-led-by-ly-thuong-kiet
+  source: event-vn-nhu-nguyet-1077
+  type: led_by
+  target: person-ly-thuong-kiet
+  valid_time: null
+  evidence:
+  - event_slug: vn-nhu-nguyet-1077
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, giai đoạn phòng tuyến Như Nguyệt
+    note: Vai trò chỉ huy của Lý Thường Kiệt được hỗ trợ; kết quả trận chiến vẫn là vấn đề tranh luận
+      riêng.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Thường Kiệt chỉ huy phía Đại Việt tại Như Nguyệt; quan hệ không khẳng định kết quả tranh luận
+    của trận chiến.
+- id: rel-nha-tong-fought-dai-viet-1075
+  source: polity-nha-tong
+  type: fought_against
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 1075
+    end:
+      year: 1077
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-chien-tranh-tong-viet-1075
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, niên biểu chiến tranh Tống–Việt 1075–1077
+    note: Niên biểu xác nhận xung đột trực tiếp giữa nhà Tống và Đại Việt.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Nhà Tống và Đại Việt giao chiến trong chiến tranh 1075–1077.
+- id: rel-ly-nhan-tong-founded-quoc-tu-giam
+  source: person-ly-nhan-tong
+  type: founded
+  target: institution-quoc-tu-giam
+  valid_time:
+    start:
+      year: 1076
+    end: null
+    precision: year
+    certainty: approximate
+    calendar: lunar
+  evidence:
+  - event_slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục lập Quốc Tử Giám
+    note: Nguồn ghi việc Lý Nhân Tông lập Quốc Tử Giám.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lý Nhân Tông lập Quốc Tử Giám.
+- id: rel-quoc-tu-giam-event-resulted-institution
+  source: event-vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+  type: resulted_in
+  target: institution-quoc-tu-giam
+  valid_time: null
+  evidence:
+  - event_slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục lập Quốc Tử Giám
+    note: Sự kiện trực tiếp tạo ra cơ quan Quốc Tử Giám.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Sự kiện năm 1076 dẫn đến sự tồn tại của Quốc Tử Giám.
+- id: rel-quoc-tu-giam-located-thang-long
+  source: institution-quoc-tu-giam
+  type: located_at
+  target: place-ha-noi
+  valid_time: null
+  evidence:
+  - event_slug: vn-vua-ly-nhan-tong-lap-ra-quoc-tu-giam-1076
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục lập Quốc Tử Giám
+    note: Cơ quan được lập tại kinh đô Thăng Long, nay là Hà Nội; thực thể đồ thị dùng Hà Nội với biến
+      thể Thăng Long.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Quốc Tử Giám được lập tại Thăng Long.
+- id: rel-ton-si-nghi-commanded-quan-thanh
+  source: person-ton-si-nghi
+  type: commanded
+  target: organization-quan-thanh
+  valid_time:
+    start:
+      year: 1789
+      month: 1
+      day: 28
+    end:
+      year: 1789
+      month: 1
+      day: 30
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, bài Chiến thắng Ngọc Hồi – Đống Đa mồng 5 Tết Kỷ Dậu 1789
+    note: Bài bảo tàng xác nhận Tôn Sĩ Nghị chỉ huy đạo quân Thanh trong chiến dịch.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Tôn Sĩ Nghị chỉ huy đạo quân Thanh trong chiến dịch 1789.
+- id: rel-ton-si-nghi-participated-dong-da
+  source: person-ton-si-nghi
+  type: participated_in
+  target: event-vn-dong-da-1789
+  valid_time: null
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, bài Chiến thắng Ngọc Hồi – Đống Đa mồng 5 Tết Kỷ Dậu 1789
+    note: Tôn Sĩ Nghị là chỉ huy phía Thanh trong diễn biến chiến dịch.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Tôn Sĩ Nghị tham gia chiến dịch Ngọc Hồi – Đống Đa với vai trò chỉ huy phía Thanh.
+- id: rel-ton-si-nghi-fought-nguyen-hue
+  source: person-ton-si-nghi
+  type: fought_against
+  target: person-nguyen-hue
+  valid_time:
+    start:
+      year: 1789
+      month: 1
+      day: 28
+    end:
+      year: 1789
+      month: 1
+      day: 30
+    precision: day
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-dong-da-1789
+    source_id: src-baotanglichsutphcm-040
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Bảo tàng Lịch sử TP.HCM, bài Chiến thắng Ngọc Hồi – Đống Đa mồng 5 Tết Kỷ Dậu 1789
+    note: Bài bảo tàng đối chiếu hai vị chỉ huy Tôn Sĩ Nghị và Quang Trung–Nguyễn Huệ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Tôn Sĩ Nghị và Quang Trung chỉ huy hai phía đối lập trong chiến dịch.
+- id: rel-ma-vien-fought-trung-trac
+  source: person-ma-vien
+  type: fought_against
+  target: person-trung-trac
+  valid_time:
+    start:
+      year: 43
+    end: null
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-ma-vien-43
+    source_id: src-hhs-nahf-038
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, phần Mã Viện dẹp khởi nghĩa
+    note: Nguồn xác nhận Mã Viện đối đầu lực lượng của Trưng Trắc.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Mã Viện đối đầu lực lượng do Trưng Trắc lãnh đạo.
+- id: rel-ma-vien-fought-trung-nhi
+  source: person-ma-vien
+  type: fought_against
+  target: person-trung-nhi
+  valid_time:
+    start:
+      year: 43
+    end: null
+    precision: year
+    certainty: established
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-ma-vien-43
+    source_id: src-hhs-nahf-038
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Hậu Hán thư, quyển 86 Nam Man Tây Nam Di truyện, phần Mã Viện dẹp khởi nghĩa
+    note: Nguồn xác nhận Mã Viện đối đầu lực lượng của hai chị em Trưng.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Mã Viện đối đầu lực lượng do Trưng Nhị cùng lãnh đạo.
+- id: rel-le-hoan-ruled-dai-viet
+  source: person-le-hoan
+  type: ruled
+  target: polity-dai-viet
+  valid_time:
+    start:
+      year: 980
+    end:
+      year: 1005
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-le-hoan-980
+    source_id: src-dvsktt-bk1-034
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 1, mục Lê Hoàn lên ngôi
+    note: Nguồn xác nhận Lê Hoàn lên ngôi hoàng đế và cai trị Đại Cồ Việt.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lê Hoàn cai trị Đại Cồ Việt từ khi lên ngôi năm 980.
+- id: rel-van-mieu-founded-by-ly-thanh-tong
+  source: person-ly-thanh-tong
+  type: founded
+  target: institution-van-mieu
+  valid_time:
+    start:
+      year: 1070
+    end: null
+    precision: year
+    certainty: approximate
+    calendar: lunar
+  evidence:
+  - event_slug: vn-temple-of-literature-1070
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục Văn Miếu
+    note: Nguồn hỗ trợ việc xây Văn Miếu dưới Lý Thánh Tông, nhưng sự kiện chuẩn chưa được rà soát đầy
+      đủ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: partial
+  notes: Lý Thánh Tông gắn với việc xây Văn Miếu; quan hệ chỉ được xếp một phần vì sự kiện gốc chưa được
+    rà soát đầy đủ.
+- id: rel-van-mieu-located-thang-long
+  source: institution-van-mieu
+  type: located_at
+  target: place-ha-noi
+  valid_time: null
+  evidence:
+  - event_slug: vn-temple-of-literature-1070
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục Văn Miếu
+    note: Văn Miếu nằm tại Thăng Long/Hà Nội theo biên chế hiện có, nhưng sự kiện gốc chưa được rà soát
+      đầy đủ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: partial
+  notes: Văn Miếu nằm tại Thăng Long/Hà Nội; vị trí chính xác cần đối chiếu thêm.
+- id: rel-dinh-bo-linh-participated-su-quan
+  source: person-dinh-bo-linh
+  type: participated_in
+  target: event-vn-loan-12-su-quan-944
+  valid_time:
+    start:
+      year: 944
+    end: null
+    precision: year
+    certainty: traditional
+    calendar: lunar
+  evidence:
+  - event_slug: vn-loan-12-su-quan-944
+    source_id: src-vi-wikipedia-org-004
+    evidence_mode: direct_source
+    assessment_status: partial
+    locator: Biên chế hiện có về loạn 12 sứ quân và niên biểu quy ước
+    note: Vai trò của Đinh Bộ Lĩnh thuộc truyền thống sử liệu muộn; niên biểu 944 là quy ước và không
+      được xử lý như mốc đã xác lập.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: traditional
+  notes: Truyền thống sử liệu gắn Đinh Bộ Lĩnh với quá trình dẹp loạn 12 sứ quân; niên biểu và cấu hình
+    các sứ quân không được xem là đã xác lập.
+- id: rel-su-quan-contributed-dai-co-viet
+  source: event-vn-loan-12-su-quan-944
+  type: contributed_to
+  target: event-vn-dai-co-viet-968
+  valid_time: null
+  evidence:
+  - event_slug: vn-dai-co-viet-968
+    source_id: src-dvsktt-bk1-034
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 1, đoạn trước mục Mậu Thìn 968 về dẹp các sứ quân
+    note: Việc dẹp các sứ quân đi trước và tạo điều kiện cho việc lên ngôi, nhưng quan hệ nhân quả chi
+      tiết chỉ được hỗ trợ một phần.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: partial
+  notes: Quá trình dẹp loạn sứ quân tạo điều kiện cho việc thành lập Đại Cồ Việt.
+- id: rel-phung-hung-participated-phung-hung-776
+  source: person-phung-hung
+  type: participated_in
+  target: event-vn-khoi-nghia-phung-hung-776
+  valid_time:
+    start:
+      year: 791
+    end: null
+    precision: year
+    certainty: traditional
+    calendar: lunar
+  evidence:
+  - event_slug: vn-khoi-nghia-phung-hung-776
+    source_id: src-vi-wikipedia-org-004
+    evidence_mode: direct_source
+    assessment_status: partial
+    locator: Biên chế hiện có về khởi nghĩa Phùng Hưng
+    note: Thuật ngữ truyền thống gắn cuộc khởi nghĩa với Phùng Hưng, nhưng ghi chép Đường khác biệt và
+      không cho phép nâng thành quan hệ xác lập.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: traditional
+  notes: Theo truyền thống Việt, Phùng Hưng là thủ lĩnh cuộc khởi nghĩa; quan hệ được giữ ở dạng truyền
+    thống.
+- id: rel-phung-hung-fought-nha-duong
+  source: person-phung-hung
+  type: fought_against
+  target: polity-nha-duong
+  valid_time:
+    start:
+      year: 791
+    end: null
+    precision: year
+    certainty: traditional
+    calendar: lunar
+  evidence:
+  - event_slug: vn-khoi-nghia-phung-hung-776
+    source_id: src-vi-wikipedia-org-004
+    evidence_mode: direct_source
+    assessment_status: partial
+    locator: Biên chế hiện có về khởi nghĩa Phùng Hưng chống quyền đô hộ nhà Đường
+    note: Cuộc đối đầu với nhà Đường thuộc truyền thống lịch sử; danh tính thủ lĩnh vẫn có khác biệt nguồn.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: traditional
+  notes: Theo truyền thống, Phùng Hưng chống lại quyền đô hộ nhà Đường.
+- id: rel-ba-trieu-participated-lady-trieu-248
+  source: person-ba-trieu
+  type: participated_in
+  target: event-vn-lady-trieu-248
+  valid_time:
+    start:
+      year: 248
+    end: null
+    precision: year
+    certainty: traditional
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-lady-trieu-248
+    source_id: src-britannica-com-001
+    evidence_mode: direct_source
+    assessment_status: partial
+    locator: Biên chế hiện có về khởi nghĩa Bà Triệu năm 248
+    note: Cuộc khởi nghĩa được ghi trong sử Ngô nhưng nhân vật Bà Triệu chỉ rõ trong truyền thống Việt
+      muộn.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: traditional
+  notes: Theo truyền thống Việt, Bà Triệu là thủ lĩnh khởi nghĩa năm 248.
+- id: rel-ba-trieu-fought-dong-ngo
+  source: person-ba-trieu
+  type: fought_against
+  target: polity-dong-ngo
+  valid_time:
+    start:
+      year: 248
+    end: null
+    precision: year
+    certainty: traditional
+    calendar: gregorian
+  evidence:
+  - event_slug: vn-lady-trieu-248
+    source_id: src-britannica-com-001
+    evidence_mode: direct_source
+    assessment_status: partial
+    locator: Biên chế hiện có về khởi nghĩa năm 248 chống nhà Ngô
+    note: Cuộc khởi nghĩa chống nhà Ngô là có thật nhưng vai trò của Bà Triệu thuộc truyền thống muộn.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: traditional
+  notes: Theo truyền thống, Bà Triệu lãnh đạo cuộc khởi nghĩa chống nhà Đông Ngô.
+- id: rel-nhu-nguyet-part-of-tong-viet
+  source: event-vn-chien-tranh-tong-viet-1075
+  type: contributed_to
+  target: event-vn-nhu-nguyet-1077
+  valid_time: null
+  evidence:
+  - event_slug: vn-chien-tranh-tong-viet-1075
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, niên biểu chiến tranh Tống–Việt 1075–1077
+    note: Chiến dịch 1075–1077 phát triển thành đối đầu tại Như Nguyệt; quan hệ không khẳng định kết quả
+      tranh luận.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: partial
+  notes: Chiến tranh Tống–Việt phát triển tới trận Như Nguyệt; đây là liên hệ bối cảnh, không phải khẳng
+    định kết quả trận chiến.
+- id: rel-le-hoan-participated-le-hoan-980
+  source: person-le-hoan
+  type: participated_in
+  target: event-vn-le-hoan-980
+  valid_time:
+    start:
+      year: 980
+    end: null
+    precision: year
+    certainty: established
+    calendar: lunar
+  evidence:
+  - event_slug: vn-le-hoan-980
+    source_id: src-dvsktt-bk1-034
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 1, mục Lê Hoàn lên ngôi
+    note: Lê Hoàn là chủ thể trung tâm của sự kiện lên ngôi năm 980.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: supported
+  notes: Lê Hoàn là người lên ngôi trong sự kiện chuyển giao triều đại năm 980.
+- id: rel-van-mieu-event-resulted-institution
+  source: event-vn-temple-of-literature-1070
+  type: resulted_in
+  target: institution-van-mieu
+  valid_time: null
+  evidence:
+  - event_slug: vn-temple-of-literature-1070
+    source_id: src-dvsktt-bk3-036
+    evidence_mode: direct_source
+    assessment_status: supports
+    locator: Đại Việt sử ký toàn thư, Bản Kỷ 3, mục Văn Miếu
+    note: Sự kiện xây dựng dẫn đến sự tồn tại của Văn Miếu, nhưng sự kiện chuẩn chưa được rà soát đầy
+      đủ.
+    reviewer: devin-cli
+    reviewer_type: automated
+    assessed_at: '2026-12-25'
+  status: partial
+  notes: Sự kiện xây dựng năm 1070 dẫn đến Văn Miếu; xếp một phần vì sự kiện gốc chưa được rà soát đầy
+    đủ.

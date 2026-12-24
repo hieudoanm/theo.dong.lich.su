@@ -1,0 +1,6 @@
+.next
+out
+node_modules
+coverage
+src/data/vietnam-events.json
+src/data/vietnam-knowledge-graph.json
