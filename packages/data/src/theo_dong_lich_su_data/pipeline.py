@@ -81,7 +81,26 @@ V3_EVENT_TYPES = {
 }
 V3_HISTORICAL_STATUSES = {"established", "disputed", "traditional", "uncertain"}
 V3_SOURCE_TYPES = {"primary", "secondary", "reference", "archival", "academic", "other"}
-V3_VERIFICATION_STATES = {"pending", "partial", "verified"}
+# Source-level verification lifecycle (Phase 4). Describes how far the
+# *source itself* has been checked — never whether it supports a claim;
+# claim support is recorded per-citation via ``claim_status``.
+#   pending            — registered, nothing checked
+#   discovered         — located/identified, metadata not yet confirmed
+#   metadata_verified  — title/author/publisher/date established
+#   content_accessed   — relevant content actually opened and located
+#   unverifiable       — assessed and found unverifiable or inaccessible
+V3_VERIFICATION_STATES = {
+    "pending",
+    "discovered",
+    "metadata_verified",
+    "content_accessed",
+    "unverifiable",
+}
+_BIO_INTRO_RE = re.compile(
+    r"^[A-Z\u00c0-\u1ef8][^,]{2,60}\s*\((chữ|tên|tên húy|tên thật|tự|hiệu)"
+)
+_GEO_INTRO_RE = re.compile(r"^Nước Việt Nam, với đường bờ biển dài")
+
 V3_CITATION_SUPPORTS = {
     "date",
     "title",
@@ -91,11 +110,21 @@ V3_CITATION_SUPPORTS = {
     "historical_status",
 }
 V3_CLAIM_STATUSES = {
-    "referenced",   # cited but content not checked
-    "accessed",     # source opened and relevant
-    "supports",     # supports the stated claim(s)
-    "partial",      # partially supports the claim(s)
-    "contradicts",  # conflicts with the claim(s)
+    "referenced",      # cited but content not checked
+    "accessed",        # source opened and relevant
+    "supports",        # supports the stated claim(s)
+    "partial",         # partially supports the claim(s)
+    "contradicts",     # conflicts with the claim(s)
+    "cannot_assess",   # assessed but support cannot be determined
+}
+V3_CITATION_FIELDS = {
+    "source",
+    "supports",
+    "locator",
+    "note",
+    "claim_status",
+    "reviewer",
+    "verified_at",
 }
 V3_CONTEXT_FIELDS = {"background", "outcome", "significance"}
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -507,7 +536,7 @@ def _validate_v3_events(
                     if not isinstance(citation, dict):
                         errors.append(f"{label}: citation must be a mapping")
                         continue
-                    extra_c = set(citation) - {"source", "supports", "locator", "note", "claim_status"}
+                    extra_c = set(citation) - V3_CITATION_FIELDS
                     if extra_c:
                         errors.append(f"{label}: citation unknown fields {sorted(extra_c)}")
                     cited = citation.get("source")
@@ -523,9 +552,17 @@ def _validate_v3_events(
                             invalid_s = [s for s in supports if s not in V3_CITATION_SUPPORTS]
                             if invalid_s:
                                 errors.append(f"{label}: unsupported citation supports {invalid_s!r}")
-                    for field in ("locator", "note"):
+                    for field in ("locator", "note", "reviewer"):
                         if field in citation and not isinstance(citation[field], str):
                             errors.append(f"{label}: citation {field} must be a string")
+                    verified_at = citation.get("verified_at")
+                    if verified_at is not None and (
+                        not isinstance(verified_at, str)
+                        or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", verified_at)
+                    ):
+                        errors.append(
+                            f"{label}: citation verified_at must be an ISO date (YYYY-MM-DD)"
+                        )
                     claim_status = citation.get("claim_status")
                     if claim_status is not None and claim_status not in V3_CLAIM_STATUSES:
                         errors.append(
@@ -608,6 +645,10 @@ def _content_warnings(
             warnings.append(f"{label}: duplicate title {title!r}")
         if summary == title:
             warnings.append(f"{label}: summary identical to title")
+        elif _BIO_INTRO_RE.match(summary):
+            warnings.append(f"{label}: summary is a biographical introduction")
+        elif _GEO_INTRO_RE.match(summary):
+            warnings.append(f"{label}: summary is a generic geography introduction")
         elif 0 < len(summary.split()) < 12:
             warnings.append(f"{label}: very short summary ({len(summary.split())} words)")
         if summary and not re.search(r"[.!?…][\"'”’]?$", summary):
@@ -643,9 +684,31 @@ def _content_warnings(
                 warnings.append(f"{label}: no citations")
             else:
                 for citation in citations:
-                    if isinstance(citation, dict) and not citation.get("supports"):
+                    if not isinstance(citation, dict):
+                        continue
+                    cited = citation.get("source")
+                    if not citation.get("supports"):
                         warnings.append(
-                            f"{label}: citation {citation.get('source')!r} lacks supports claim list"
+                            f"{label}: citation {cited!r} lacks supports claim list"
+                        )
+                    claim_status = citation.get("claim_status")
+                    if claim_status in {"supports", "partial", "contradicts"} and not citation.get("supports"):
+                        warnings.append(
+                            f"{label}: citation {cited!r} claims {claim_status!r} without claim attribution"
+                        )
+                    if claim_status in {"supports", "partial", "contradicts"} and not citation.get("verified_at"):
+                        warnings.append(
+                            f"{label}: citation {cited!r} is {claim_status!r} without verified_at"
+                        )
+                    source = registry_by_id.get(cited) or {}
+                    src_verification = source.get("verification", "pending")
+                    if (
+                        claim_status in {"supports", "partial", "contradicts"}
+                        and src_verification in {"pending", "discovered", "metadata_verified"}
+                    ):
+                        warnings.append(
+                            f"{label}: citation {cited!r} claims {claim_status!r} "
+                            f"but source verification is {src_verification!r}"
                         )
         elif (
             month is not None
@@ -712,6 +775,14 @@ def _content_warnings(
             if source.get("id") not in cited_ids:
                 warnings.append(
                     f"source {source.get('id')!r} is never cited by any event"
+                )
+            missing_meta = [
+                f for f in ("title", "author", "publisher", "year")
+                if f not in source
+            ]
+            if missing_meta:
+                warnings.append(
+                    f"source {source.get('id')!r} lacks metadata fields {missing_meta}"
                 )
 
     return warnings

@@ -8,6 +8,12 @@ import yaml
 from .logger import get_logger
 from .migration import migrate_bundle
 from .review import build_ledger, review_report, write_ledger
+from .reviews import (
+    DEFAULT_REVIEWS_PATH,
+    load_reviews,
+    review_map,
+    validate_reviews,
+)
 from .pipeline import (
     DEFAULT_EVENTS_PATH,
     build_bundle,
@@ -48,16 +54,25 @@ def build_parser() -> argparse.ArgumentParser:
 
     ledger = subparsers.add_parser(
         "review-ledger",
-        help="write the Phase 3 review ledger CSV next to docs/data-quality",
+        help="write the Phase 4 review ledger CSV next to docs/data-quality",
     )
     ledger.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    ledger.add_argument("--reviews", type=Path, default=DEFAULT_REVIEWS_PATH)
     ledger.add_argument("--output", type=Path, default=None)
 
     report = subparsers.add_parser(
         "review-report",
-        help="print the Phase 3 review status summary",
+        help="print the Phase 4 review status summary",
     )
     report.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    report.add_argument("--reviews", type=Path, default=DEFAULT_REVIEWS_PATH)
+
+    check = subparsers.add_parser(
+        "review-check",
+        help="validate the editorial review-records file",
+    )
+    check.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    check.add_argument("--reviews", type=Path, default=DEFAULT_REVIEWS_PATH)
     return parser
 
 
@@ -109,12 +124,28 @@ def main() -> int:
         )
         return 0
 
+    if args.command == "review-check":
+        reviews_doc = load_reviews(args.reviews)
+        slugs = {e["slug"] for e in bundle["events"] if isinstance(e, dict)}
+        errors = validate_reviews(reviews_doc, slugs)
+        for error in errors:
+            logger.error("%s", error)
+        if errors:
+            return 1
+        logger.info(
+            "review records valid: %s records for %s events",
+            len(reviews_doc.get("reviews") or []),
+            len(slugs),
+        )
+        return 0
+
     if args.command == "review-ledger":
         events = build_events(bundle["events"])
-        rows = build_ledger(events)
+        records = review_map(load_reviews(args.reviews))
+        rows = build_ledger(events, records)
         output = args.output or (
             Path(__file__).resolve().parents[4]
-            / "docs/data-quality/phase-3-review-ledger.csv"
+            / "docs/data-quality/phase-4-review-ledger.csv"
         )
         write_ledger(rows, output)
         logger.info("wrote %s ledger rows -> %s", len(rows), output)
@@ -122,8 +153,9 @@ def main() -> int:
 
     if args.command == "review-report":
         events = build_events(bundle["events"])
-        rows = build_ledger(events)
-        report = review_report(events, rows)
+        records = review_map(load_reviews(args.reviews))
+        rows = build_ledger(events, records)
+        report = review_report(events, rows, bundle.get("sources"))
         for section, counts in report.items():
             if section == "total_events":
                 continue

@@ -27,7 +27,7 @@ deterministically (see `docs/data-quality/phase-2-design.md`).
 | `year` | int | optional publication year |
 | `source_type` | enum | `primary`, `secondary`, `reference`, `archival`, `academic`, `other` |
 | `language` | string | optional ISO-639-1 |
-| `verification` | enum | `pending` (default), `partial`, `verified` |
+| `verification` | enum | source-level lifecycle: `pending`, `discovered`, `metadata_verified`, `content_accessed`, `unverifiable` (Phase 4; see `docs/data-quality/phase-4-design.md`) |
 
 ## Event (v3)
 
@@ -79,20 +79,36 @@ citations:
     supports: [date, summary]          # optional claim list
     locator: "mục năm 938"             # optional
     note: …                            # optional
-    claim_status: referenced            # optional: referenced|supports|partial|contradicts
+    claim_status: referenced            # optional: referenced|accessed|supports|partial|contradicts|cannot_assess
+    reviewer: …                          # optional
+    verified_at: "2026-01-01"            # optional ISO date; required for supports/partial/contradicts
 ```
 
 A citation without `supports` is legal but warns — it means "referenced,
 support unverified". `claim_status` records a per-claim assessment
-(`referenced` → `supports`/`partial`/`contradicts`); see
+(`referenced` → `accessed` → `supports`/`partial`/`contradicts`/
+`cannot_assess`); `supports`/`partial`/`contradicts` require both a
+`supports` claim list and `verified_at`. Source `verification` describes
+how far the *source itself* was checked — never claim support; see
 `docs/data-quality/source-verification-guidelines.md`.
+
+## Review records (Phase 4)
+
+`packages/data/reviews/vietnam.yaml` holds one explicit editorial record
+per event (`slug`, `status`, per-dimension `assessments`, `notes`,
+`questions`, optional `reviewer`/`reviewed_at`). Review statuses:
+`not_reviewed`, `needs_source`, `source_found`, `date_reviewed`,
+`content_reviewed`, `fully_reviewed`, `disputed`, `unverifiable`.
+Records are validated by `reviews.py` — every event must have exactly
+one record; reviewer metadata is only recorded when supplied by an
+actual review.
 
 ## Review ledger
 
-`docs/data-quality/phase-3-review-ledger.csv` holds one row per event
+`docs/data-quality/phase-4-review-ledger.csv` holds one row per event
 with editorial workflow statuses (`review_status`, `content_status`,
-`date_status`, `type_status`, `source_status`, …). Statuses describe
-review progress, **not** historical truth. Regenerate with
+`date_status`, `type_status`, `source_status`, `batch`, …). Statuses
+describe review progress, **not** historical truth. Regenerate with
 `pnpm data:review-ledger` / `tdls-data review-ledger`; summarize with
 `pnpm data:review-report`.
 
@@ -116,6 +132,7 @@ CSV export keeps the v2 columns and appends `type`,
   precision mismatches, `end < start`, citations to unknown sources,
   invalid URLs, unresolved era refs, bad tags.
 - **Warnings (non-fatal)**: citations without `supports`, `pending`
-  sources, non-`established` certainty/status, `type: other`,
-  `summary == title`, shared boilerplate summaries, year-outside-era,
-  wiki→year-article, generic chronology sources.
+  or `discovered` sources, non-`established` certainty/status,
+  `type: other`, `summary == title`, bio/geography-intro summaries,
+  shared boilerplate summaries, year-outside-era, wiki→year-article,
+  generic chronology sources.

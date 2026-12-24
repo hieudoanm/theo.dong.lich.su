@@ -1,4 +1,4 @@
-"""Phase 3 review ledger tests — completeness, vocabulary, dataset integrity."""
+"""Phase 4 review ledger tests — completeness, vocabulary, dataset integrity."""
 
 import csv
 from collections import Counter
@@ -14,10 +14,11 @@ from theo_dong_lich_su_data.review import (
     ledger_row,
     review_report,
 )
+from theo_dong_lich_su_data.reviews import load_reviews, review_map
 
 DATA_DIR = Path(__file__).resolve().parents[1]
 LEDGER_PATH = (
-    DATA_DIR.parents[1] / "docs/data-quality/phase-3-review-ledger.csv"
+    DATA_DIR.parents[1] / "docs/data-quality/phase-4-review-ledger.csv"
 )
 
 REVIEW_STATUSES = {
@@ -39,7 +40,8 @@ def bundle():
 
 @pytest.fixture(scope="module")
 def ledger_rows(bundle):
-    return build_ledger(bundle["events"])
+    records = review_map(load_reviews())
+    return build_ledger(bundle["events"], records)
 
 
 def test_ledger_has_one_row_per_event(bundle, ledger_rows):
@@ -69,6 +71,8 @@ def test_ledger_vocabularies_are_controlled(bundle, ledger_rows):
             "traditional",
             "uncertain",
             "reviewed",
+            "corrected",
+            "precision_reduced",
         },
         "content_status": {
             "unreviewed",
@@ -76,6 +80,9 @@ def test_ledger_vocabularies_are_controlled(bundle, ledger_rows):
             "thin",
             "truncated",
             "bio_intro",
+            "geo_intro",
+            "title_only",
+            "flagged",
             "boilerplate",
             "unassessed",
         },
@@ -85,6 +92,8 @@ def test_ledger_vocabularies_are_controlled(bundle, ledger_rows):
             "referenced_only",
             "claim_attributed",
             "verified",
+            "accessed",
+            "gaps_documented",
         },
         "historical_status": {"established", "traditional", "disputed", "uncertain"},
     }
@@ -97,8 +106,15 @@ def test_ledger_vocabularies_are_controlled(bundle, ledger_rows):
 
 def test_disputed_event_is_flagged_in_ledger(ledger_rows):
     disputed = [r for r in ledger_rows if r["historical_status"] == "disputed"]
-    assert len(disputed) == 1
-    assert disputed[0]["review_status"] == "disputed"
+    assert len(disputed) >= 1
+    assert all(r["review_status"] == "disputed" for r in disputed)
+
+
+def test_tonkin_second_incident_is_disputed(ledger_rows):
+    by_slug = {r["slug"]: r for r in ledger_rows}
+    row = by_slug["vn-va-4-thang-8-my-dung-nen-su-kien-vinh-bac-bo-cho-rang-t-1964"]
+    assert row["historical_status"] == "disputed"
+    assert row["review_status"] == "disputed"
 
 
 def test_corrected_events_marked_content_reviewed(bundle, ledger_rows):

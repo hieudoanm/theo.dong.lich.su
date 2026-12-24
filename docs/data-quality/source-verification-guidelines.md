@@ -1,8 +1,9 @@
 # Source Verification Guidelines
 
-How sources are assessed in Phase 3. These are guidelines for human and
-agent reviewers; they are not mechanically enforced beyond structural
-validation.
+How sources and citations are assessed across the Phase 3–4 review
+work. These are guidelines for human and agent reviewers; they are not
+mechanically enforced beyond structural validation. Phase 4 defined the
+implemented model — see `phase-4-design.md` for the full design.
 
 ## 1. Source hierarchy
 
@@ -44,20 +45,23 @@ For every registry entry, assess and record (do not fabricate):
 | Relevant to Vietnamese history | Yes/no |
 | Content locatable | Can the relevant passage actually be found? |
 
-## 3. Verification states
+## 3. Source verification states
 
-The `verification` field expresses **how far verification has progressed**,
-not source quality:
+The `verification` field expresses **how far verification of the
+source itself has progressed**, not source quality and never claim
+support. Implemented values (`V3_VERIFICATION_STATES`):
 
 | Value | Meaning |
 |---|---|
 | `pending` | Registered; not yet assessed |
-| `discovered` | Located; metadata partially known |
-| `metadata_verified` | Title/author/publisher confirmed |
-| `content_accessed` | Relevant content actually read |
-| `claim_supported` | Source text supports the specific claims cited |
-| `contradicted` | Source conflicts with the dataset's claims |
-| `unverifiable` | Could not be accessed or assessed |
+| `discovered` | Located/identified; metadata not yet confirmed |
+| `metadata_verified` | Title/author/publisher/date established |
+| `content_accessed` | Relevant content actually opened and located |
+| `unverifiable` | Assessed and found unverifiable or inaccessible |
+
+Claim support is **not** a source state. It lives per-citation via
+`claim_status` (below). A source with verified metadata but
+inaccessible content must never be treated as supporting an event.
 
 A URL resolving does **not** imply content was accessed or claims
 supported.
@@ -67,22 +71,31 @@ supported.
 Each citation may carry:
 
 - `supports` — list of claim keys this source backs for this event
-  (e.g. `date`, `summary`, `context.background`, `significance`).
+  (`date`, `title`, `summary`, `context`, `type`,
+  `historical_status`).
 - `locator` — chapter/section/page **only if actually known**; never
   invented.
 - `note` — reviewer note on what the source says.
-- `claim_status` — per-claim assessment:
-  `referenced` (cited, not checked) · `supports` (checked, backs the
-  claim) · `partial` (backs part) · `contradicts` (conflicts).
+- `claim_status` — per-citation assessment:
+  `referenced` (cited, not checked) · `accessed` (opened and relevant)
+  · `supports` (backs the stated claim(s)) · `partial` (backs part) ·
+  `contradicts` (conflicts) · `cannot_assess` (assessed, support
+  undetermined).
+- `reviewer` / `verified_at` — only when actually supplied by a review
+  operation; `verified_at` is required for `supports`/`partial`/
+  `contradicts`.
 
 Rules:
 
 - Every citation must reference a registered source.
 - `supports` must name the actual claims supported — a source may back
-  the date but not the significance.
+  the date but not the interpretation.
 - Conflicting sources must remain distinguishable; do not merge them.
 - A citation without `supports`/`claim_status` is `referenced_only` in
   the review ledger — it asserts nothing verified.
+- Do not promote a source to a higher `verification` state merely
+  because one citation was assessed; states reflect the source check
+  itself.
 
 ## 5. Date verification rules
 

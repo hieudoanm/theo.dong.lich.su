@@ -36,29 +36,26 @@ def test_build_events_sorts_by_year() -> None:
     assert years == sorted(years)
 
 
-def test_same_year_events_have_distinct_months() -> None:
+def test_same_year_events_have_deterministic_order() -> None:
+    # Phase 4: months carry real dates, so multiple events may share a
+    # year+month; ordering must remain deterministic via the slug tiebreaker.
     bundle = load_bundle(DEFAULT_EVENTS_PATH)
-    result = validate_bundle(bundle)
-    assert result.errors == []
-    by_year: dict[int, list[int]] = {}
-    for event in build_bundle(bundle)["events"]:
-        if event.get("month") is not None and isinstance(event.get("year"), int):
-            by_year.setdefault(event["year"], []).append(event["month"])
-    for months in by_year.values():
-        assert len(months) == len(set(months))
+    events = build_bundle(bundle)["events"]
+    keys = [
+        (e["year"], e.get("month") or 0, e["slug"])
+        for e in events
+        if isinstance(e.get("year"), int)
+    ]
+    assert keys == sorted(keys)
 
 
-def test_events_sharing_a_year_all_declare_month() -> None:
+def test_declared_months_are_valid() -> None:
+    # Phase 4: real dates may collide within a year; only validity is required.
     bundle = load_bundle(DEFAULT_EVENTS_PATH)
-    by_year: dict[int, list[dict]] = {}
     for event in build_bundle(bundle)["events"]:
-        if isinstance(event.get("year"), int):
-            by_year.setdefault(event["year"], []).append(event)
-    for group in by_year.values():
-        month_events = [e for e in group if e.get("month") is not None]
-        # v3: months are optional per-event; only require consistency among
-        # events that do carry an established month precision.
-        assert len(month_events) == len({e["month"] for e in month_events})
+        month = event.get("month")
+        if month is not None:
+            assert isinstance(month, int) and 1 <= month <= 12
 
 
 def test_wiki_must_be_valid_url() -> None:

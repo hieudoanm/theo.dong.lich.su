@@ -15,7 +15,7 @@ SOURCE = {
     "url": "https://example.com/source",
     "source_type": "secondary",
     "language": "vi",
-    "verification": "verified",
+    "verification": "content_accessed",
 }
 
 

@@ -10,6 +10,7 @@ from .pipeline import (
     validate_bundle,
     validate_events,
 )
+from .reviews import load_reviews, review_map, validate_reviews
 
 __all__ = [
     "ColoredFormatter",
@@ -17,8 +18,11 @@ __all__ = [
     "build_events",
     "load_bundle",
     "load_events",
+    "load_reviews",
     "migrate_bundle",
+    "review_map",
     "validate_bundle",
     "validate_events",
+    "validate_reviews",
     "get_logger",
 ]

@@ -1,54 +1,29 @@
-"""Phase 3 review ledger — per-event editorial status classification.
+"""Phase 3/4 review ledger — per-event editorial status classification.
 
-Generates ``docs/data-quality/phase-3-review-ledger.csv`` and summary
+Generates ``docs/data-quality/phase-4-review-ledger.csv`` and summary
 reports. Statuses describe *editorial workflow progress*, never historical
-truth: an event marked ``content_reviewed`` had its description rewritten
-by a reviewer; it is not thereby historically verified.
+truth.
+
+Phase 4 change: explicit review records (``reviews.py`` /
+``packages/data/reviews/vietnam.yaml``) are the source of truth for
+reviewed dimensions. Heuristics only fill dimensions no reviewer has
+assessed — a well-formed summary is not evidence of review.
 """
 
 from __future__ import annotations
 
 import csv
 import re
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
-REVIEWED_AT = "2025-12-24"
-REVIEWED_BY = "devin-phase3"
-
-# Events whose summaries/types were corrected in the Phase 3 batch.
-CONTENT_REVIEWED_SLUGS = {
-    "vn-co-loa-citadel-257",
-    "vn-au-lac-257",
-    "vn-ly-nam-de-544",
-    "vn-ly-bon-emperor-544",
-    "vn-trieu-quang-phuc-548",
-    "vn-dinh-bo-linh-968",
-    "vn-dai-co-viet-968",
-    "vn-le-hoan-980",
-    "vn-ly-thanh-tong-1054",
-    "vn-tran-thai-tong-1225",
-    "vn-tran-dynasty-1226",
-    "vn-ho-quy-ly-1400",
-    "vn-le-thanh-tong-1460",
-    "vn-trinh-nguyen-war-1627",
-    "vn-gia-long-unify-1802",
-    "vn-hue-citadel-1804",
-    "vn-gia-long-code-1815",
-    "vn-duy-tan-hoi-1904",
-    "vn-u23-asian-cup-2018",
-    "vn-seagames-31-2022",
-    "vn-an-duong-vuong-thon-tinh-van-lang-thanh-lap-quoc-gia-au-207",
-    "vn-trieu-da-xam-luoc-nuoc-au-lac-sap-nhap-vao-quoc-gia-nam-179",
-    "vn-tcn-ong-danh-bai-an-duong-vuong-va-sap-nhap-au-lac-vao-179",
-    "vn-khoi-nghia-luong-long-178",
-    "vn-luu-du-ep-tan-cung-de-nhuong-ngoi-lap-ra-nha-luu-tong-420",
-    "vn-tieu-dien-phe-truat-tieu-bao-dung-thanh-lap-nha-luong-502",
-}
+from .reviews import ASSESSMENT_VOCABULARY, REVIEW_STATUSES, era_batch
 
 LEDGER_FIELDS = [
     "slug",
     "review_status",
+    "batch",
     "identity_status",
     "date_status",
     "content_status",
@@ -61,9 +36,24 @@ LEDGER_FIELDS = [
 ]
 
 _BIO_RE = re.compile(r"^[A-ZÀ-Ỹ][^,]{2,60}\s*\((chữ|tên|tên húy|tên thật|tự|hiệu)")
+_GEO_RE = re.compile(r"^Nước Việt Nam, với đường bờ biển dài")
 
 
-def _date_status(event: dict[str, Any]) -> str:
+def _heuristic_content(event: dict[str, Any]) -> str:
+    summary = str(event.get("summary", "")).strip()
+    title = str(event.get("title", "")).strip()
+    if summary == title:
+        return "title_only"
+    if _BIO_RE.match(summary):
+        return "bio_intro"
+    if _GEO_RE.match(summary):
+        return "geo_intro"
+    if summary and not re.search(r"[.!?…][\"'”’]?$", summary):
+        return "truncated"
+    return "unreviewed"
+
+
+def _heuristic_date(event: dict[str, Any]) -> str:
     certainty = (event.get("date") or {}).get("certainty", "established")
     return {
         "established": "established_unverified",
@@ -74,71 +64,130 @@ def _date_status(event: dict[str, Any]) -> str:
     }.get(certainty, "unassessed")
 
 
-def _content_status(event: dict[str, Any]) -> str:
-    summary = str(event.get("summary", "")).strip()
-    title = str(event.get("title", "")).strip()
-    if summary == title:
-        return "thin"
-    if _BIO_RE.match(summary):
-        return "bio_intro"
-    if summary and not re.search(r"[.!?…][\"'”’]?$", summary):
-        return "truncated"
-    return "unreviewed"
-
-
-def _source_status(event: dict[str, Any]) -> str:
+def _heuristic_source(event: dict[str, Any]) -> str:
     citations = event.get("citations") or []
     if not citations:
         return "missing"
-    if any(c.get("supports") or c.get("claim_status") == "supports" for c in citations if isinstance(c, dict)):
+    if any(
+        c.get("supports") or c.get("claim_status") in {"supports", "partial", "contradicts"}
+        for c in citations
+        if isinstance(c, dict)
+    ):
         return "claim_attributed"
     return "referenced_only"
 
 
-def ledger_row(event: dict[str, Any]) -> dict[str, str]:
-    slug = event["slug"]
-    reviewed = slug in CONTENT_REVIEWED_SLUGS
-    status = event.get("historical_status", "established")
+# Map explicit review-record assessments onto ledger vocabulary. Values
+# already inside the assessment vocabulary pass through unchanged.
+_IDENTITY_MAP = {"confirmed": "verified", "rejected": "questionable"}
+_DATE_MAP = {
+    "consistent": "established_unverified",
+    "corrected": "corrected",
+    "precision_reduced": "precision_reduced",
+    "disputed_documented": "disputed",
+}
+_CONTENT_MAP = {
+    "confirmed": "unreviewed",
+    "rewritten": "rewritten",
+    "flagged": "flagged",
+}
+_TYPE_MAP = {"confirmed": "reviewed", "corrected": "reviewed", "ambiguous": "ambiguous"}
+_SOURCE_MAP = {
+    "referenced": "referenced_only",
+    "accessed": "accessed",
+    "claim_assessed": "claim_attributed",
+    "gaps_documented": "gaps_documented",
+}
 
-    if status == "disputed":
+
+def _assessed(record: dict[str, Any] | None, field: str) -> str | None:
+    if not record:
+        return None
+    value = (record.get("assessments") or {}).get(field)
+    if value in (None, "unassessed"):
+        return None
+    return value
+
+
+def ledger_row(
+    event: dict[str, Any], record: dict[str, Any] | None = None
+) -> dict[str, str]:
+    slug = event["slug"]
+    status = event.get("historical_status", "established")
+    heuristic_content = _heuristic_content(event)
+
+    if record and record.get("status"):
+        review_status = record["status"]
+    elif status == "disputed":
         review_status = "disputed"
-    elif reviewed:
-        review_status = "content_reviewed"
-    elif _content_status(event) in {"thin", "bio_intro"}:
+    elif heuristic_content in {"title_only", "bio_intro", "geo_intro"}:
         review_status = "needs_source"
     else:
         review_status = "not_reviewed"
 
-    notes = []
-    if reviewed:
-        notes.append("Phase 3 batch: summary rewritten event-specific; type reviewed")
-    if status == "disputed":
-        notes.append("Historical dispute documented in status_note")
-    content = _content_status(event)
-    if content == "bio_intro" and not reviewed:
-        notes.append("Summary is a biographical/dynasty introduction, not event-specific")
-    elif content == "thin":
-        notes.append("Summary identical to title")
-    elif content == "truncated":
-        notes.append("Summary lacks terminal punctuation")
+    identity = _assessed(record, "identity")
+    date_a = _assessed(record, "date")
+    content_a = _assessed(record, "content")
+    type_a = _assessed(record, "type")
+    source_a = _assessed(record, "sources")
+    hstatus_a = _assessed(record, "historical_status")
+
+    identity_status = (
+        _IDENTITY_MAP.get(identity, identity)
+        if identity
+        else ("questionable" if heuristic_content in {"title_only", "bio_intro", "geo_intro"} else "unassessed")
+    )
+    date_status = _DATE_MAP.get(date_a, date_a) if date_a else _heuristic_date(event)
+    if content_a == "rewritten":
+        content_status = "rewritten"
+    elif content_a == "flagged":
+        content_status = "flagged"
+    elif heuristic_content != "unreviewed":
+        content_status = heuristic_content
+    else:
+        content_status = "unreviewed"
+    type_status = _TYPE_MAP.get(type_a, "provisional") if type_a else "provisional"
+    source_status = _SOURCE_MAP.get(source_a, "referenced_only") if source_a else _heuristic_source(event)
+    historical_status = status if not hstatus_a else status
+
+    notes: list[str] = []
+    if record and record.get("notes"):
+        notes.append(str(record["notes"]))
+    for question in (record or {}).get("questions") or []:
+        notes.append(f"open: {question}")
+    if heuristic_content == "bio_intro":
+        notes.append("summary is a biographical/dynasty introduction")
+    elif heuristic_content == "geo_intro":
+        notes.append("summary is a generic geography introduction")
+    elif heuristic_content == "title_only":
+        notes.append("summary identical to title")
+    elif heuristic_content == "truncated":
+        notes.append("summary lacks terminal punctuation")
+    if date_a is None and (event.get("date") or {}).get("certainty") == "approximate":
+        notes.append("approximate date not yet verified")
 
     return {
         "slug": slug,
         "review_status": review_status,
-        "identity_status": "questionable" if content in {"thin", "bio_intro"} and not reviewed else "unassessed",
-        "date_status": _date_status(event),
-        "content_status": "rewritten" if reviewed else content,
-        "type_status": "reviewed" if reviewed else "provisional",
-        "source_status": _source_status(event),
-        "historical_status": status,
-        "reviewed_by": REVIEWED_BY if reviewed or status == "disputed" else "",
-        "reviewed_at": REVIEWED_AT if reviewed or status == "disputed" else "",
+        "batch": str(era_batch(str(event.get("era", ""))) or ""),
+        "identity_status": identity_status or "unassessed",
+        "date_status": date_status or "unassessed",
+        "content_status": content_status,
+        "type_status": type_status,
+        "source_status": source_status,
+        "historical_status": historical_status,
+        "reviewed_by": str((record or {}).get("reviewer") or ""),
+        "reviewed_at": str((record or {}).get("reviewed_at") or ""),
         "notes": "; ".join(notes),
     }
 
 
-def build_ledger(events: list[dict[str, Any]]) -> list[dict[str, str]]:
-    return [ledger_row(event) for event in events]
+def build_ledger(
+    events: list[dict[str, Any]],
+    records: dict[str, dict[str, Any]] | None = None,
+) -> list[dict[str, str]]:
+    records = records or {}
+    return [ledger_row(event, records.get(event["slug"])) for event in events]
 
 
 def write_ledger(rows: list[dict[str, str]], output: Path) -> None:
@@ -149,10 +198,21 @@ def write_ledger(rows: list[dict[str, str]], output: Path) -> None:
         writer.writerows(rows)
 
 
-def review_report(events: list[dict[str, Any]], rows: list[dict[str, str]]) -> dict[str, Any]:
-    from collections import Counter
+def _claim_counts(events: list[dict[str, Any]]) -> Counter:
+    counts: Counter = Counter()
+    for event in events:
+        for citation in event.get("citations") or []:
+            if isinstance(citation, dict):
+                counts[citation.get("claim_status") or "unset"] += 1
+    return counts
 
-    return {
+
+def review_report(
+    events: list[dict[str, Any]],
+    rows: list[dict[str, str]],
+    sources: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    report: dict[str, Any] = {
         "total_events": len(events),
         "review_status": dict(Counter(r["review_status"] for r in rows)),
         "date_status": dict(Counter(r["date_status"] for r in rows)),
@@ -161,4 +221,38 @@ def review_report(events: list[dict[str, Any]], rows: list[dict[str, str]]) -> d
         "source_status": dict(Counter(r["source_status"] for r in rows)),
         "historical_status": dict(Counter(r["historical_status"] for r in rows)),
         "event_types": dict(Counter(e.get("type", "?") for e in events)),
+        "batches": dict(Counter(r["batch"] or "unassigned" for r in rows)),
+        "citation_claim_status": dict(_claim_counts(events)),
+        "events_without_citations": sorted(
+            e["slug"] for e in events if not e.get("citations")
+        ),
     }
+
+    if sources is not None:
+        report["source_verification"] = dict(
+            Counter(s.get("verification", "pending") for s in sources)
+        )
+        cited: set[str] = set()
+        for event in events:
+            for citation in event.get("citations") or []:
+                if isinstance(citation, dict) and isinstance(citation.get("source"), str):
+                    cited.add(citation["source"])
+        report["uncited_sources"] = sorted(
+            s.get("id", "?") for s in sources if s.get("id") not in cited
+        )
+
+    # Remaining work, grouped by problem type.
+    remaining: dict[str, list[str]] = {}
+    for row in rows:
+        slug = row["slug"]
+        if row["review_status"] in {"not_reviewed", "needs_source"}:
+            problem = row["content_status"] if row["content_status"] != "unreviewed" else "unreviewed"
+            remaining.setdefault(problem, []).append(slug)
+        if row["date_status"] in {"approximate_unverified", "established_unverified"}:
+            remaining.setdefault("unverified_dates", []).append(slug)
+        if row["source_status"] in {"missing", "referenced_only"}:
+            remaining.setdefault("insufficient_sources", []).append(slug)
+        if row["type_status"] == "provisional":
+            remaining.setdefault("provisional_types", []).append(slug)
+    report["remaining_work"] = {k: sorted(v) for k, v in remaining.items()}
+    return report

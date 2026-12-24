@@ -13,7 +13,10 @@ uv pipeline that turns YAML event sources into the JSON consumed by
   - `pipeline.py` — load → version dispatch → validate → emit JSON/CSV,
     including v2→v3 legacy field derivation for the frontend contract.
   - `migration.py` — deterministic v2 → v3 converter (`tdls-data migrate`).
-  - `review.py` — Phase 3 editorial review ledger classification.
+  - `reviews.py` — Phase 4 explicit per-event review records
+    (`reviews/vietnam.yaml`) + controlled vocabularies.
+  - `review.py` — review-ledger classification: merges explicit review
+    records with heuristic checks for events lacking one.
 - `tests/` — pytest coverage; no network access required.
 
 ## Commands
@@ -25,7 +28,7 @@ uv run tdls-data validate
 uv run tdls-data build --output ../landing/src/data/vietnam-events.json
 uv run tdls-data export            # writes events/vietnam.{json,csv}
 uv run tdls-data migrate --input events/vietnam.yaml --output out.yaml
-uv run tdls-data review-ledger     # writes docs/data-quality/phase-3-review-ledger.csv
+uv run tdls-data review-ledger     # writes docs/data-quality/phase-4-review-ledger.csv
 uv run tdls-data review-report     # prints review status summary
 uv run pytest
 ```
@@ -47,7 +50,9 @@ Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
 - Runtime dependencies stay minimal (currently `pyyaml` only).
 
 See `docs/05-data-model.md` for the schema,
-`docs/data-quality/phase-2-design.md` for the v3 design rationale, and
-`docs/data-quality/source-verification-guidelines.md` for Phase 3 review
-rules. Review statuses in the ledger describe editorial progress, never
+`docs/data-quality/phase-2-design.md` for the v3 design rationale,
+`docs/data-quality/phase-4-design.md` for the review-record model and
+source-verification lifecycle, and
+`docs/data-quality/source-verification-guidelines.md` for review rules.
+Review statuses in the ledger describe editorial progress, never
 historical truth.
