@@ -27,7 +27,8 @@
     "lint": "pnpm --filter @theo-dong-lich-su/landing lint",
     "predev": "kill-port 3000 || true",
     "test": "pnpm --filter @theo-dong-lich-su/landing test",
-    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck"
+    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck",
+    "data:review-check": "cd packages/data && uv run tdls-data review-check"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",

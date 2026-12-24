@@ -22,6 +22,7 @@ actually supplied; both stay empty when unknown.
 from __future__ import annotations
 
 import re
+from datetime import date as iso_date
 from pathlib import Path
 from typing import Any
 
@@ -31,6 +32,7 @@ REVIEW_STATUSES = {
     "not_reviewed",
     "needs_source",
     "source_found",
+    "partially_reviewed",
     "date_reviewed",
     "content_reviewed",
     "fully_reviewed",
@@ -78,6 +80,7 @@ REVIEW_FIELDS = {
 }
 ASSESSMENT_FIELDS = set(ASSESSMENT_VOCABULARY)
 REVIEW_BATCHES = {1, 2, 3, 4}
+REVIEW_DOCUMENT_FIELDS = {"schema_version", "reviews"}
 
 DEFAULT_REVIEWS_PATH = (
     Path(__file__).resolve().parents[2] / "reviews" / "vietnam.yaml"
@@ -100,6 +103,9 @@ def validate_reviews(
 ) -> list[str]:
     """Structural validation of the review-record file. Returns errors."""
     errors: list[str] = []
+    extra_document_fields = set(reviews_doc) - REVIEW_DOCUMENT_FIELDS
+    if extra_document_fields:
+        errors.append(f"reviews document: unknown fields {sorted(extra_document_fields)}")
     reviews = reviews_doc.get("reviews")
     if not isinstance(reviews, list):
         return ["reviews must be a list"]
@@ -132,10 +138,19 @@ def validate_reviews(
         reviewer = record.get("reviewer", "")
         if reviewer is not None and not isinstance(reviewer, str):
             errors.append(f"{label}: reviewer must be a string")
+        elif isinstance(reviewer, str) and reviewer != reviewer.strip():
+            errors.append(f"{label}: reviewer must not have surrounding whitespace")
         reviewed_at = record.get("reviewed_at", "")
         if reviewed_at:
             if not isinstance(reviewed_at, str) or not _ISO_DATE.fullmatch(reviewed_at):
                 errors.append(f"{label}: reviewed_at must be an ISO date (YYYY-MM-DD)")
+            else:
+                try:
+                    iso_date.fromisoformat(reviewed_at)
+                except ValueError:
+                    errors.append(f"{label}: reviewed_at is not a valid calendar date")
+        if bool(reviewer) != bool(reviewed_at):
+            errors.append(f"{label}: reviewer and reviewed_at must be supplied together")
 
         batch = record.get("batch")
         if batch is not None and batch not in REVIEW_BATCHES:
@@ -150,6 +165,8 @@ def validate_reviews(
                 if extra_a:
                     errors.append(f"{label}: unknown assessment fields {sorted(extra_a)}")
                 for field, value in assessments.items():
+                    if field not in ASSESSMENT_VOCABULARY:
+                        continue
                     if value not in ASSESSMENT_VOCABULARY[field]:
                         errors.append(
                             f"{label}: assessments.{field}={value!r} unsupported"
@@ -164,6 +181,30 @@ def validate_reviews(
                 isinstance(q, str) for q in questions
             ):
                 errors.append(f"{label}: questions must be a list of strings")
+
+        assessment_values = record.get("assessments") or {}
+        if status == "date_reviewed" and assessment_values.get("date") in (None, "unassessed"):
+            errors.append(f"{label}: date_reviewed requires an assessed date")
+        if status == "content_reviewed" and assessment_values.get("content") in (None, "unassessed"):
+            errors.append(f"{label}: content_reviewed requires assessed content")
+        if status == "fully_reviewed":
+            missing_dimensions = [
+                field
+                for field in ASSESSMENT_FIELDS
+                if assessment_values.get(field) in (None, "unassessed")
+            ]
+            if missing_dimensions:
+                errors.append(
+                    f"{label}: fully_reviewed has unassessed dimensions {sorted(missing_dimensions)}"
+                )
+        if status == "unverifiable" and not (record.get("notes") or record.get("questions")):
+            errors.append(f"{label}: unverifiable requires notes or questions documenting the assessment")
+        if status == "disputed" and not (record.get("notes") or record.get("questions")):
+            errors.append(f"{label}: disputed requires notes or questions documenting the disagreement")
+
+    missing_slugs = sorted(event_slugs - seen)
+    for slug in missing_slugs:
+        errors.append(f"review {slug!r}: missing review record")
 
     return errors
 

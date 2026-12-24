@@ -87,7 +87,7 @@ _DATE_MAP = {
     "disputed_documented": "disputed",
 }
 _CONTENT_MAP = {
-    "confirmed": "unreviewed",
+    "confirmed": "confirmed",
     "rewritten": "rewritten",
     "flagged": "flagged",
 }
@@ -138,10 +138,8 @@ def ledger_row(
         else ("questionable" if heuristic_content in {"title_only", "bio_intro", "geo_intro"} else "unassessed")
     )
     date_status = _DATE_MAP.get(date_a, date_a) if date_a else _heuristic_date(event)
-    if content_a == "rewritten":
-        content_status = "rewritten"
-    elif content_a == "flagged":
-        content_status = "flagged"
+    if content_a in _CONTENT_MAP:
+        content_status = _CONTENT_MAP[content_a]
     elif heuristic_content != "unreviewed":
         content_status = heuristic_content
     else:

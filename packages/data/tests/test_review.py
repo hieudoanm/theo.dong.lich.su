@@ -25,6 +25,7 @@ REVIEW_STATUSES = {
     "not_reviewed",
     "needs_source",
     "source_found",
+    "partially_reviewed",
     "date_reviewed",
     "content_reviewed",
     "fully_reviewed",
@@ -76,6 +77,7 @@ def test_ledger_vocabularies_are_controlled(bundle, ledger_rows):
         },
         "content_status": {
             "unreviewed",
+            "confirmed",
             "rewritten",
             "thin",
             "truncated",
@@ -159,6 +161,35 @@ def test_ledger_row_flags_bio_intro():
     assert row["content_status"] == "bio_intro"
     assert row["identity_status"] == "questionable"
     assert row["review_status"] == "needs_source"
+
+
+
+
+def test_explicit_content_assessments_are_not_replaced_by_heuristics():
+    event = {
+        "slug": "vn-test-content",
+        "title": "Vua Test lên ngôi",
+        "summary": "Vua Test (chữ Hán: 某; 900 – 950) là một vị vua nổi tiếng.",
+        "historical_status": "established",
+        "date": {"certainty": "established"},
+        "citations": [{"source": "src-x"}],
+    }
+    expected = {
+        "confirmed": "confirmed",
+        "rewritten": "rewritten",
+        "flagged": "flagged",
+    }
+    for assessment, status in expected.items():
+        row = ledger_row(
+            event,
+            {
+                "status": "content_reviewed",
+                "reviewer": "test-reviewer",
+                "reviewed_at": "2026-12-24",
+                "assessments": {"content": assessment},
+            },
+        )
+        assert row["content_status"] == status
 
 
 def test_real_dataset_still_validates(bundle):

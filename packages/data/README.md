@@ -25,6 +25,7 @@ uv pipeline that turns YAML event sources into the JSON consumed by
 cd packages/data
 uv sync
 uv run tdls-data validate
+uv run tdls-data review-check
 uv run tdls-data build --output ../landing/src/data/vietnam-events.json
 uv run tdls-data export            # writes events/vietnam.{json,csv}
 uv run tdls-data migrate --input events/vietnam.yaml --output out.yaml
@@ -34,7 +35,7 @@ uv run pytest
 ```
 
 Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
-`pnpm data:validate`, `pnpm data:review-ledger`, `pnpm data:review-report`.
+`pnpm data:validate`, `pnpm data:review-check`, `pnpm data:review-ledger`, `pnpm data:review-report`.
 
 ## Conventions
 

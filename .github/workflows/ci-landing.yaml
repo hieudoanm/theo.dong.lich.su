@@ -51,6 +51,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Data validation
         run: pnpm data:validate
+      - name: Review-record validation
+        run: pnpm data:review-check
       - name: Data pipeline tests
         run: pnpm data:test
       - name: Build event data

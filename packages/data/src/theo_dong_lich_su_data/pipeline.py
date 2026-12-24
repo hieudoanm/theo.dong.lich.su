@@ -317,8 +317,32 @@ def _validate_v2_events(events: list[Any], era_slugs: set[str]) -> list[str]:
     return errors
 
 
+def _gregorian_leap_year(year: int) -> bool:
+    """Proleptic Gregorian leap-year check for exact modern dates.
+
+    The project has no year zero. For BCE labels the cycle is checked by
+    absolute year number; validation never applies this rule to lunar or
+    traditional-calendar dates.
+    """
+    value = abs(year)
+    return value % 4 == 0 and (value % 100 != 0 or value % 400 == 0)
+
+
+def _gregorian_month_days(year: int, month: int) -> int:
+    if month == 2:
+        return 29 if _gregorian_leap_year(year) else 28
+    if month in {4, 6, 9, 11}:
+        return 30
+    return 31
+
+
 def _validate_date_point(
-    point: Any, label: str, errors: list[str], *, allow_null: bool = False
+    point: Any,
+    label: str,
+    errors: list[str],
+    *,
+    allow_null: bool = False,
+    calendar: str = "gregorian",
 ) -> dict[str, Any] | None:
     """Validate a {year, month?, day?} date point. Returns normalized dict or None."""
     if point is None:
@@ -351,6 +375,20 @@ def _validate_date_point(
         pass
     elif day is not None and month is None:
         errors.append(f"{label}: day requires a month")
+    if (
+        calendar == "gregorian"
+        and isinstance(year, int)
+        and not isinstance(year, bool)
+        and isinstance(month, int)
+        and not isinstance(month, bool)
+        and 1 <= month <= 12
+        and isinstance(day, int)
+        and not isinstance(day, bool)
+        and day > _gregorian_month_days(year, month)
+    ):
+        errors.append(
+            f"{label}: day {day} is not valid for Gregorian month {month} of year {year}"
+        )
     return point
 
 
@@ -386,9 +424,17 @@ def _validate_v3_date(event: dict[str, Any], label: str, errors: list[str]) -> N
     if not isinstance(date.get("display"), str) or not date["display"].strip():
         errors.append(f"{label}: date display must be a non-empty string")
 
-    start = _validate_date_point(date.get("start"), f"{label}.date.start", errors)
+    start = _validate_date_point(
+        date.get("start"), f"{label}.date.start", errors, calendar=calendar
+    )
     end = date.get("end")
-    end_point = _validate_date_point(end, f"{label}.date.end", errors, allow_null=True) if end is not None else None
+    end_point = (
+        _validate_date_point(
+            end, f"{label}.date.end", errors, allow_null=True, calendar=calendar
+        )
+        if end is not None
+        else None
+    )
 
     if precision == "unknown":
         if start is not None:
@@ -581,16 +627,38 @@ def _event_year(event: dict[str, Any]) -> int | None:
     return year if isinstance(year, int) else None
 
 
+def _established_start_component(event: dict[str, Any], component: str) -> int | None:
+    """Return a month/day only when it is safe for chronological ordering.
+
+    Approximate, disputed, traditional, uncertain, lunar, and traditional-
+    calendar components remain part of the historical claim, but they are
+    not treated as established Gregorian positions merely because a month or
+    day field exists.
+    """
+    date = event.get("date") or {}
+    start = date.get("start")
+    if (
+        date.get("precision") in {"month", "day", "range"}
+        and date.get("certainty") == "established"
+        and date.get("calendar", "gregorian") == "gregorian"
+        and isinstance(start, dict)
+    ):
+        value = start.get(component)
+        return value if isinstance(value, int) and not isinstance(value, bool) else None
+    return None
+
+
 def _event_month(event: dict[str, Any]) -> int | None:
     if "date" in event:
-        date = event.get("date") or {}
-        start = date.get("start")
-        if date.get("precision") in {"month", "day"} and isinstance(start, dict):
-            month = start.get("month")
-            return month if isinstance(month, int) else None
-        return None
+        return _established_start_component(event, "month")
     month = event.get("month")
     return month if isinstance(month, int) else None
+
+
+def _event_day(event: dict[str, Any]) -> int | None:
+    if "date" in event:
+        return _established_start_component(event, "day")
+    return None
 
 
 def _event_sources(event: dict[str, Any]) -> list[str]:
@@ -795,15 +863,19 @@ def validate_events(events: list[dict[str, Any]]) -> ValidationResult:
     return ValidationResult(era_errors)
 
 
-def _event_sort_key(event: dict[str, Any]) -> tuple[int, float, str]:
+def _event_sort_key(event: dict[str, Any]) -> tuple[int, int, int, int, str]:
     if "date" in event:
         start = (event.get("date") or {}).get("start")
         year = start.get("year") if isinstance(start, dict) else None
         if year is None:
-            return (1, 0.0, event["slug"])
+            return (1, 0, 0, 0, event["slug"])
         month = _event_month(event) or 0
-        return (0, year + month / 13, event["slug"])
-    return (0, float(event["year"]) + (event.get("month") or 0) / 13, event["slug"])
+        day = _event_day(event) or 0 if month else 0
+        return (0, year, month, day, event["slug"])
+    year = event.get("year")
+    if not isinstance(year, int):
+        return (1, 0, 0, 0, event["slug"])
+    return (0, year, event.get("month") or 0, 0, event["slug"])
 
 
 def _legacy_fields(event: dict[str, Any], registry_by_id: dict[str, dict[str, Any]]) -> dict[str, Any]:
@@ -814,9 +886,9 @@ def _legacy_fields(event: dict[str, Any], registry_by_id: dict[str, dict[str, An
         "year": start.get("year"),
         "date_label": date.get("display", ""),
     }
-    month = start.get("month")
-    if month is not None and date.get("precision") in {"month", "day"}:
-        fields["month"] = month
+    ordering_month = _event_month(event)
+    if ordering_month is not None:
+        fields["month"] = ordering_month
     urls: list[str] = []
     for citation in event.get("citations") or []:
         if not isinstance(citation, dict):

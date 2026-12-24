@@ -472,7 +472,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-treaty-saigon-1862
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -553,7 +553,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-communist-party-1930
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -575,7 +575,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-viet-minh-1941
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -796,7 +796,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-internet-vietnam-1997
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -843,7 +843,7 @@ reviews:
   notes: phase-3 batch correction
   questions: []
 - slug: vn-covid-vaccination-2021
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -3970,7 +3970,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-ngo-dinh-diem-tu-choi-tham-gia-tong-tuyen-cu-thong-nhat-1955
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -4241,7 +4241,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
@@ -4420,7 +4420,7 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-thang-9-quoc-hoi-my-chi-chap-thuan-chi-700-trieu-usd-vi-1974
-  status: content_reviewed
+  status: partially_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
