@@ -3,7 +3,7 @@ name = "theo-dong-lich-su-data"
 version = "0.1.0"
 description = "Validated Vietnamese-history event data for Theo Dòng Lịch Sử"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = "==3.15.3"
 dependencies = [
   "pyyaml==6.0.5",
 ]
