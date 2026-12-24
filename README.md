@@ -4,6 +4,8 @@
 
 **Play now:** <https://hieudoanm.github.io/theo.dong.lich.su/>
 
+![Gameplay: placing events on the timeline until a wrong answer ends the run](https://raw.githubusercontent.com/hieudoanm/theo.dong.lich.su/master/packages/landing/e2e/videos/play-light.gif)
+
 ## The pitch
 
 Vietnamese history is rich, dramatic, and often remembered as a dense list of
