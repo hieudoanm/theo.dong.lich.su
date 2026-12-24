@@ -1,0 +1,22 @@
+# Theo Dòng Lịch Sử
+
+> Trò chơi dòng thời gian lịch sử Việt Nam — sắp xếp các sự kiện lịch sử vào đúng vị trí trên dòng thời gian. Miễn phí, chạy hoàn toàn trên trình duyệt, giao diện tiếng Việt.
+
+- Repository: https://github.com/hieudoanm/theo.dong.lich.su
+- Site: https://hieudoanm.github.io/theo.dong.lich.su/
+- Data: 100 sự kiện lịch sử Việt Nam (từ Văn Lang đến hiện đại) trong 12 thời kỳ, nguồn mở tại `packages/data/events/vietnam.yaml`
+
+## Chơi
+
+- `/` — trang chủ, giới thiệu trò chơi
+- `/play/` — màn hình chơi: chọn chế độ, số lượng thẻ và bắt đầu ván
+- `/eras/` — danh sách 12 thời kỳ lịch sử Việt Nam
+- `/eras/[slug]/` — chi tiết một thời kỳ
+- `/events/` — danh sách 100 sự kiện
+- `/events/[slug]/` — chi tiết một sự kiện (năm, tóm tắt, độ khó, nguồn tham khảo)
+
+## Nội dung dữ liệu
+
+Mỗi sự kiện gồm: `slug`, `title`, `year`, `date_label`, `era`, `summary`,
+`tags` (war, science, politics, sports, music, film, technology, space,
+culture, medicine), `sources` (URL tham khảo) và `difficulty` (1–5).
