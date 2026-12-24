@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { FC, useEffect, useRef } from 'react';
+import { FC, useEffect, useRef, useState } from 'react';
 import { useI18n } from '@/i18n';
 import type { HistoricalEvent, PlacementResult } from '../../types';
 import { formatYear } from '../../engine';
@@ -24,8 +24,13 @@ export const Timeline: FC<TimelineProps> = ({
   onPlace,
 }) => {
   const itemRefs = useRef(new Map<string, HTMLDivElement>());
+  const slotRefs = useRef(new Map<number, HTMLElement>());
+  const [selectedIndex, setSelectedIndex] = useState(0);
   const revealIndex = lastResult?.correctIndex ?? -1;
   const { language, t } = useI18n();
+  const slotCount = events.length + 1;
+  const interactive = phase === 'playing' && Boolean(currentCard);
+  const activeIndex = Math.min(selectedIndex, Math.max(0, slotCount - 1));
 
   useEffect(() => {
     if (!lastCorrectSlug) return;
@@ -34,18 +39,79 @@ export const Timeline: FC<TimelineProps> = ({
     });
   }, [lastCorrectSlug]);
 
+  useEffect(() => {
+    if (!interactive) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const target = event.target;
+      if (
+        target instanceof HTMLElement &&
+        target.closest('button, a, input, textarea, select')
+      ) {
+        return;
+      }
+      if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        const next = Math.max(0, activeIndex - 1);
+        setSelectedIndex(next);
+        slotRefs.current.get(next)?.scrollIntoView?.({ block: 'nearest' });
+      } else if (event.key === 'ArrowDown' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        const next = Math.min(slotCount - 1, activeIndex + 1);
+        setSelectedIndex(next);
+        slotRefs.current.get(next)?.scrollIntoView?.({ block: 'nearest' });
+      } else if (event.key === ' ' || event.key === 'Enter') {
+        event.preventDefault();
+        onPlace(activeIndex);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [interactive, slotCount, activeIndex, onPlace]);
+
+  const slotHint = (index: number): string => {
+    const before = index > 0 ? events[index - 1] : null;
+    const after = index < events.length ? events[index] : null;
+    const beforeLabel = before ? formatYear(before.year, language) : null;
+    const afterLabel = after ? formatYear(after.year, language) : null;
+    if (beforeLabel && afterLabel) return `${beforeLabel} — ${afterLabel}`;
+    if (afterLabel) return t('game.slotBefore', { year: afterLabel });
+    if (beforeLabel) return t('game.slotAfter', { year: beforeLabel });
+    return '';
+  };
+
   const renderSlot = (index: number) => {
+    const selected = interactive && index === activeIndex;
     if (phase === 'playing' && currentCard) {
       return (
         <motion.button
+          ref={(node) => {
+            if (node) slotRefs.current.set(index, node);
+            else slotRefs.current.delete(index);
+          }}
           type="button"
           onClick={() => onPlace(index)}
-          className="border-primary/30 text-primary hover:text-primary hover:border-primary hover:bg-primary/5 focus-visible:outline-primary my-1 flex w-full cursor-pointer items-center justify-center rounded-full border-2 border-dashed px-3 py-2 text-xs font-semibold transition-colors focus-visible:outline-2"
+          onMouseEnter={() => setSelectedIndex(index)}
+          aria-current={selected || undefined}
+          className={`group border-primary/30 my-1 flex w-full cursor-pointer flex-col items-center justify-center rounded-full border-2 border-dashed px-3 py-2 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-primary ${
+            selected
+              ? 'border-primary bg-primary/10 text-primary'
+              : 'text-primary hover:border-primary hover:bg-primary/5'
+          }`}
           whileHover={{ scale: 1.015, y: -1 }}
           whileTap={{ scale: 0.975 }}
           transition={{ duration: 0.16 }}
         >
-          {t('game.placeHere')}
+          <span>{t('game.placeHere')}</span>
+          <span
+            aria-hidden="true"
+            className={`text-[10px] font-medium tabular-nums transition-opacity ${
+              selected
+                ? 'text-primary/80 opacity-100'
+                : 'text-base-content/50 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100'
+            }`}
+          >
+            {slotHint(index)}
+          </span>
         </motion.button>
       );
     }

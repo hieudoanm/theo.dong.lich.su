@@ -34,23 +34,27 @@ describe('ThemeToggle', () => {
       </AppProviders>
     );
     expect(document.documentElement.dataset.theme).toBe('theo-dark');
-    const toggle = screen.getByRole('checkbox');
-    expect(toggle).toBeChecked();
   });
 
-  it('writes the theme on change', () => {
+  it('switches the theme on click', () => {
     window.localStorage.setItem('theo-dong-lich-su:theme', 'theo-light');
     render(
       <AppProviders>
         <ThemeToggle />
       </AppProviders>
     );
-    const toggle = screen.getByRole('checkbox');
-    expect(toggle).not.toBeChecked();
+    const toggle = screen.getByRole('button', {
+      name: 'Bật hoặc tắt giao diện tối',
+    });
     fireEvent.click(toggle);
     expect(document.documentElement.dataset.theme).toBe('theo-dark');
     expect(window.localStorage.getItem('theo-dong-lich-su:theme')).toBe(
       'theo-dark'
+    );
+    fireEvent.click(toggle);
+    expect(document.documentElement.dataset.theme).toBe('theo-light');
+    expect(window.localStorage.getItem('theo-dong-lich-su:theme')).toBe(
+      'theo-light'
     );
   });
 });

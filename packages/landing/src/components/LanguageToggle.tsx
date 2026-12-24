@@ -6,28 +6,25 @@ import { useI18n } from '@/i18n';
 
 export const LanguageToggle: FC = () => {
   const { language, setLanguage, t } = useI18n();
+  const next = language === 'vi' ? 'en' : 'vi';
+  const currentName = t(
+    language === 'vi' ? 'language.vietnamese' : 'language.english'
+  );
 
   return (
-    <div
-      className="bg-base-200 rounded-full p-0.5"
-      role="group"
-      aria-label={t('language.label')}
+    <motion.button
+      type="button"
+      onClick={() => setLanguage(next)}
+      whileTap={{ scale: 0.94 }}
+      className="btn btn-ghost btn-sm gap-1.5 px-2 font-mono text-xs font-semibold"
+      aria-label={`${t('language.label')}: ${currentName}`}
+      title={currentName}
     >
-      {(['vi', 'en'] as const).map((item) => (
-        <motion.button
-          key={item}
-          type="button"
-          onClick={() => setLanguage(item)}
-          whileTap={{ scale: 0.94 }}
-          className={`btn btn-xs rounded-full px-2.5 font-mono font-semibold ${
-            language === item ? 'btn-primary' : 'btn-ghost border-transparent'
-          }`}
-          aria-pressed={language === item}
-        >
-          {item.toUpperCase()}
-        </motion.button>
-      ))}
-    </div>
+      <span aria-hidden="true">{language === 'vi' ? 'VI' : 'EN'}</span>
+      <span aria-hidden="true" className="text-base-content/40">
+        ⇄
+      </span>
+    </motion.button>
   );
 };
 

@@ -28,6 +28,7 @@ export const GameScreen: FC = () => {
     lastResult,
     lastCorrectSlug,
     totalRounds,
+    maxRounds,
     placeCard,
     startGame,
     restart,
@@ -222,29 +223,84 @@ export const GameScreen: FC = () => {
               </>
             ) : (
               <>
-                <span className="text-base-content/65">
-                  {t('game.turn', { count: totalRounds })}
+                <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span className="text-base-content/65">
+                    {t('game.turn', { count: totalRounds })}
+                  </span>
+                  <span aria-hidden="true" className="text-base-content/30">
+                    ·
+                  </span>
+                  <span className="text-base-content/65 font-mono tabular-nums">
+                    {t('game.progress', {
+                      count: stats.correctCount,
+                      total: maxRounds,
+                    })}
+                  </span>
+                  <span aria-hidden="true" className="text-base-content/30">
+                    ·
+                  </span>
+                  <span className="font-mono font-semibold tabular-nums">
+                    {t('game.score', { score: stats.score })}
+                  </span>
+                  <span aria-hidden="true" className="text-base-content/30">
+                    ·
+                  </span>
+                  <span className="text-base-content/65 font-mono tabular-nums">
+                    {t('game.highScore', { score: highScore })}
+                  </span>
+                  {stats.currentStreak > 1 && (
+                    <>
+                      <span
+                        aria-hidden="true"
+                        className="text-base-content/30"
+                      >
+                        ·
+                      </span>
+                      <motion.span
+                        key={stats.currentStreak}
+                        className="text-success font-mono font-semibold tabular-nums"
+                        initial={{ scale: 1.25, opacity: 0 }}
+                        animate={{ scale: 1, opacity: 1 }}
+                        transition={{
+                          type: 'spring',
+                          stiffness: 500,
+                          damping: 24,
+                        }}
+                      >
+                        {t('game.streak', { count: stats.currentStreak })}
+                      </motion.span>
+                    </>
+                  )}
                 </span>
-                <span className="font-mono font-semibold tabular-nums">
-                  {t('game.score', { score: stats.score })}
+                <span className="text-base-content/45 ml-auto hidden font-mono tabular-nums sm:inline">
+                  {t('game.keyboardHint')}
                 </span>
-                <span className="text-base-content/65 font-mono tabular-nums">
-                  {t('game.highScore', { score: highScore })}
-                </span>
-                {stats.currentStreak > 1 && (
-                  <motion.span
-                    key={stats.currentStreak}
-                    className="text-success font-mono font-semibold tabular-nums"
-                    initial={{ scale: 1.25, opacity: 0 }}
-                    animate={{ scale: 1, opacity: 1 }}
-                    transition={{ type: 'spring', stiffness: 500, damping: 24 }}
-                  >
-                    {t('game.streak', { count: stats.currentStreak })}
-                  </motion.span>
-                )}
               </>
             )}
           </div>
+
+          {!isMenu && maxRounds > 0 && (
+            <div
+              className="bg-base-300 h-1 w-full overflow-hidden rounded-full"
+              role="progressbar"
+              aria-valuemin={0}
+              aria-valuemax={maxRounds}
+              aria-valuenow={Math.min(stats.correctCount, maxRounds)}
+              aria-label={t('game.progress', {
+                count: stats.correctCount,
+                total: maxRounds,
+              })}
+            >
+              <motion.div
+                className="bg-primary h-full rounded-full"
+                initial={false}
+                animate={{
+                  width: `${Math.min(100, (stats.correctCount / maxRounds) * 100)}%`,
+                }}
+                transition={{ duration: 0.4, ease }}
+              />
+            </div>
+          )}
 
           <div className="flex flex-col gap-4 lg:min-h-0 lg:flex-1 lg:flex-row lg:items-stretch lg:gap-0">
             <div className="lg:border-base-300 contents lg:flex lg:min-h-0 lg:w-[380px] lg:flex-none lg:flex-col lg:gap-3 lg:border-r lg:pr-5">

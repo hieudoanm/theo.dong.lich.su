@@ -21,7 +21,11 @@ describe('SiteHeader', () => {
       'href',
       '/play'
     );
-    expect(screen.getByRole('button', { name: 'VI' })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'EN' })).toBeInTheDocument();
+    expect(
+      screen.getByRole('button', { name: 'Ngôn ngữ: Tiếng Việt' })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('button', { name: 'Bật hoặc tắt giao diện tối' })
+    ).toBeInTheDocument();
   });
 });

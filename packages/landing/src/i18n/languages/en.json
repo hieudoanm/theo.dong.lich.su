@@ -36,7 +36,8 @@
   },
   "theme": {
     "dark": "Dark",
-    "toggle": "Turn dark mode on or off"
+    "toggle": "Turn dark mode on or off",
+    "light": "Light"
   },
   "notFound": {
     "title": "This page has not appeared in the flow of history",
@@ -164,7 +165,13 @@
     "step3": "A correct event is highlighted green and the next turn starts immediately; a wrong placement ends the round.",
     "browseCompact": "Compact",
     "browseSpread": "Spread across time",
-    "viewDetails": "View details →"
+    "viewDetails": "View details →",
+    "progress": "Placed {count}/{total}",
+    "accuracy": "Accuracy",
+    "bestStreak": "Best streak",
+    "keyboardHint": "Use ↑/↓ to select, Space to place",
+    "slotBefore": "Before {year}",
+    "slotAfter": "After {year}"
   },
   "error": {
     "title": "Something went wrong",

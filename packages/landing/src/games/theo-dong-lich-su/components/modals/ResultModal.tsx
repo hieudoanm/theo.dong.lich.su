@@ -43,9 +43,15 @@ export const ResultModal: FC<ResultModalProps> = ({
   onReset,
 }) => {
   const { language, t } = useI18n();
+  const accuracy =
+    stats.totalEvents > 0
+      ? Math.round((stats.correctCount / stats.totalEvents) * 100)
+      : 0;
   const resultItems = [
     { label: t('game.highestScore'), value: highScore },
     { label: t('game.roundsPlayed'), value: stats.totalEvents },
+    { label: t('game.accuracy'), value: `${accuracy}%` },
+    { label: t('game.bestStreak'), value: stats.bestStreak },
   ];
   const describePosition = (position: number) => {
     const before = timeline[position - 1];
@@ -63,6 +69,10 @@ export const ResultModal: FC<ResultModalProps> = ({
     if (after) return t('game.positionBefore', { event: label(after) });
     return t('game.positionTimeline');
   };
+  const neighborChips = (position: number) =>
+    [timeline[position - 1], timeline[position]].filter(
+      (event): event is HistoricalEvent => Boolean(event)
+    );
 
   return (
     <Modal
@@ -102,7 +112,7 @@ export const ResultModal: FC<ResultModalProps> = ({
             )}
           </div>
 
-          <dl className="border-base-300 grid w-full grid-cols-2 border-y py-4">
+          <dl className="border-base-300 grid w-full grid-cols-2 gap-x-4 gap-y-3 border-y py-4 sm:grid-cols-4">
             {resultItems.map((item) => (
               <div key={item.label} className="px-3 py-2">
                 <dt className="text-base-content/65 text-xs">{item.label}</dt>
@@ -141,6 +151,17 @@ export const ResultModal: FC<ResultModalProps> = ({
                 <dd className="text-base-content/70 m-0">
                   {describePosition(lastResult.playerIndex)}
                 </dd>
+                <dd className="m-0 mt-1.5 flex flex-wrap gap-1.5">
+                  {neighborChips(lastResult.playerIndex).map((neighbor) => (
+                    <span
+                      key={neighbor.slug}
+                      className="bg-base-200 rounded px-1.5 py-0.5 font-mono text-[10px] tabular-nums"
+                    >
+                      {formatYear(neighbor.year, language)} ·{' '}
+                      {neighbor.title}
+                    </span>
+                  ))}
+                </dd>
               </div>
               <div>
                 <dt className="text-success font-semibold">
@@ -150,6 +171,17 @@ export const ResultModal: FC<ResultModalProps> = ({
                 </dt>
                 <dd className="text-base-content/70 m-0">
                   {describePosition(lastResult.correctIndex)}
+                </dd>
+                <dd className="m-0 mt-1.5 flex flex-wrap gap-1.5">
+                  {neighborChips(lastResult.correctIndex).map((neighbor) => (
+                    <span
+                      key={neighbor.slug}
+                      className="bg-base-200 rounded px-1.5 py-0.5 font-mono text-[10px] tabular-nums"
+                    >
+                      {formatYear(neighbor.year, language)} ·{' '}
+                      {neighbor.title}
+                    </span>
+                  ))}
                 </dd>
               </div>
             </dl>

@@ -36,7 +36,8 @@
   },
   "theme": {
     "dark": "Tối",
-    "toggle": "Bật hoặc tắt giao diện tối"
+    "toggle": "Bật hoặc tắt giao diện tối",
+    "light": "Sáng"
   },
   "notFound": {
     "title": "Trang này chưa xuất hiện trong dòng lịch sử",
@@ -164,7 +165,13 @@
     "step3": "Sự kiện đúng được đánh dấu xanh và chuyển ngay sang lượt mới; đặt sai là ván chơi kết thúc.",
     "browseCompact": "Gọn",
     "browseSpread": "Trải theo thời gian",
-    "viewDetails": "Xem chi tiết →"
+    "viewDetails": "Xem chi tiết →",
+    "progress": "Đã xếp {count}/{total}",
+    "accuracy": "Độ chính xác",
+    "bestStreak": "Chuỗi tốt nhất",
+    "keyboardHint": "Dùng ↑/↓ để chọn, Space để đặt",
+    "slotBefore": "Trước {year}",
+    "slotAfter": "Sau {year}"
   },
   "error": {
     "title": "Đã có lỗi xảy ra",

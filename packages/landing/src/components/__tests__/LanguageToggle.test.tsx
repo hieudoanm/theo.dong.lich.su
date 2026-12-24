@@ -12,10 +12,13 @@ describe('LanguageToggle', () => {
         <LanguageToggle />
       </AppProviders>
     );
-    const en = screen.getByRole('button', { name: 'EN' });
-    expect(en).toHaveAttribute('aria-pressed', 'false');
-    fireEvent.click(en);
-    expect(en).toHaveAttribute('aria-pressed', 'true');
+    const toggle = screen.getByRole('button', {
+      name: 'Ngôn ngữ: Tiếng Việt',
+    });
+    fireEvent.click(toggle);
+    expect(
+      screen.getByRole('button', { name: 'Language: English' })
+    ).toBeInTheDocument();
     expect(window.localStorage.getItem('theo-dong-lich-su:language')).toBe(
       'en'
     );
