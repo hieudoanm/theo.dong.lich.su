@@ -19,6 +19,7 @@ pnpm build          # data:build + static export -> out/
 pnpm typecheck && pnpm lint && pnpm test
 pnpm data:build     # regenerate src/data/vietnam-events.json
 pnpm e2e:capture    # screenshots -> e2e/screenshots/{light,dark}/ (after `pnpm build`)
+pnpm e2e:play       # gameplay GIFs -> e2e/videos/play-{light,dark}.gif
 ```
 
 ## Conventions
