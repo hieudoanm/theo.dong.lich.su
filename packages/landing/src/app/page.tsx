@@ -15,7 +15,9 @@ const eventBySlug = (slug: string, fallbackIndex: number) =>
   EVENTS.find((event) => event.slug === slug) ?? EVENTS[fallbackIndex];
 
 const HomePage: NextPage = () => {
-  const years = EVENTS.map((event) => event.year);
+  const years = EVENTS.map((event) => event.year).filter(
+    (year): year is number => year !== null
+  );
   const historyYears =
     Math.floor((Math.max(...years) - Math.min(...years)) / 1000) * 1000;
   const formattedHistoryYears = `${new Intl.NumberFormat('vi-VN').format(historyYears)}+`;

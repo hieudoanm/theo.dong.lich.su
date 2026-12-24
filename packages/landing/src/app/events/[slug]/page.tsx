@@ -24,6 +24,13 @@ export const generateMetadata = async ({
   };
 };
 
+const CERTAINTY_LABELS: Record<string, string> = {
+  approximate: 'ước lượng',
+  disputed: 'ước lượng, còn tranh cãi',
+  traditional: 'truyền thuyết',
+  uncertain: 'chưa chắc chắn',
+};
+
 const EventPage: NextPage<{
   params: Promise<{ slug: string }>;
 }> = async ({ params }) => {
@@ -77,6 +84,14 @@ const EventPage: NextPage<{
           <p className="text-base-content/75 text-base leading-8">
             {event.summary}
           </p>
+
+          {(event.status_note ||
+            (event.date && event.date.certainty !== 'established')) && (
+            <p className="text-base-content/55 border-base-300 border-l-2 pl-3 text-sm leading-6">
+              {event.status_note ??
+                `Niên đại chỉ mang tính ${CERTAINTY_LABELS[event.date?.certainty ?? ''] ?? 'chưa chắc chắn'} — người đọc nên đối chiếu thêm nguồn.`}
+            </p>
+          )}
 
           <section className="border-base-300 border-t pt-5">
             <h2 className="text-sm font-semibold">Nguồn tham khảo</h2>

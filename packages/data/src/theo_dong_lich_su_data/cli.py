@@ -3,7 +3,10 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+import yaml
+
 from .logger import get_logger
+from .migration import migrate_bundle
 from .pipeline import (
     DEFAULT_EVENTS_PATH,
     build_bundle,
@@ -33,12 +36,49 @@ def build_parser() -> argparse.ArgumentParser:
         help="write <stem>.json and <stem>.csv next to the YAML source",
     )
     export.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+
+    migrate = subparsers.add_parser(
+        "migrate",
+        help="convert a schema_version 2 YAML bundle to schema_version 3",
+    )
+    migrate.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    migrate.add_argument("--output", type=Path, required=True)
+    migrate.add_argument("--report", type=Path)
     return parser
 
 
 def main() -> int:
     args = build_parser().parse_args()
     bundle = load_bundle(args.input)
+
+    if args.command == "migrate":
+        migrated, report = migrate_bundle(bundle)
+        result = validate_bundle(migrated)
+        for warning in result.warnings or []:
+            logger.warning("%s", warning)
+        if not result.valid:
+            for error in result.errors:
+                logger.error("%s", error)
+            return 1
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(
+            yaml.safe_dump(migrated, allow_unicode=True, sort_keys=False),
+            encoding="utf-8",
+        )
+        logger.info(
+            "migrated %s events, %s sources -> %s",
+            report["events"],
+            report["sources"],
+            args.output,
+        )
+        logger.info("type distribution: %s", report["type_counts"])
+        if args.report:
+            args.report.write_text(
+                yaml.safe_dump(report, allow_unicode=True, sort_keys=False),
+                encoding="utf-8",
+            )
+        return 0
+
     result = validate_bundle(bundle)
     for warning in result.warnings or []:
         logger.warning("%s", warning)

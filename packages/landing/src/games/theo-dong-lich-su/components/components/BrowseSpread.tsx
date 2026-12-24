@@ -22,9 +22,15 @@ export const BrowseSpread: FC<BrowseSpreadProps> = ({
     <div className="bg-primary/30 absolute top-0 bottom-0 left-1.5 w-px" />
     {events.map((event, index) => {
       const previous = index > 0 ? events[index - 1] : null;
-      const gap = previous ? event.year - previous.year : 0;
+      const gap =
+        previous && event.year !== null && previous.year !== null
+          ? event.year - previous.year
+          : 0;
       const newCentury =
-        !previous || getCenturyKey(previous.year) !== getCenturyKey(event.year);
+        event.year !== null &&
+        (!previous ||
+          previous.year === null ||
+          getCenturyKey(previous.year) !== getCenturyKey(event.year));
       const selected = selectedSlug === event.slug;
 
       return (
@@ -36,7 +42,7 @@ export const BrowseSpread: FC<BrowseSpreadProps> = ({
               className="border-primary/20 ml-1.5 border-l border-dashed"
             />
           )}
-          {newCentury && (
+          {newCentury && event.year !== null && (
             <div className="text-base-content/65 relative z-10 mt-1 mb-1 -ml-5 text-xs font-semibold">
               {getCenturyLabel(event.year)}
             </div>

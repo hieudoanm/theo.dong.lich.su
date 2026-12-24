@@ -36,6 +36,60 @@ EVENT_FIELDS = {
     "difficulty",
 }
 OPTIONAL_EVENT_FIELDS = {"month"}
+
+SCHEMA_VERSION_V2 = 2
+SCHEMA_VERSION_V3 = 3
+SUPPORTED_SCHEMA_VERSIONS = {SCHEMA_VERSION_V2, SCHEMA_VERSION_V3}
+
+V3_SOURCE_FIELDS = {"id", "url", "title", "author", "publisher", "year", "source_type", "language", "verification"}
+V3_REQUIRED_SOURCE_FIELDS = {"id", "url"}
+V3_EVENT_REQUIRED = {
+    "slug",
+    "title",
+    "era",
+    "type",
+    "historical_status",
+    "date",
+    "summary",
+    "tags",
+    "wiki",
+    "difficulty",
+}
+V3_EVENT_OPTIONAL = {"status_note", "context", "citations"}
+V3_DATE_FIELDS = {"start", "end", "precision", "certainty", "calendar", "display"}
+V3_DATE_POINT_FIELDS = {"year", "month", "day"}
+V3_PRECISIONS = {"day", "month", "year", "decade", "century", "range", "unknown"}
+V3_CERTAINTIES = {"established", "approximate", "disputed", "traditional", "uncertain"}
+V3_CALENDARS = {"gregorian", "lunar", "traditional"}
+V3_EVENT_TYPES = {
+    "battle",
+    "military_campaign",
+    "political_change",
+    "dynastic_transition",
+    "revolt",
+    "diplomatic_event",
+    "treaty",
+    "law",
+    "cultural_event",
+    "scientific_event",
+    "economic_event",
+    "social_movement",
+    "administrative_change",
+    "disaster",
+    "other",
+}
+V3_HISTORICAL_STATUSES = {"established", "disputed", "traditional", "uncertain"}
+V3_SOURCE_TYPES = {"primary", "secondary", "reference", "archival", "academic", "other"}
+V3_VERIFICATION_STATES = {"pending", "partial", "verified"}
+V3_CITATION_SUPPORTS = {
+    "date",
+    "title",
+    "summary",
+    "context",
+    "type",
+    "historical_status",
+}
+V3_CONTEXT_FIELDS = {"background", "outcome", "significance"}
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_EVENTS_PATH = PROJECT_ROOT / "events" / "vietnam.yaml"
@@ -80,12 +134,37 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
     errors: list[str] = []
     eras = bundle["eras"]
     events = bundle["events"]
-    era_slugs: set[str] = set()
 
     if len(eras) < 1:
         errors.append("at least one era is required")
     if len(events) < 2:
         errors.append("at least two events are required")
+
+    version = bundle.get("schema_version")
+    if version not in SUPPORTED_SCHEMA_VERSIONS:
+        errors.append(
+            f"unsupported schema_version {version!r} "
+            f"(supported: {sorted(SUPPORTED_SCHEMA_VERSIONS)})"
+        )
+        return ValidationResult(errors)
+
+    era_errors, era_slugs = _validate_eras(eras)
+    errors.extend(era_errors)
+
+    if version == SCHEMA_VERSION_V2:
+        errors.extend(_validate_v2_events(events, era_slugs))
+    else:
+        source_errors, source_ids = _validate_v3_sources(bundle.get("sources"))
+        errors.extend(source_errors)
+        errors.extend(_validate_v3_events(events, era_slugs, source_ids))
+
+    warnings = _content_warnings(eras, events, bundle.get("sources"))
+    return ValidationResult(errors, warnings)
+
+
+def _validate_eras(eras: list[Any]) -> tuple[list[str], set[str]]:
+    errors: list[str] = []
+    era_slugs: set[str] = set()
 
     for era in eras:
         label = era.get("slug", "era") if isinstance(era, dict) else "era"
@@ -117,6 +196,11 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
             if era["start_year"] >= era["end_year"]:
                 errors.append(f"{label}: start_year must be before end_year")
 
+    return errors, era_slugs
+
+
+def _validate_v2_events(events: list[Any], era_slugs: set[str]) -> list[str]:
+    errors: list[str] = []
     seen_slugs: set[str] = set()
     for index, event in enumerate(events, start=1):
         label = event.get("slug", f"event #{index}") if isinstance(event, dict) else f"event #{index}"
@@ -193,17 +277,290 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
         elif len(set(months)) != len(months):
             errors.append(f"year {year}: events sharing a year must have distinct months")
 
-    warnings = _content_warnings(eras, events)
-    return ValidationResult(errors, warnings)
+    return errors
+
+
+def _validate_date_point(
+    point: Any, label: str, errors: list[str], *, allow_null: bool = False
+) -> dict[str, Any] | None:
+    """Validate a {year, month?, day?} date point. Returns normalized dict or None."""
+    if point is None:
+        if allow_null:
+            return None
+        errors.append(f"{label}: date point is required")
+        return None
+    if not isinstance(point, dict):
+        errors.append(f"{label}: date point must be a mapping")
+        return None
+    extra = set(point) - V3_DATE_POINT_FIELDS
+    if extra:
+        errors.append(f"{label}: unknown date fields {sorted(extra)}")
+    year = point.get("year")
+    if not isinstance(year, int) or isinstance(year, bool):
+        errors.append(f"{label}: date year must be an integer")
+    elif year == 0:
+        errors.append(f"{label}: year 0 is not a valid historical year")
+    month = point.get("month")
+    if month is not None and (
+        not isinstance(month, int) or isinstance(month, bool) or not 1 <= month <= 12
+    ):
+        errors.append(f"{label}: month must be an integer from 1 to 12")
+    day = point.get("day")
+    if day is not None and (
+        not isinstance(day, int) or isinstance(day, bool) or not 1 <= day <= 31
+    ):
+        errors.append(f"{label}: day must be an integer from 1 to 31")
+    if month is not None and day is None:
+        pass
+    elif day is not None and month is None:
+        errors.append(f"{label}: day requires a month")
+    return point
+
+
+def _date_sort_tuple(point: dict[str, Any]) -> tuple[int, int, int]:
+    return (
+        point.get("year") or 0,
+        point.get("month") or 0,
+        point.get("day") or 0,
+    )
+
+
+def _validate_v3_date(event: dict[str, Any], label: str, errors: list[str]) -> None:
+    date = event.get("date")
+    if not isinstance(date, dict):
+        errors.append(f"{label}: date must be a mapping")
+        return
+    missing = {"precision", "certainty", "display"} - set(date)
+    extra = set(date) - V3_DATE_FIELDS
+    if missing:
+        errors.append(f"{label}: date missing fields {sorted(missing)}")
+    if extra:
+        errors.append(f"{label}: date unknown fields {sorted(extra)}")
+
+    precision = date.get("precision")
+    certainty = date.get("certainty")
+    if precision not in V3_PRECISIONS:
+        errors.append(f"{label}: date precision {precision!r} unsupported")
+    if certainty not in V3_CERTAINTIES:
+        errors.append(f"{label}: date certainty {certainty!r} unsupported")
+    calendar = date.get("calendar", "gregorian")
+    if calendar not in V3_CALENDARS:
+        errors.append(f"{label}: date calendar {calendar!r} unsupported")
+    if not isinstance(date.get("display"), str) or not date["display"].strip():
+        errors.append(f"{label}: date display must be a non-empty string")
+
+    start = _validate_date_point(date.get("start"), f"{label}.date.start", errors)
+    end = date.get("end")
+    end_point = _validate_date_point(end, f"{label}.date.end", errors, allow_null=True) if end is not None else None
+
+    if precision == "unknown":
+        if start is not None:
+            errors.append(f"{label}: precision 'unknown' requires start: null")
+    elif start is None:
+        errors.append(f"{label}: date.start is required for precision {precision!r}")
+
+    has_month = isinstance(start, dict) and start.get("month") is not None
+    has_day = isinstance(start, dict) and start.get("day") is not None
+    if precision in {"year", "decade", "century", "unknown"} and (has_month or has_day):
+        errors.append(f"{label}: precision {precision!r} cannot carry month/day")
+    if precision == "month" and has_day:
+        errors.append(f"{label}: precision 'month' cannot carry day")
+    if precision == "day" and not has_day:
+        errors.append(f"{label}: precision 'day' requires day")
+    if precision == "range":
+        if end is None:
+            errors.append(f"{label}: precision 'range' requires date.end")
+        elif isinstance(start, dict) and isinstance(end_point, dict):
+            if _date_sort_tuple(end_point) < _date_sort_tuple(start):
+                errors.append(f"{label}: date.end precedes date.start")
+    elif end is not None:
+        errors.append(f"{label}: date.end requires precision 'range'")
+
+
+def _validate_v3_sources(sources: Any) -> tuple[list[str], set[str]]:
+    errors: list[str] = []
+    source_ids: set[str] = set()
+    if sources is None:
+        return errors, source_ids
+    if not isinstance(sources, list):
+        errors.append("sources must be a list")
+        return errors, source_ids
+    for index, source in enumerate(sources, start=1):
+        label = source.get("id", f"source #{index}") if isinstance(source, dict) else f"source #{index}"
+        if not isinstance(source, dict):
+            errors.append(f"{label}: source must be a mapping")
+            continue
+        missing = V3_REQUIRED_SOURCE_FIELDS - set(source)
+        extra = set(source) - V3_SOURCE_FIELDS
+        if missing:
+            errors.append(f"{label}: missing fields {sorted(missing)}")
+        if extra:
+            errors.append(f"{label}: unknown fields {sorted(extra)}")
+        source_id = source.get("id")
+        if not isinstance(source_id, str) or not SLUG_PATTERN.fullmatch(source_id):
+            errors.append(f"{label}: source id must be lowercase kebab-case")
+        elif source_id in source_ids:
+            errors.append(f"{label}: duplicate source id")
+        else:
+            source_ids.add(source_id)
+        url = source.get("url")
+        if not isinstance(url, str) or not is_url(url):
+            errors.append(f"{label}: url must be a valid http(s) URL")
+        for field in ("title", "author", "publisher"):
+            if field in source and not isinstance(source[field], str):
+                errors.append(f"{label}: {field} must be a string")
+        if "year" in source and (
+            not isinstance(source["year"], int) or isinstance(source["year"], bool)
+        ):
+            errors.append(f"{label}: year must be an integer")
+        if "source_type" in source and source["source_type"] not in V3_SOURCE_TYPES:
+            errors.append(f"{label}: unsupported source_type {source['source_type']!r}")
+        if "verification" in source and source["verification"] not in V3_VERIFICATION_STATES:
+            errors.append(f"{label}: unsupported verification {source['verification']!r}")
+    return errors, source_ids
+
+
+def _validate_v3_events(
+    events: list[Any], era_slugs: set[str], source_ids: set[str]
+) -> list[str]:
+    errors: list[str] = []
+    seen_slugs: set[str] = set()
+    for index, event in enumerate(events, start=1):
+        label = event.get("slug", f"event #{index}") if isinstance(event, dict) else f"event #{index}"
+        if not isinstance(event, dict):
+            errors.append(f"{label}: event must be a mapping")
+            continue
+
+        missing = V3_EVENT_REQUIRED - set(event)
+        extra = set(event) - V3_EVENT_REQUIRED - V3_EVENT_OPTIONAL
+        if missing:
+            errors.append(f"{label}: missing fields {sorted(missing)}")
+        if extra:
+            errors.append(f"{label}: unknown fields {sorted(extra)}")
+
+        slug = event.get("slug")
+        if not isinstance(slug, str) or not SLUG_PATTERN.fullmatch(slug):
+            errors.append(f"{label}: slug must be lowercase kebab-case")
+        elif slug in seen_slugs:
+            errors.append(f"{label}: duplicate event slug")
+        else:
+            seen_slugs.add(slug)
+
+        for field in ("title", "summary"):
+            if not isinstance(event.get(field), str) or not event[field].strip():
+                errors.append(f"{label}: {field} must be a non-empty string")
+
+        if event.get("era") not in era_slugs:
+            errors.append(f"{label}: era {event.get('era')!r} does not resolve")
+
+        event_type = event.get("type")
+        if event_type not in V3_EVENT_TYPES:
+            errors.append(f"{label}: unsupported type {event_type!r}")
+        status = event.get("historical_status")
+        if status not in V3_HISTORICAL_STATUSES:
+            errors.append(f"{label}: unsupported historical_status {status!r}")
+        if "status_note" in event and not isinstance(event["status_note"], str):
+            errors.append(f"{label}: status_note must be a string")
+
+        _validate_v3_date(event, label, errors)
+
+        context = event.get("context")
+        if context is not None:
+            if not isinstance(context, dict):
+                errors.append(f"{label}: context must be a mapping")
+            else:
+                extra_ctx = set(context) - V3_CONTEXT_FIELDS
+                if extra_ctx:
+                    errors.append(f"{label}: context unknown fields {sorted(extra_ctx)}")
+                for field, value in context.items():
+                    if not isinstance(value, str):
+                        errors.append(f"{label}: context.{field} must be a string")
+
+        if not isinstance(event.get("difficulty"), int) or not 1 <= event.get("difficulty", 0) <= 5:
+            errors.append(f"{label}: difficulty must be an integer from 1 to 5")
+        wiki = event.get("wiki")
+        if not isinstance(wiki, str) or not is_url(wiki):
+            errors.append(f"{label}: wiki must be a valid http(s) URL")
+
+        tags = event.get("tags")
+        if not isinstance(tags, list) or not tags:
+            errors.append(f"{label}: tags must be a non-empty list")
+        else:
+            invalid = [tag for tag in tags if tag not in VALID_TAGS]
+            if invalid:
+                errors.append(f"{label}: unsupported tags {invalid!r}")
+
+        citations = event.get("citations")
+        if citations is not None:
+            if not isinstance(citations, list):
+                errors.append(f"{label}: citations must be a list")
+            else:
+                for citation in citations:
+                    if not isinstance(citation, dict):
+                        errors.append(f"{label}: citation must be a mapping")
+                        continue
+                    extra_c = set(citation) - {"source", "supports", "locator", "note"}
+                    if extra_c:
+                        errors.append(f"{label}: citation unknown fields {sorted(extra_c)}")
+                    cited = citation.get("source")
+                    if cited not in source_ids:
+                        errors.append(
+                            f"{label}: citation references unknown source {cited!r}"
+                        )
+                    supports = citation.get("supports")
+                    if supports is not None:
+                        if not isinstance(supports, list):
+                            errors.append(f"{label}: citation supports must be a list")
+                        else:
+                            invalid_s = [s for s in supports if s not in V3_CITATION_SUPPORTS]
+                            if invalid_s:
+                                errors.append(f"{label}: unsupported citation supports {invalid_s!r}")
+                    for field in ("locator", "note"):
+                        if field in citation and not isinstance(citation[field], str):
+                            errors.append(f"{label}: citation {field} must be a string")
+
+    return errors
+
+
+def _event_year(event: dict[str, Any]) -> int | None:
+    """Effective sort year for v2 (``year``) or v3 (``date.start.year``)."""
+    if "date" in event:
+        start = (event.get("date") or {}).get("start")
+        return start.get("year") if isinstance(start, dict) else None
+    year = event.get("year")
+    return year if isinstance(year, int) else None
+
+
+def _event_month(event: dict[str, Any]) -> int | None:
+    if "date" in event:
+        date = event.get("date") or {}
+        start = date.get("start")
+        if date.get("precision") in {"month", "day"} and isinstance(start, dict):
+            month = start.get("month")
+            return month if isinstance(month, int) else None
+        return None
+    month = event.get("month")
+    return month if isinstance(month, int) else None
+
+
+def _event_sources(event: dict[str, Any]) -> list[str]:
+    """Source URLs (v2) — v3 resolves citations through the registry."""
+    sources = event.get("sources")
+    return [s for s in sources if isinstance(s, str)] if isinstance(sources, list) else []
 
 
 def _content_warnings(
-    eras: list[Any], events: list[dict[str, Any]]
+    eras: list[Any],
+    events: list[dict[str, Any]],
+    sources_registry: list[dict[str, Any]] | None = None,
 ) -> list[str]:
     """Editorial warnings — reported but never fatal."""
     warnings: list[str] = []
     era_by_slug = {
         era.get("slug"): era for era in eras if isinstance(era, dict)
+    }
+    registry_by_id = {
+        s.get("id"): s for s in (sources_registry or []) if isinstance(s, dict)
     }
 
     title_counts: dict[str, int] = {}
@@ -216,9 +573,16 @@ def _content_warnings(
         summary = str(event.get("summary", "")).strip()
         title_counts[title] = title_counts.get(title, 0) + 1
         summary_counts[summary] = summary_counts.get(summary, 0) + 1
-        for source in event.get("sources") or []:
-            if isinstance(source, str):
+        if "sources" in event:
+            for source in _event_sources(event):
                 source_counts[source] = source_counts.get(source, 0) + 1
+        else:
+            for citation in event.get("citations") or []:
+                if isinstance(citation, dict):
+                    src = registry_by_id.get(citation.get("source")) or {}
+                    url = src.get("url")
+                    if isinstance(url, str):
+                        source_counts[url] = source_counts.get(url, 0) + 1
 
     for event in events:
         if not isinstance(event, dict):
@@ -239,8 +603,8 @@ def _content_warnings(
             warnings.append(f"{label}: unusually long title ({len(title)} chars)")
         if "thể loại" in title.lower():
             warnings.append(f"{label}: title contains template residue")
-        year = event.get("year")
-        month = event.get("month")
+        year = _event_year(event)
+        month = _event_month(event)
         era = era_by_slug.get(event.get("era"))
         if (
             isinstance(year, int)
@@ -251,13 +615,32 @@ def _content_warnings(
                 f"{label}: year {year} outside era {event.get('era')!r} "
                 f"({era['start_year']}..{era['end_year']})"
             )
-        if (
+        if "date" in event:
+            date = event.get("date") or {}
+            certainty = date.get("certainty")
+            if certainty not in (None, "established"):
+                warnings.append(f"{label}: date certainty is {certainty!r}")
+            status = event.get("historical_status")
+            if status not in (None, "established"):
+                warnings.append(f"{label}: historical_status is {status!r}")
+            if event.get("type") == "other":
+                warnings.append(f"{label}: event type fell back to 'other'")
+            citations = event.get("citations")
+            if not citations:
+                warnings.append(f"{label}: no citations")
+            else:
+                for citation in citations:
+                    if isinstance(citation, dict) and not citation.get("supports"):
+                        warnings.append(
+                            f"{label}: citation {citation.get('source')!r} lacks supports claim list"
+                        )
+        elif (
             month is not None
             and isinstance(year, int)
             and sum(
                 1
                 for other in events
-                if isinstance(other, dict) and other.get("year") == year
+                if isinstance(other, dict) and _event_year(other) == year
             )
             == 1
         ):
@@ -265,8 +648,15 @@ def _content_warnings(
         wiki = event.get("wiki")
         if isinstance(wiki, str) and re.fullmatch(r"https://en\.wikipedia\.org/wiki/\d{3,4}", wiki):
             warnings.append(f"{label}: wiki link points to a year article")
-        for source in event.get("sources") or []:
-            if isinstance(source, str) and "vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam" in source:
+        urls = _event_sources(event)
+        if "citations" in event and not urls:
+            urls = [
+                (registry_by_id.get(c.get("source")) or {}).get("url", "")
+                for c in event.get("citations") or []
+                if isinstance(c, dict)
+            ]
+        for source_url in urls:
+            if isinstance(source_url, str) and "vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam" in source_url:
                 warnings.append(f"{label}: generic source (master chronology article)")
                 break
 
@@ -277,27 +667,80 @@ def _content_warnings(
         if count > 200:
             warnings.append(f"source used by {count} events: {source}")
 
+    pending = sum(
+        1
+        for s in (sources_registry or [])
+        if isinstance(s, dict) and s.get("verification", "pending") == "pending"
+    )
+    if pending:
+        warnings.append(f"{pending} sources still have verification: pending")
+
     return warnings
 
 
 def validate_events(events: list[dict[str, Any]]) -> ValidationResult:
-    bundle = {"eras": [], "events": events}
+    bundle = {"schema_version": SCHEMA_VERSION_V2, "eras": [], "events": events}
     result = validate_bundle(bundle)
     era_errors = [error for error in result.errors if "at least one era" not in error and "does not resolve" not in error]
     return ValidationResult(era_errors)
 
 
-def _event_sort_key(event: dict[str, Any]) -> tuple[int, int, str]:
-    return (event["year"], event.get("month") or 0, event["slug"])
+def _event_sort_key(event: dict[str, Any]) -> tuple[int, float, str]:
+    if "date" in event:
+        start = (event.get("date") or {}).get("start")
+        year = start.get("year") if isinstance(start, dict) else None
+        if year is None:
+            return (1, 0.0, event["slug"])
+        month = _event_month(event) or 0
+        return (0, year + month / 13, event["slug"])
+    return (0, float(event["year"]) + (event.get("month") or 0) / 13, event["slug"])
+
+
+def _legacy_fields(event: dict[str, Any], registry_by_id: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    """Derive v2-compatible fields from a v3 event for the generated JSON."""
+    date = event.get("date") or {}
+    start = date.get("start") or {}
+    fields: dict[str, Any] = {
+        "year": start.get("year"),
+        "date_label": date.get("display", ""),
+    }
+    month = start.get("month")
+    if month is not None and date.get("precision") in {"month", "day"}:
+        fields["month"] = month
+    urls: list[str] = []
+    for citation in event.get("citations") or []:
+        if not isinstance(citation, dict):
+            continue
+        source = registry_by_id.get(citation.get("source"))
+        url = source.get("url") if isinstance(source, dict) else None
+        if isinstance(url, str) and url not in urls:
+            urls.append(url)
+    fields["sources"] = urls
+    return fields
+
+
+def _with_legacy_fields(
+    event: dict[str, Any], registry_by_id: dict[str, dict[str, Any]]
+) -> dict[str, Any]:
+    if "date" not in event:
+        return event
+    return {**event, **_legacy_fields(event, registry_by_id)}
 
 
 def build_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
     eras = sorted(bundle["eras"], key=lambda era: (era["start_year"], era["slug"]))
-    events = sorted(bundle["events"], key=_event_sort_key)
-    return {
-        "eras": eras,
-        "events": events,
+    registry_by_id = {
+        s.get("id"): s for s in bundle.get("sources") or [] if isinstance(s, dict)
     }
+    events = [
+        _with_legacy_fields(event, registry_by_id)
+        for event in sorted(bundle["events"], key=_event_sort_key)
+    ]
+    result: dict[str, Any] = {"eras": eras, "events": events}
+    if "sources" in bundle:
+        result["sources"] = bundle["sources"]
+        result["schema_version"] = bundle.get("schema_version")
+    return result
 
 
 def build_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -324,14 +767,35 @@ CSV_FIELDS = [
     "wiki",
 ]
 
+V3_CSV_FIELDS = CSV_FIELDS + [
+    "type",
+    "historical_status",
+    "date_precision",
+    "date_certainty",
+    "citations",
+]
+
 
 def export_csv(events: list[dict[str, Any]], output: Path) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
+    has_v3 = any("date" in event for event in events)
+    fieldnames = V3_CSV_FIELDS if has_v3 else CSV_FIELDS
     with output.open("w", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=CSV_FIELDS)
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()
         for event in events:
             row = dict(event)
-            row["tags"] = "; ".join(event["tags"])
-            row["sources"] = "; ".join(event["sources"])
-            writer.writerow({field: row.get(field, "") for field in CSV_FIELDS})
+            row["tags"] = "; ".join(event.get("tags") or [])
+            sources = event.get("sources")
+            if isinstance(sources, list):
+                row["sources"] = "; ".join(s for s in sources if isinstance(s, str))
+            if "date" in event:
+                date = event.get("date") or {}
+                row["date_precision"] = date.get("precision", "")
+                row["date_certainty"] = date.get("certainty", "")
+                row["citations"] = "; ".join(
+                    c.get("source", "")
+                    for c in event.get("citations") or []
+                    if isinstance(c, dict)
+                )
+            writer.writerow({field: row.get(field, "") for field in fieldnames})

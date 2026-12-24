@@ -1,3 +1,4 @@
+import { translate, type Language } from '@/i18n/messages';
 import type { HistoricalEvent, GamePhase, PlacementResult } from './types';
 
 export type { HistoricalEvent, GamePhase, PlacementResult };
@@ -7,17 +8,23 @@ export interface InsertionRange {
   end: number;
 }
 
+const yearValue = (event: HistoricalEvent): number =>
+  event.year ?? Number.MAX_SAFE_INTEGER;
+
 export const sortByYear = (events: HistoricalEvent[]): HistoricalEvent[] =>
-  [...events].sort((a, b) => a.year - b.year || a.slug.localeCompare(b.slug));
+  [...events].sort(
+    (a, b) => yearValue(a) - yearValue(b) || a.slug.localeCompare(b.slug)
+  );
 
 export const findInsertionRange = (
   timeline: HistoricalEvent[],
   event: HistoricalEvent
 ): InsertionRange => {
+  const target = yearValue(event);
   const firstGreaterOrEqual = timeline.findIndex(
-    (item) => item.year >= event.year
+    (item) => yearValue(item) >= target
   );
-  const firstGreater = timeline.findIndex((item) => item.year > event.year);
+  const firstGreater = timeline.findIndex((item) => yearValue(item) > target);
 
   return {
     start: firstGreaterOrEqual === -1 ? timeline.length : firstGreaterOrEqual,
@@ -81,10 +88,16 @@ export const declue = (text: string): string => {
   return out.replace(/\s{2,}/g, ' ').trim();
 };
 
-export const formatYear = (year: number): string => {
-  if (year < 0) return `${Math.abs(year)} TCN`;
+export const formatYear = (
+  year: number | null,
+  language: Language = 'vi'
+): string => {
+  if (year === null) return '????';
+  if (year < 0) {
+    return translate(language, 'units.bce', { year: Math.abs(year) });
+  }
   if (year === 0) return '0';
-  return `năm ${year}`;
+  return translate(language, 'units.year', { year });
 };
 
 export const getInitialEvents = (
@@ -113,9 +126,25 @@ export const getCenturyKey = (year: number): number => {
   return Math.ceil(year / 100);
 };
 
-export const getCenturyLabel = (year: number): string => {
+const englishOrdinal = (value: number): string => {
+  const mod100 = value % 100;
+  if (mod100 >= 11 && mod100 <= 13) return `${value}th`;
+  const suffix = { 1: 'st', 2: 'nd', 3: 'rd' }[value % 10] ?? 'th';
+  return `${value}${suffix}`;
+};
+
+export const getCenturyLabel = (
+  year: number,
+  language: Language = 'vi'
+): string => {
   const century = Math.abs(getCenturyKey(year));
-  return `Thế kỷ ${century}${getCenturyKey(year) < 0 ? ' TCN' : ''}`;
+  const formattedCentury =
+    language === 'en' ? englishOrdinal(century) : String(century);
+  return translate(
+    language,
+    getCenturyKey(year) < 0 ? 'units.centuryBce' : 'units.century',
+    { century: formattedCentury }
+  );
 };
 
 export const getCenturyStartYear = (key: number): number =>
@@ -127,9 +156,13 @@ export interface CenturyGroup {
   events: HistoricalEvent[];
 }
 
-export const groupByCentury = (events: HistoricalEvent[]): CenturyGroup[] => {
+export const groupByCentury = (
+  events: HistoricalEvent[],
+  language: Language = 'vi'
+): CenturyGroup[] => {
   const groups = new Map<number, CenturyGroup>();
   for (const event of events) {
+    if (event.year === null) continue;
     const key = getCenturyKey(event.year);
     const existing = groups.get(key);
     if (existing) {
@@ -137,7 +170,7 @@ export const groupByCentury = (events: HistoricalEvent[]): CenturyGroup[] => {
     } else {
       groups.set(key, {
         key,
-        label: getCenturyLabel(event.year),
+        label: getCenturyLabel(event.year, language),
         events: [event],
       });
     }
@@ -155,7 +188,10 @@ export const getTimelineBounds = (
   events: HistoricalEvent[]
 ): TimelineBounds => {
   if (events.length === 0) return { minYear: 0, maxYear: 0, span: 0 };
-  const years = events.map((event) => event.year);
+  const years = events
+    .map((event) => event.year)
+    .filter((year): year is number => year !== null);
+  if (years.length === 0) return { minYear: 0, maxYear: 0, span: 0 };
   const minYear = Math.min(...years);
   const maxYear = Math.max(...years);
   return { minYear, maxYear, span: maxYear - minYear };
@@ -171,9 +207,14 @@ export const getDecadeKey = (year: number): number => {
 export const getDecadeStartYear = (key: number): number =>
   key > 0 ? (key - 1) * 10 + 1 : key * 10;
 
-export const getDecadeLabel = (year: number): string => {
+export const getDecadeLabel = (
+  year: number,
+  language: Language = 'vi'
+): string => {
   const decade = Math.floor(Math.abs(year) / 10) * 10;
-  return `Thập niên ${decade}${year < 0 ? ' TCN' : ''}`;
+  return translate(language, year < 0 ? 'units.decadeBce' : 'units.decade', {
+    decade,
+  });
 };
 
 export interface YearDivider {
@@ -181,12 +222,15 @@ export interface YearDivider {
   label: string;
 }
 
-export const getYearDivider = (year: number): YearDivider | null => {
+export const getYearDivider = (
+  year: number,
+  language: Language = 'vi'
+): YearDivider | null => {
   if (getCenturyStartYear(getCenturyKey(year)) === year) {
-    return { kind: 'century', label: getCenturyLabel(year) };
+    return { kind: 'century', label: getCenturyLabel(year, language) };
   }
   if (getDecadeStartYear(getDecadeKey(year)) === year) {
-    return { kind: 'decade', label: getDecadeLabel(year) };
+    return { kind: 'decade', label: getDecadeLabel(year, language) };
   }
   return null;
 };

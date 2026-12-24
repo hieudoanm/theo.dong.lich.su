@@ -1,50 +1,109 @@
 # 05 — Data Model
 
-Event content lives in `packages/data/events/*.yaml`, validated by
-`packages/data/src/theo_dong_lich_su_data/pipeline.py` and compiled to
-`packages/landing/src/data/vietnam-events.json`.
+Event content lives in `packages/data/events/*.yaml` (**schema_version 3**),
+validated by `packages/data/src/theo_dong_lich_su_data/pipeline.py` and
+compiled to `packages/landing/src/data/vietnam-events.json`.
 
-## Event
+The pipeline also accepts `schema_version: 2` bundles (legacy flat model)
+for backward compatibility; `tdls-data migrate` converts v2 → v3
+deterministically (see `docs/data-quality/phase-2-design.md`).
+
+## Top-level bundle
 
 | Field | Type | Notes |
 | --- | --- | --- |
-| `slug` | string | kebab-case, unique across dataset |
+| `schema_version` | int | `2` or `3`; anything else is a fatal error |
+| `sources` | Source[] | v3 only — shared provenance registry |
+| `eras` | Era[] | period groupings |
+| `events` | Event[] | the timeline |
+
+## Source (v3 registry)
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `id` | string | kebab-case, unique (`src-<host>-<nnn>`) |
+| `url` | string | required, valid http(s) |
+| `title` / `author` / `publisher` | string | optional — never fabricated |
+| `year` | int | optional publication year |
+| `source_type` | enum | `primary`, `secondary`, `reference`, `archival`, `academic`, `other` |
+| `language` | string | optional ISO-639-1 |
+| `verification` | enum | `pending` (default), `partial`, `verified` |
+
+## Event (v3)
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `slug` | string | kebab-case, unique, stable across migrations |
 | `title` | string | Vietnamese display title |
-| `year` | number | Canonical sort key; negative = BCE |
-| `month` | number | Optional, 1–12; required and unique within events sharing a `year` |
-| `date_label` | string | Human-readable, e.g. "năm 938" or "tháng 8 năm 1945" |
-| `era` | string | Era slug this event belongs to |
-| `summary` | string | One-paragraph context |
-| `tags` | string[] | Optional |
-| `sources` | string[] | Optional reference URLs |
-| `wiki` | string | Wikipedia article URL (English Wikipedia) |
-| `difficulty` | number | 1–5 display/authoring hint for game difficulty |
+| `era` | string | era slug |
+| `type` | enum | `battle`, `military_campaign`, `political_change`, `dynastic_transition`, `revolt`, `diplomatic_event`, `treaty`, `law`, `cultural_event`, `scientific_event`, `economic_event`, `social_movement`, `administrative_change`, `disaster`, `other` |
+| `historical_status` | enum | `established`, `disputed`, `traditional`, `uncertain` — qualifies the *event* |
+| `status_note` | string | optional explanation of dispute/tradition |
+| `date` | object | structured chronology (below) |
+| `summary` | string | describes the event itself |
+| `context` | object | optional `{background, outcome, significance}` |
+| `tags` | string[] | topic labels, orthogonal to `type` |
+| `citations` | Citation[] | optional provenance links |
+| `wiki` | string | Wikipedia discovery link (not a citation) |
+| `difficulty` | int | 1–5 |
 
-## Era (derived or declared)
+### `date`
 
-Eras may be declared explicitly (`eras/*.yaml`) or derived by grouping
-events on `era`; the pipeline must produce a stable era list either way.
+```yaml
+date:
+  start: {year: 938, month: 4}   # year required unless precision: unknown
+  end: null                       # {year, month?, day?} → precision: range
+  precision: month                # day|month|year|decade|century|range|unknown
+  certainty: established          # established|approximate|disputed|traditional|uncertain
+  calendar: gregorian             # gregorian|lunar|traditional
+  display: "tháng 4 năm 938"     # human label
+```
 
-| Field | Type | Notes |
-| --- | --- | --- |
-| `slug` | string | unique |
-| `title` | string | |
-| `start_year` / `end_year` | number | display period |
+- Negative `year` = BCE; **year 0 is invalid** (astronomical numbering is
+  not used — `-1` is 1 BCE).
+- `month`/`day` components are only allowed when `precision` permits them;
+  unknown precision must be expressed via `certainty`/`precision`, never by
+  inventing components.
+- `certainty` qualifies *how the date is known*; `historical_status`
+  qualifies *the event itself* — an established event may have a disputed
+  date.
+- Ordering is computed at export (`sort_key` = start year + established
+  month fraction, then slug). No YAML field exists solely for ordering;
+  same-year events no longer require distinct months.
+
+### `citations[]`
+
+```yaml
+citations:
+  - source: src-vi-wikipedia-org-004   # must reference a registry id
+    supports: [date, summary]          # optional claim list
+    locator: "mục năm 938"             # optional
+    note: …                            # optional
+```
+
+A citation without `supports` is legal but warns — it means "referenced,
+support unverified".
 
 ## Generated JSON contract
 
-`vietnam-events.json` is a typed bundle: `{ eras: Era[], events: Event[] }`
-with events carrying resolved era references. Landing imports this file
-directly — its shape is the API between the two packages; changes require
-updating `pipeline.py`, its tests, and the landing consumer together.
+`vietnam-events.json` keeps **all v2 fields** (`year`, `month?`,
+`date_label`, `sources: string[]`) derived from the v3 model, plus the new
+fields (`date`, `type`, `historical_status`, `context`, `citations`) and a
+top-level `sources` registry + `schema_version`. Landing treats the new
+fields as optional — the game UI is unchanged.
 
-## Validation rules
+CSV export keeps the v2 columns and appends `type`,
+`historical_status`, `date_precision`, `date_certainty`, `citations`.
 
-- Slugs unique; `year` is an integer; `era` resolves to a declared era.
-- `month` (when present) is an integer 1–12; events sharing a `year` must
-  all declare a `month` and no two may share it — this is what lets the
-  game order same-year events.
-- `wiki` must be a valid http(s) URL.
-- `start_year <= end_year` for eras; events sorted by `year`, then `month`,
-  then `slug`.
-- Malformed YAML/schema fails `uv run pytest` and `pnpm data:build`.
+## Validation
+
+`tdls-data validate` dispatches on `schema_version`:
+
+- **Errors (fatal)**: bad YAML, unsupported version, duplicate
+  slugs/source ids, missing fields, invalid enums, year 0, component/
+  precision mismatches, `end < start`, citations to unknown sources,
+  invalid URLs, unresolved era refs, bad tags.
+- **Warnings (non-fatal)**: citations without `supports`, `pending`
+  sources, non-`established` certainty/status, `type: other`,
+  `summary == title`, shared boilerplate summaries, year-outside-era,
+  wiki→year-article, generic chronology sources.
