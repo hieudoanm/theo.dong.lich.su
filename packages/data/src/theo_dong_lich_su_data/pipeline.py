@@ -76,6 +76,7 @@ V3_EVENT_TYPES = {
     "social_movement",
     "administrative_change",
     "disaster",
+    "sports_event",
     "other",
 }
 V3_HISTORICAL_STATUSES = {"established", "disputed", "traditional", "uncertain"}
@@ -88,6 +89,13 @@ V3_CITATION_SUPPORTS = {
     "context",
     "type",
     "historical_status",
+}
+V3_CLAIM_STATUSES = {
+    "referenced",   # cited but content not checked
+    "accessed",     # source opened and relevant
+    "supports",     # supports the stated claim(s)
+    "partial",      # partially supports the claim(s)
+    "contradicts",  # conflicts with the claim(s)
 }
 V3_CONTEXT_FIELDS = {"background", "outcome", "significance"}
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -499,7 +507,7 @@ def _validate_v3_events(
                     if not isinstance(citation, dict):
                         errors.append(f"{label}: citation must be a mapping")
                         continue
-                    extra_c = set(citation) - {"source", "supports", "locator", "note"}
+                    extra_c = set(citation) - {"source", "supports", "locator", "note", "claim_status"}
                     if extra_c:
                         errors.append(f"{label}: citation unknown fields {sorted(extra_c)}")
                     cited = citation.get("source")
@@ -518,6 +526,11 @@ def _validate_v3_events(
                     for field in ("locator", "note"):
                         if field in citation and not isinstance(citation[field], str):
                             errors.append(f"{label}: citation {field} must be a string")
+                    claim_status = citation.get("claim_status")
+                    if claim_status is not None and claim_status not in V3_CLAIM_STATUSES:
+                        errors.append(
+                            f"{label}: unsupported claim_status {claim_status!r}"
+                        )
 
     return errors
 
@@ -674,6 +687,32 @@ def _content_warnings(
     )
     if pending:
         warnings.append(f"{pending} sources still have verification: pending")
+
+    if sources_registry:
+        cited_ids: set[str] = set()
+        for event in events:
+            if not isinstance(event, dict):
+                continue
+            for citation in event.get("citations") or []:
+                if isinstance(citation, dict) and isinstance(citation.get("source"), str):
+                    cited_ids.add(citation["source"])
+        urls_seen: dict[str, str] = {}
+        for source in sources_registry:
+            if not isinstance(source, dict):
+                continue
+            url = source.get("url")
+            if isinstance(url, str):
+                if url in urls_seen:
+                    warnings.append(
+                        f"duplicate source url {url!r} "
+                        f"({urls_seen[url]!r} and {source.get('id')!r})"
+                    )
+                else:
+                    urls_seen[url] = str(source.get("id"))
+            if source.get("id") not in cited_ids:
+                warnings.append(
+                    f"source {source.get('id')!r} is never cited by any event"
+                )
 
     return warnings
 

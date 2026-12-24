@@ -32,6 +32,7 @@ EVENT_TYPES = {
     "social_movement",
     "administrative_change",
     "disaster",
+    "sports_event",
     "other",
 }
 
@@ -134,6 +135,12 @@ _MONTH_RULES: tuple[tuple[str, str], ...] = (
     ("lũ", "disaster"),
     ("động đất", "disaster"),
     ("dịch bệnh", "disaster"),
+    ("u23", "sports_event"),
+    ("sea games", "sports_event"),
+    ("asiad", "sports_event"),
+    ("olympic", "sports_event"),
+    ("aff cup", "sports_event"),
+    ("world cup", "sports_event"),
     ("đại dịch", "disaster"),
     ("nạn đói", "disaster"),
     ("nhà nước", "political_change"),

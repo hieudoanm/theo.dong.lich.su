@@ -19,6 +19,8 @@
     "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json",
     "data:test": "cd packages/data && uv run pytest",
     "data:validate": "cd packages/data && uv run tdls-data validate",
+    "data:review-ledger": "cd packages/data && uv run tdls-data review-ledger",
+    "data:review-report": "cd packages/data && uv run tdls-data review-report",
     "dev": "pnpm --filter @theo-dong-lich-su/landing dev",
     "format": "pnpm -r --if-present format",
     "format:check": "pnpm -r --if-present format:check",

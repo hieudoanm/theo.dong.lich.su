@@ -36,7 +36,7 @@ deterministically (see `docs/data-quality/phase-2-design.md`).
 | `slug` | string | kebab-case, unique, stable across migrations |
 | `title` | string | Vietnamese display title |
 | `era` | string | era slug |
-| `type` | enum | `battle`, `military_campaign`, `political_change`, `dynastic_transition`, `revolt`, `diplomatic_event`, `treaty`, `law`, `cultural_event`, `scientific_event`, `economic_event`, `social_movement`, `administrative_change`, `disaster`, `other` |
+| `type` | enum | `battle`, `military_campaign`, `political_change`, `dynastic_transition`, `revolt`, `diplomatic_event`, `treaty`, `law`, `cultural_event`, `scientific_event`, `economic_event`, `social_movement`, `administrative_change`, `disaster`, `sports_event`, `other` |
 | `historical_status` | enum | `established`, `disputed`, `traditional`, `uncertain` — qualifies the *event* |
 | `status_note` | string | optional explanation of dispute/tradition |
 | `date` | object | structured chronology (below) |
@@ -79,10 +79,22 @@ citations:
     supports: [date, summary]          # optional claim list
     locator: "mục năm 938"             # optional
     note: …                            # optional
+    claim_status: referenced            # optional: referenced|supports|partial|contradicts
 ```
 
 A citation without `supports` is legal but warns — it means "referenced,
-support unverified".
+support unverified". `claim_status` records a per-claim assessment
+(`referenced` → `supports`/`partial`/`contradicts`); see
+`docs/data-quality/source-verification-guidelines.md`.
+
+## Review ledger
+
+`docs/data-quality/phase-3-review-ledger.csv` holds one row per event
+with editorial workflow statuses (`review_status`, `content_status`,
+`date_status`, `type_status`, `source_status`, …). Statuses describe
+review progress, **not** historical truth. Regenerate with
+`pnpm data:review-ledger` / `tdls-data review-ledger`; summarize with
+`pnpm data:review-report`.
 
 ## Generated JSON contract
 

@@ -8,10 +8,12 @@ uv pipeline that turns YAML event sources into the JSON consumed by
 
 - `events/` — YAML event sources (the editable content), `schema_version: 3`.
 - `src/theo_dong_lich_su_data/`
-  - `cli.py` — `tdls-data` commands: `validate`, `build`, `export`, `migrate`.
+  - `cli.py` — `tdls-data` commands: `validate`, `build`, `export`, `migrate`,
+    `review-ledger`, `review-report`.
   - `pipeline.py` — load → version dispatch → validate → emit JSON/CSV,
     including v2→v3 legacy field derivation for the frontend contract.
   - `migration.py` — deterministic v2 → v3 converter (`tdls-data migrate`).
+  - `review.py` — Phase 3 editorial review ledger classification.
 - `tests/` — pytest coverage; no network access required.
 
 ## Commands
@@ -23,11 +25,13 @@ uv run tdls-data validate
 uv run tdls-data build --output ../landing/src/data/vietnam-events.json
 uv run tdls-data export            # writes events/vietnam.{json,csv}
 uv run tdls-data migrate --input events/vietnam.yaml --output out.yaml
+uv run tdls-data review-ledger     # writes docs/data-quality/phase-3-review-ledger.csv
+uv run tdls-data review-report     # prints review status summary
 uv run pytest
 ```
 
 Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
-`pnpm data:validate`.
+`pnpm data:validate`, `pnpm data:review-ledger`, `pnpm data:review-report`.
 
 ## Conventions
 
@@ -42,5 +46,8 @@ Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
   build, not the page. Errors are fatal; warnings are editorial.
 - Runtime dependencies stay minimal (currently `pyyaml` only).
 
-See `docs/05-data-model.md` for the schema and
-`docs/data-quality/phase-2-design.md` for the v3 design rationale.
+See `docs/05-data-model.md` for the schema,
+`docs/data-quality/phase-2-design.md` for the v3 design rationale, and
+`docs/data-quality/source-verification-guidelines.md` for Phase 3 review
+rules. Review statuses in the ledger describe editorial progress, never
+historical truth.

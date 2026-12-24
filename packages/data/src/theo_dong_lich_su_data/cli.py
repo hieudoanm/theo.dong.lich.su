@@ -7,6 +7,7 @@ import yaml
 
 from .logger import get_logger
 from .migration import migrate_bundle
+from .review import build_ledger, review_report, write_ledger
 from .pipeline import (
     DEFAULT_EVENTS_PATH,
     build_bundle,
@@ -44,6 +45,19 @@ def build_parser() -> argparse.ArgumentParser:
     migrate.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
     migrate.add_argument("--output", type=Path, required=True)
     migrate.add_argument("--report", type=Path)
+
+    ledger = subparsers.add_parser(
+        "review-ledger",
+        help="write the Phase 3 review ledger CSV next to docs/data-quality",
+    )
+    ledger.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    ledger.add_argument("--output", type=Path, default=None)
+
+    report = subparsers.add_parser(
+        "review-report",
+        help="print the Phase 3 review status summary",
+    )
+    report.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
     return parser
 
 
@@ -93,6 +107,28 @@ def main() -> int:
             len(bundle["events"]),
             len(bundle["eras"]),
         )
+        return 0
+
+    if args.command == "review-ledger":
+        events = build_events(bundle["events"])
+        rows = build_ledger(events)
+        output = args.output or (
+            Path(__file__).resolve().parents[4]
+            / "docs/data-quality/phase-3-review-ledger.csv"
+        )
+        write_ledger(rows, output)
+        logger.info("wrote %s ledger rows -> %s", len(rows), output)
+        return 0
+
+    if args.command == "review-report":
+        events = build_events(bundle["events"])
+        rows = build_ledger(events)
+        report = review_report(events, rows)
+        for section, counts in report.items():
+            if section == "total_events":
+                continue
+            logger.info("%s: %s", section, counts)
+        logger.info("total events: %s", report["total_events"])
         return 0
 
     if args.command == "export":

@@ -143,7 +143,7 @@ events:
 - slug: vn-au-lac-257
   title: Âu Lạc được thành lập
   era: van-lang-au-lac
-  type: administrative_change
+  type: political_change
   historical_status: traditional
   date:
     start:
@@ -154,9 +154,8 @@ events:
     certainty: traditional
     calendar: gregorian
     display: tháng 1 năm 257 TCN
-  summary: 'Âu Lạc (chữ Hán: 甌貉 hoặc 甌駱; bính âm: Ōu Luò; tiếng Trung thượng cổ tái
-    dựng: *ʔô-râk) là một nhà nước cổ của người Việt cổ bao trùm một phần tỉnh Quảng
-    Tây (Trung Quốc) và vùng Bắc Việt Nam ngày nay.'
+  summary: Khoảng năm 257 TCN, Thục Phán (An Dương Vương) đánh bại vua Hùng cuối cùng,
+    hợp nhất các bộ lạc Việt và dựng nước Âu Lạc, đóng đô ở Phong Khê.
   tags:
   - politics
   citations:
@@ -167,7 +166,7 @@ events:
 - slug: vn-co-loa-citadel-257
   title: Thành Cổ Loa được xây dựng
   era: van-lang-au-lac
-  type: scientific_event
+  type: cultural_event
   historical_status: established
   date:
     start:
@@ -178,9 +177,9 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 257 TCN
-  summary: Thành Cổ Loa là kinh đô của nhà nước Âu Lạc dưới thời An Dương Vương vào
-    khoảng thế kỷ thứ 3 trước Công nguyên và của nhà nước phong kiến dưới thời Ngô
-    Quyền, ông lập ra Nhà Ngô thế kỷ 10 tại vùng đất xã Đông Anh, thành phố Hà Nội.
+  summary: Theo truyền thuyết, An Dương Vương cho xây thành Cổ Loa ở vùng đất kim
+    quy (Việt Trì, Phú Thọ ngày nay) làm kinh đô nước Âu Lạc; khảo cổ xác nhận đây
+    là công trình thành lũy quy mô lớn của thời kỳ này.
   tags:
   - technology
   citations:
@@ -315,7 +314,7 @@ events:
 - slug: vn-ly-nam-de-544
   title: Vạn Xuân được thành lập
   era: bac-thuoc
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -326,11 +325,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 544
-  summary: 'Nhà Tiền Lý (chữ Nôm: 茹前李, chữ Hán: 前李朝, Hán Việt: Tiền Lý triều, 544
-    – 602) là một triều đại trong lịch sử Việt Nam, gắn liền với quốc hiệu Vạn Xuân.
-    Nhà Tiền Lý kéo dài 61 năm và nước Vạn Xuân kéo dài 58 năm, tổng cộng ba đời vua,
-    trong đó có hai vua họ Lý và một vua họ Triệu cũng được tính gộp vào nhà Tiền
-    Lý, tương tự như Dương Tam Kha trong nhà Ngô sau đó.'
+  summary: Năm 544, Lý Bí (Lý Nam Đế) lãnh đạo khởi nghĩa chống nhà Lương, xưng đế,
+    đặt quốc hiệu Vạn Xuân — triều đại độc lập đầu tiên sau hơn năm thế kỷ Bắc thuộc.
   tags:
   - politics
   citations:
@@ -351,11 +347,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 6 năm 544
-  summary: 'Lý Nam Đế (chữ Hán: 李南帝; 503 – 548), húy là Lý Bí hoặc Lý Bôn (李賁) (xem
-    mục Tên gọi bên dưới), là vị hoàng đế đầu tiên của nhà Tiền Lý và nước Vạn Xuân,
-    Ông là 1 trong 14 anh hùng tiêu biểu của dân tộc Việt Nam. Bên cạnh đó, nhiều
-    nơi ở Việt Nam có đường, trường học mang tên của ông. Tên tuổi của ông cũng được
-    đặt cho nhiều công trình công cộng khác.'
+  summary: Năm 544, Lý Bí xưng đế hiệu Lý Nam Đế, đóng đô ở Long Biên (nay là Hà Nội),
+    mở đầu triều Tiền Lý và quốc hiệu Vạn Xuân.
   tags:
   - politics
   citations:
@@ -365,7 +358,7 @@ events:
 - slug: vn-trieu-quang-phuc-548
   title: Triệu Quang Phục lãnh đạo Vạn Xuân
   era: bac-thuoc
-  type: military_campaign
+  type: political_change
   historical_status: established
   date:
     start:
@@ -375,12 +368,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 548
-  summary: 'Triệu Việt Vương (chữ Hán: 趙越王; 524 – 571), tên thật là Triệu Quang Phục
-    (趙光復), là một vị vua, nhà lãnh đạo khởi nghĩa giành tự chủ thời Bắc thuộc ở Việt
-    Nam, cai trị từ năm 548 đến năm 571. Triệu Việt Vương là vị vua duy nhất quê ở
-    Hưng Yên. Ông có công kế tục Lý Nam Đế đánh đuổi quân xâm lược nhà Lương, giữ
-    nền độc lập cho nước Vạn Xuân. Năm 571, ông bị Lý Phật Tử đánh úp và thua trận.
-    Ông tự tử ở cửa sông Đáy.'
+  summary: Năm 548, Triệu Quang Phục (Triệu Việt Vương) tiếp quản binh quyền từ Lý
+    Phật Tử, khôi phục nhà nước Vạn Xuân, đánh lui quân Lương và cai trị đến năm 571.
   tags:
   - war
   citations:
@@ -464,11 +453,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 10 năm 968
-  summary: 'Đinh Tiên Hoàng (chữ Hán: 丁先皇; 22 tháng 3 năm 924 – tháng 10 năm 979),
-    tên húy là Đinh Bộ Lĩnh (丁部領)), là vị hoàng đế sáng lập triều đại nhà Đinh, nước
-    Đại Cồ Việt trong lịch sử Việt Nam. Ông là người có công đánh dẹp loạn 12 sứ quân,
-    thống nhất giang sơn và trở thành hoàng đế đầu tiên của Việt Nam sau thời Bắc
-    thuộc.'
+  summary: Năm 968, Đinh Bộ Lĩnh dẹp loạn 12 sứ quân, thống nhất đất nước, xưng đế
+    hiệu Đinh Tiên Hoàng, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.
   tags:
   - politics
   citations:
@@ -478,7 +464,7 @@ events:
 - slug: vn-dai-co-viet-968
   title: Đại Cồ Việt được thành lập
   era: ngo-dinh-le
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -489,10 +475,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 12 năm 968
-  summary: 'Nhà Đinh (chữ Nôm: 茹丁, chữ Hán: 丁朝, Hán Việt: Đinh triều) là triều đại
-    quân chủ phong kiến trong lịch sử Việt Nam bắt đầu năm 968, sau khi Đinh Tiên
-    Hoàng dẹp xong loạn 12 sứ quân thống nhất đất nước và kết thúc năm 980 khi con
-    của Đinh Tiên Hoàng là Đinh Phế Đế nhường ngôi cho Lê Hoàn.'
+  summary: Năm 968, sau khi Đinh Bộ Lĩnh thống nhất các sứ quân, nhà nước Đại Cồ Việt
+    chính thức ra đời với kinh đô Hoa Lư, mở đầu triều đại nhà Đinh.
   tags:
   - politics
   citations:
@@ -537,9 +521,9 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 980
-  summary: 'Lê Đại Hành (chữ Hán: 黎大行; 10 tháng 8 năm 941 - 18 tháng 4 năm 1005),
-    tên húy là Lê Hoàn (黎桓), là vị Hoàng đế sáng lập nhà Tiền Lê, trị vì nước Đại
-    Cồ Việt trong 25 năm.'
+  summary: Năm 980, trước cuộc xâm lược của nhà Tống, Lê Hoàn được suy tôn lên ngôi
+    vua nhà Tiền Lê; ông tổ chức kháng chiến, đánh bại quân Tống trên sông Bạch Đằng
+    năm 981.
   tags:
   - war
   citations:
@@ -629,11 +613,8 @@ events:
     certainty: established
     calendar: gregorian
     display: tháng 10 năm 1054
-  summary: 'Lý Thánh Tông (chữ Hán: 李聖宗 30 tháng 3 năm 1023 – 1 tháng 2 năm 1072)
-    là vị Hoàng đế thứ ba của nhà Lý trong lịch sử Việt Nam. Ông trị vì từ tháng 11
-    năm 1054 đến khi qua đời năm 1072. Trong thời kỳ cầm quyền của mình, Lý Thánh
-    Tông đã đẩy mạnh sản xuất nông nghiệp, khoan giảm hình phạt, đồng thời phát triển
-    Phật giáo và Nho giáo.'
+  summary: Năm 1054, Lý Thánh Tông đổi quốc hiệu từ Đại Cồ Việt sang Đại Việt, mở
+    đầu giai đoạn phát triển lâu dài của triều Lý.
   tags:
   - politics
   citations:
@@ -741,12 +722,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1225
-  summary: 'Trần Thái Tông (chữ Hán: 陳太宗, tên thật là Trần Cảnh (陳煚), 10 tháng 7 năm
-    1218 – 4 tháng 5 năm 1277) là vị hoàng đế đầu tiên của Hoàng triều Trần nước Đại
-    Việt. Ông giữ ngôi từ ngày 10 tháng 1 năm 1226 tới ngày 30 tháng 3 năm 1258, sau
-    đó làm Thái thượng hoàng cho đến khi qua đời năm 1277. Khi ông ra đời, cha ông
-    là Trần Thừa đang là Phụ quốc Thái úy của nhà Lý do có công phò tá vua Huệ Tông
-    trong loạn Quách Bốc.'
+  summary: Năm 1225, Trần Cảnh lên ngôi hoàng đế, lấy hiệu Trần Thái Tông, mở đầu
+    triều đại nhà Trần sau khi nhà Lý suy tàn.
   tags:
   - politics
   citations:
@@ -756,7 +733,7 @@ events:
 - slug: vn-tran-dynasty-1226
   title: Nhà Trần được thành lập
   era: nha-tran
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -766,11 +743,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1226
-  summary: 'Nhà Trần (chữ Nôm: 茹陳, chữ Hán: 陳朝, Hán Việt: Trần triều) là một triều
-    đại quân chủ cai trị nước Đại Việt từ năm 1226 đến năm 1400. Đây là triều đại
-    được lưu danh với những chiến công hiển hách trong lịch sử Việt Nam. Triều đại
-    này khởi đầu khi Trần Cảnh lên ngôi vào năm 1226 sau khi được vợ là Lý Chiêu Hoàng
-    nhường ngôi.'
+  summary: Năm 1226, nhà Trần chính thức thay thế nhà Lý, Trần Thái Tông lên ngôi
+    và triều đại kéo dài đến năm 1400 với 12 đời vua.
   tags:
   - politics
   citations:
@@ -865,7 +839,7 @@ events:
 - slug: vn-ho-quy-ly-1400
   title: Nhà Hồ được thành lập
   era: ho-thuoc-minh
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -876,10 +850,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 9 năm 1400
-  summary: 'Hồ Quý Ly (chữ Hán: 胡季犛; 1336 – 1407), tên chữ Nhất Nguyên (一元), là vị
-    hoàng đế đầu tiên của nhà nước Đại Ngu trong lịch sử Việt Nam. Ông ở ngôi vị Hoàng
-    đế từ năm 1400 đến năm 1401 tự xưng là Quốc Tổ Chương Hoàng (國祖章皇), sau đó giữ
-    ngôi Thái thượng hoàng từ năm 1401 đến năm 1407.'
+  summary: Năm 1400, Hồ Quý Ly phế truất vua Trần Thiếu Đế, lập nhà Hồ, đổi quốc hiệu
+    thành Đại Ngu — chấm dứt triều đại nhà Trần kéo dài 175 năm.
   tags:
   - politics
   citations:
@@ -1028,11 +1000,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1460
-  summary: 'Lê Thánh Tông (chữ Hán: 黎聖宗 25 tháng 8 năm 1442 – 3 tháng 3 năm 1497),
-    tên huý là Lê Tư Thành (黎思誠), là vị hoàng đế thứ năm của vương triều Lê sơ trong
-    lịch sử Việt Nam, trị vì từ năm 1460 đến khi băng hà vào năm 1497, là vị vua tại
-    vị lâu nhất thời Lê sơ và lâu thứ hai trong cả triều đại Hậu Lê chỉ sau Lê Hiển
-    Tông với 46 năm (1740 - 1786).'
+  summary: Năm 1460, Lê Tư Thành lên ngôi, lấy hiệu Lê Thánh Tông; triều Lê sơ đạt
+    đỉnh cao về cải cách hành chính, pháp luật và văn hóa.
   tags:
   - politics
   citations:
@@ -1114,10 +1083,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1627
-  summary: 'Trịnh – Nguyễn phân tranh (chữ Hán: 鄭阮紛爭) là thời kỳ phân chia lãnh thổ
-    giữa chế độ "vua Lê chúa Trịnh" ở phía Bắc sông Gianh (Đàng Ngoài) và chúa Nguyễn
-    cai trị ở miền Nam (Đàng Trong), mở đầu khi Trịnh Tráng đem quân đánh Nguyễn Phúc
-    Nguyên năm 1627 và kết thúc vào năm 1777 khi chúa Nguyễn sụp đổ.'
+  summary: Năm 1627, chúa Nguyễn Phúc Nguyên đem quân vượt sông Gianh đánh chúa Trịnh
+    ở Đàng Ngoài, mở đầu cuộc phân tranh Trịnh–Nguyễn kéo dài gần 50 năm.
   tags:
   - war
   citations:
@@ -1273,10 +1240,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 5 năm 1802
-  summary: 'Gia Long (chữ Hán: 嘉隆; 8 tháng 2 năm 1762 – 3 tháng 2 năm 1820), hay còn
-    gọi là Nguyễn Thế Tổ (阮世祖), là Hoàng đế đã thành lập nhà Nguyễn, vương triều phong
-    kiến cuối cùng trong lịch sử Việt Nam. Ông tên thật là Nguyễn Phúc Ánh (阮福暎, thường
-    được gọi tắt là Nguyễn Ánh), trị vì từ năm 1802 đến khi qua đời năm 1820.'
+  summary: Năm 1802, Nguyễn Ánh đánh bại quân Tây Sơn ở trận Rạch Gầm–Xoài Mút, thống
+    nhất đất nước, lên ngôi lấy hiệu Gia Long, lập triều Nguyễn.
   tags:
   - politics
   citations:
@@ -1297,11 +1262,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1804
-  summary: 'Hoàng thành Huế (chữ Hán: 皇城) hay còn được gọi là Đại Nội (大內), là vòng
-    thành thứ hai bên trong Kinh thành Huế, có chức năng bảo vệ các cung điện quan
-    trọng nhất của triều đình, các miếu thờ tổ tiên nhà Nguyễn và bảo vệ Tử Cấm thành
-    - nơi dành riêng cho vua và hoàng gia. Hoàng thành và Tử Cấm thành thường được
-    gọi chung là Đại Nội có diện tích khoảng 520ha.'
+  summary: Từ năm 1804, Gia Long cho xây dựng kinh thành Huế và Hoàng thành (Đại Nội)
+    theo mô hình kinh đô phong kiến phương Đông, trở thành kinh đô của nhà Nguyễn.
   tags:
   - culture
   citations:
@@ -1346,10 +1308,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1815
-  summary: 'Gia Long (chữ Hán: 嘉隆; 8 tháng 2 năm 1762 – 3 tháng 2 năm 1820), hay còn
-    gọi là Nguyễn Thế Tổ (阮世祖), là Hoàng đế đã thành lập nhà Nguyễn, vương triều phong
-    kiến cuối cùng trong lịch sử Việt Nam. Ông tên thật là Nguyễn Phúc Ánh (阮福暎, thường
-    được gọi tắt là Nguyễn Ánh), trị vì từ năm 1802 đến khi qua đời năm 1820.'
+  summary: Năm 1815, Gia Long ban hành bộ luật Gia Long (Hoàng Việt luật lệ), bộ luật
+    thành văn lớn nhất của Việt Nam thời phong kiến.
   tags:
   - politics
   citations:
@@ -1495,7 +1455,7 @@ events:
 - slug: vn-duy-tan-hoi-1904
   title: Duy Tân Hội được thành lập
   era: thuoc-dia
-  type: administrative_change
+  type: social_movement
   historical_status: established
   date:
     start:
@@ -1505,11 +1465,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1904
-  summary: 'Duy Tân (chữ Hán: 維新 19 tháng 9 năm 1900 – 26 tháng 12 năm 1945), tên
-    húy là Nguyễn Phúc Vĩnh San (阮福永珊), là vị hoàng đế thứ 11 của nhà Nguyễn, ở ngôi
-    từ năm 1907 đến năm 1916, sau vua Thành Thái. Khi vua cha bị thực dân Pháp lưu
-    đày, ông được người Pháp đưa lên ngôi khi còn thơ ấu. Tuy nhiên, ông dần dần khẳng
-    định thái độ bất hợp tác với Pháp.'
+  summary: Năm 1904, Phan Bội Châu cùng các sĩ phu thành lập Duy Tân Hội tại Quảng
+    Nam, kêu gọi học hỏi Nhật Bản và cải cách để cứu nước.
   tags:
   - politics
   citations:
@@ -2300,7 +2257,7 @@ events:
 - slug: vn-u23-asian-cup-2018
   title: U23 Việt Nam vào chung kết châu Á
   era: thong-nhat-doi-moi
-  type: other
+  type: sports_event
   historical_status: established
   date:
     start:
@@ -2311,11 +2268,8 @@ events:
     certainty: established
     calendar: gregorian
     display: tháng 1 năm 2018
-  summary: 'Giải vô địch bóng đá U-23 châu Á 2018 (tiếng Anh: 2018 AFC U-23 Championship,
-    hay còn gọi là Cúp bóng đá U-23 châu Á 2018) là giải vô địch bóng đá U-23 châu
-    Á lần 3, với chu kỳ 2 năm 1 lần do Liên đoàn bóng đá châu Á (AFC) tổ chức, cho
-    các đội tuyển bóng đá nam quốc gia độ tuổi dưới 23 của châu Á. Tổng cộng có 16
-    đội tuyển tranh tài trong giải đấu.'
+  summary: Tháng 1 năm 2018, đội tuyển U-23 Việt Nam vào chung kết giải vô địch bóng
+    đá U-23 châu Á, thua Uzbekistan ở trận chung kết.
   tags:
   - sports
   citations:
@@ -2346,7 +2300,7 @@ events:
 - slug: vn-seagames-31-2022
   title: Việt Nam đăng cai SEA Games 31
   era: thong-nhat-doi-moi
-  type: other
+  type: sports_event
   historical_status: established
   date:
     start:
@@ -2356,7 +2310,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 2022
-  summary: Hà Nội đăng cai Đại hội Thể thao Đông Nam Á lần thứ 31.
+  summary: Năm 2022, Việt Nam đăng cai Đại hội Thể thao Đông Nam Á lần thứ 31 tại
+    Hà Nội — kỳ SEA Games đầu tiên Việt Nam đăng cai sau nhiều thập niên.
   tags:
   - sports
   citations:
@@ -2672,7 +2627,7 @@ events:
 - slug: vn-an-duong-vuong-thon-tinh-van-lang-thanh-lap-quoc-gia-au-207
   title: An Dương Vương thôn tính Văn Lang, thành lập quốc gia Âu Lạc
   era: bac-thuoc
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -2683,11 +2638,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 207 TCN
-  summary: 'An Dương Vương (chữ Hán: 安陽王), thường được các sử liệu Việt Nam ghi với
-    tên Thục Phán (蜀泮), là vị vua sáng lập và là người cai trị duy nhất của nước Âu
-    Lạc. Theo truyền thống sử học Việt Nam, ông là thủ lĩnh của người Âu Việt, đánh
-    bại vua Hùng cuối cùng của nước Văn Lang và thống nhất các cộng đồng Âu Việt cùng
-    Lạc Việt để thành lập nước Âu Lạc.'
+  summary: Khoảng năm 207 TCN, Thục Phán (An Dương Vương) đánh bại vua Hùng Văn Lang
+    cuối cùng, sáp nhập Văn Lang thành nước Âu Lạc.
   tags:
   - politics
   citations:
@@ -2697,7 +2649,7 @@ events:
 - slug: vn-trieu-da-xam-luoc-nuoc-au-lac-sap-nhap-vao-quoc-gia-nam-179
   title: Triệu Đà xâm lược nước Âu Lạc, sáp nhập vào quốc gia Nam Việt
   era: bac-thuoc
-  type: administrative_change
+  type: political_change
   historical_status: established
   date:
     start:
@@ -2708,10 +2660,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 179 TCN
-  summary: 'Triệu Vũ Đế (chữ Hán: 趙武帝,? - 137 TCN), húy Triệu Đà (chữ Hán: 趙佗), là
-    vị vua đầu tiên nước Nam Việt của nhà Triệu, có lãnh thổ nằm tại Quảng Đông và
-    Bắc Việt Nam. Ông vốn là người Hoa, quê ở huyện Chân Định (真定), quận Hằng Sơn
-    (ngày nay là huyện Chính Định, tỉnh Hà Bắc), miền Bắc Trung Quốc.'
+  summary: Khoảng năm 179 TCN, Triệu Đà đem quân đánh phá Âu Lạc, bắt vua An Dương
+    Vương, sáp nhập Âu Lạc vào nước Nam Việt của nhà Triệu.
   tags:
   - war
   citations:
@@ -2719,7 +2669,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Zhao_Tuo
   difficulty: 3
 - slug: vn-tcn-ong-danh-bai-an-duong-vuong-va-sap-nhap-au-lac-vao-179
-  title: TCN, ông đánh bại An Dương Vương và sáp nhập Âu Lạc vào lãnh thổ của mình
+  title: Triệu Đà đánh bại An Dương Vương, sáp nhập Âu Lạc
   era: bac-thuoc
   type: administrative_change
   historical_status: established
@@ -2732,9 +2682,8 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 179 TCN
-  summary: 'Âu Lạc (chữ Hán: 甌貉 hoặc 甌駱; bính âm: Ōu Luò; tiếng Trung thượng cổ tái
-    dựng: *ʔô-râk) là một nhà nước cổ của người Việt cổ bao trùm một phần tỉnh Quảng
-    Tây (Trung Quốc) và vùng Bắc Việt Nam ngày nay.'
+  summary: Khoảng năm 179 TCN, Triệu Đà đánh bại An Dương Vương, sáp nhập Âu Lạc vào
+    lãnh thổ Nam Việt — chấm dứt nhà nước Âu Lạc.
   tags:
   - war
   citations:
@@ -2871,28 +2820,6 @@ events:
   - source: src-vi-wikipedia-org-004
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
-- slug: vn-nha-tran-cham-dut-keo-dai-175-nam-voi-12-doi-hoang-de-175
-  title: Nhà Trần chấm dứt, kéo dài 175 năm với 12 đời hoàng đế
-  era: bac-thuoc
-  type: political_change
-  historical_status: established
-  date:
-    start:
-      year: 175
-    end: null
-    precision: year
-    certainty: established
-    calendar: gregorian
-    display: năm 175
-  summary: 'Nhà Trần (chữ Nôm: 茹陳, chữ Hán: 陳朝, Hán Việt: Trần triều) là một triều
-    đại quân chủ cai trị nước Đại Việt từ năm 1226 đến năm 1400. Đây là triều đại
-    được lưu danh với những chiến công hiển hách trong lịch sử Việt Nam.'
-  tags:
-  - politics
-  citations:
-  - source: src-vi-wikipedia-org-005
-  wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
-  difficulty: 3
 - slug: vn-khoi-nghia-luong-long-178
   title: Khởi nghĩa Lương Long
   era: bac-thuoc
@@ -2906,8 +2833,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 178
-  summary: 'Lương Long (chữ Hán: 梁龍, ?-181) là một thủ lĩnh địa phương nổi dậy chống
-    triều đình nhà Đông Hán.'
+  summary: Năm 178, Lương Long nổi dậy chống triều đình nhà Đông Hán, giết thái thú
+    Giao Chỉ, xưng đế hiệu Cừu Lâm — một trong các cuộc khởi nghĩa lớn thời Bắc thuộc.
   tags:
   - war
   citations:
@@ -2937,29 +2864,6 @@ events:
   citations:
   - source: src-vi-wikipedia-org-004
   wiki: https://en.wikipedia.org/wiki/Khu_Li%C3%AAn
-  difficulty: 3
-- slug: vn-nha-ly-keo-dai-216-nam-voi-9-doi-vua-216
-  title: Nhà Lý kéo dài 216 năm với 9 đời vua
-  era: bac-thuoc
-  type: political_change
-  historical_status: established
-  date:
-    start:
-      year: 216
-    end: null
-    precision: year
-    certainty: established
-    calendar: gregorian
-    display: năm 216
-  summary: 'Nhà Lý (chữ Nôm: 茹李, chữ Hán: 李朝, Hán Việt: Lý triều), đôi khi gọi là
-    nhà Hậu Lý (để phân biệt với triều đại Tiền Lý do Lý Bí thành lập) là một triều
-    đại phong kiến quân chủ Việt Nam. Triều đại này bắt đầu khi Lý Công Uẩn lên ngôi
-    vào tháng 10 âm lịch năm 1009 sau khi giành được quyền lực từ tay nhà Tiền Lê.'
-  tags:
-  - politics
-  citations:
-  - source: src-vi-wikipedia-org-005
-  wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-ton-quyen-xung-de-lap-nuoc-dong-ngo-ly-khai-nha-han-229
   title: Tôn Quyền xưng đế, lập nước Đông Ngô, ly khai nhà Hán
@@ -3020,11 +2924,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 420
-  summary: 'Tống Vũ Đế (chữ Hán: 宋武帝, 16 tháng 4 năm 363 – 26 tháng 6 năm 422), tên
-    thật là Lưu Dụ (劉裕), tên tự Đức Dư (德輿), Đức Hưng (德興), tiểu tự Ký Nô (寄奴), quê
-    ở thôn Tuy Dư Lý, huyện Bành Thành, là nhà chính trị và quân sự hoạt động vào
-    cuối thời Đông Tấn và đồng thời cũng là vị hoàng đế khai quốc của nhà Lưu Tống
-    trong lịch sử Trung Quốc.'
+  summary: Năm 420, Lưu Dụ (Tống Vũ Đế) ép Tấn Cung Đế nhường ngôi, lập ra nhà Lưu
+    Tống — nhà Tấn diệt vong, bắt đầu thời Nam–Bắc triều.
   tags:
   - politics
   citations:
@@ -3112,12 +3013,8 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 502
-  summary: 'Lương Võ Đế (chữ Hán: 梁武帝; 464 – 549), tên húy là Tiêu Diễn (蕭衍), tự là
-    Thúc Đạt (叔達), tên khi còn nhỏ Luyện Nhi (練兒), là vị Hoàng đế khai quốc của triều
-    Lương thời Nam-Bắc triều trong lịch sử Trung Quốc. Thời kỳ ông trị vì là một trong
-    những giai đoạn ổn định nhất và thịnh vượng nhất của Nam triều. Võ Đế đã cho mở
-    các trường học và mở rộng các kỳ thi khoa cử, yêu cầu con trai của các quý tộc
-    phải học tập.'
+  summary: Năm 502, Tiêu Diễn phế truất Tề Hòa Đế, lập ra nhà Lương — chấm dứt nhà
+    Nam Tề, mở đầu Nam triều Lương.
   tags:
   - politics
   citations:
@@ -6531,31 +6428,6 @@ events:
   citations:
   - source: src-vi-wikipedia-org-006
   wiki: https://en.wikipedia.org/wiki/Champa
-  difficulty: 3
-- slug: vn-nhu-vay-nha-hau-tran-gom-2-vua-keo-dai-duoc-7-nam-1407-1407
-  title: Như vậy nhà Hậu Trần gồm 2 vua, kéo dài được 7 năm (1407-1414)
-  era: ho-thuoc-minh
-  type: political_change
-  historical_status: established
-  date:
-    start:
-      year: 1407
-      month: 4
-    end: null
-    precision: month
-    certainty: approximate
-    calendar: gregorian
-    display: tháng 4 năm 1407
-  summary: 'Hậu Trần (chữ Nôm: 茹後陳, chữ Hán: 後陳朝, Hán Việt: Hậu Trần triều) là một
-    triều đại trong lịch sử Việt Nam từ 1407 đến 1414 mà các sách sử vẫn chưa thống
-    nhất cách gọi. Sách Đại Việt sử ký toàn thư thì gọi là nhà Hậu Trần, còn Khâm
-    định Việt sử Thông giám cương mục thì hoàn toàn không nhắc đến cụm từ này mà chỉ
-    thuật lại sự việc trong những năm tháng ấy.'
-  tags:
-  - politics
-  citations:
-  - source: src-vi-wikipedia-org-005
-  wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-nhung-nam-1409-gian-dinh-de-nghe-loi-giem-pha-giet-2-tu-1409
   title: Nhưng năm 1409, Giản Định đế nghe lời gièm pha, giết 2 tướng trụ cột là Đặng
