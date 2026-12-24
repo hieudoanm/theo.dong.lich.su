@@ -1,0 +1,78 @@
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+from .logger import get_logger
+from .pipeline import (
+    DEFAULT_EVENTS_PATH,
+    build_bundle,
+    build_events,
+    export_bundle,
+    export_csv,
+    load_bundle,
+    validate_bundle,
+)
+
+logger = get_logger("tdls-data")
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="tdls-data")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    validate = subparsers.add_parser("validate", help="validate the authoritative YAML data")
+    validate.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+
+    build = subparsers.add_parser("build", help="validate and export frontend JSON")
+    build.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    build.add_argument("--output", type=Path, required=True)
+
+    export = subparsers.add_parser(
+        "export",
+        help="write <stem>.json and <stem>.csv next to the YAML source",
+    )
+    export.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    return parser
+
+
+def main() -> int:
+    args = build_parser().parse_args()
+    bundle = load_bundle(args.input)
+    result = validate_bundle(bundle)
+    if not result.valid:
+        for error in result.errors:
+            logger.error("%s", error)
+        return 1
+
+    if args.command == "validate":
+        logger.info(
+            "validated %s events in %s eras",
+            len(bundle["events"]),
+            len(bundle["eras"]),
+        )
+        return 0
+
+    if args.command == "export":
+        ordered = build_bundle(bundle)
+        stem = args.input.with_suffix("")
+        json_path = stem.with_suffix(".json")
+        csv_path = stem.with_suffix(".csv")
+        export_bundle(ordered, json_path)
+        export_csv(build_events(ordered["events"]), csv_path)
+        logger.info(
+            "exported %s events -> %s, %s",
+            len(ordered["events"]),
+            json_path,
+            csv_path,
+        )
+        return 0
+
+    ordered = build_bundle(bundle)
+    export_bundle(ordered, args.output)
+    logger.info("exported %s events -> %s", len(ordered["events"]), args.output)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
