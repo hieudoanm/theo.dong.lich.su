@@ -1,5 +1,8 @@
+'use client';
+
 import Image from 'next/image';
 import type { FC } from 'react';
+import { useI18n } from '@/i18n';
 import { withBasePath } from '@/lib/publicPath';
 
 interface BrandMarkProps {
@@ -14,15 +17,19 @@ export const BrandMark: FC<BrandMarkProps> = ({
   variant = 'mark',
   className = '',
   decorative = false,
-}) => (
-  <Image
-    src={withBasePath(variant === 'logo' ? '/logo.svg' : '/favicon.svg')}
-    width={size}
-    height={size}
-    alt={decorative ? '' : 'Biểu tượng Theo Dòng Lịch Sử'}
-    aria-hidden={decorative || undefined}
-    className={`shrink-0 rounded-lg ${className}`}
-  />
-);
+}) => {
+  const { t } = useI18n();
+
+  return (
+    <Image
+      src={withBasePath(variant === 'logo' ? '/logo.svg' : '/favicon.svg')}
+      width={size}
+      height={size}
+      alt={decorative ? '' : t('brand.alt')}
+      aria-hidden={decorative || undefined}
+      className={`shrink-0 rounded-lg ${className}`}
+    />
+  );
+};
 
 BrandMark.displayName = 'BrandMark';

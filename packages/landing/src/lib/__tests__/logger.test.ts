@@ -5,7 +5,7 @@ import {
   formatNodeLine,
   formatTimestamp,
   type LogRecord,
-} from './logger';
+} from '../logger';
 
 const record: LogRecord = {
   timestamp: '2026-01-02T03:04:05.006Z',

@@ -1,6 +1,7 @@
 import { FC } from 'react';
 import { BrandMark } from '@/components/BrandMark';
 import { Modal } from '@/components/Modal';
+import { useI18n } from '@/i18n';
 import { ERAS, VIETNAM_EVENTS } from '../../data/constants';
 import { formatYear } from '../../engine';
 import { useGameStore } from '../../store';
@@ -19,10 +20,12 @@ export const SetupModal: FC<SetupModalProps> = ({
   const highScore = useGameStore((state) => state.highScore);
   const firstYear = VIETNAM_EVENTS.at(0)?.year ?? 0;
   const lastYear = VIETNAM_EVENTS.at(-1)?.year ?? 0;
+  const { language, t } = useI18n();
+  const steps = [t('game.step1'), t('game.step2'), t('game.step3')];
 
   return (
     <Modal
-      title="Theo Dòng Lịch Sử"
+      title={t('common.appName')}
       size="lg"
       onClose={onClose}
       bodyClassName="overflow-y-auto"
@@ -32,12 +35,13 @@ export const SetupModal: FC<SetupModalProps> = ({
           <BrandMark size={56} />
           <div>
             <p className="text-base-content/70 text-sm leading-6 sm:text-base sm:leading-7">
-              {VIETNAM_EVENTS.length} sự kiện, một dòng thời gian và một quy tắc
-              duy nhất: mỗi sự kiện đúng được một điểm, sai một lần là ván chơi
-              kết thúc.
+              {t('game.setupIntro', { count: VIETNAM_EVENTS.length })}
             </p>
             <p className="text-base-content/65 mt-2 text-xs">
-              Dữ liệu từ {formatYear(firstYear)} đến {formatYear(lastYear)}
+              {t('game.dataRange', {
+                start: formatYear(firstYear, language),
+                end: formatYear(lastYear, language),
+              })}
             </p>
           </div>
         </div>
@@ -45,20 +49,24 @@ export const SetupModal: FC<SetupModalProps> = ({
         <dl className="border-base-300 grid grid-cols-3 gap-3 border-y py-4">
           <div className="flex flex-col">
             <dt className="text-base-content/65 order-2 text-xs">
-              lượt tối đa
+              {t('game.maximumTurns')}
             </dt>
             <dd className="order-1 m-0 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
               {Math.max(0, VIETNAM_EVENTS.length - 2)}
             </dd>
           </div>
           <div className="flex flex-col">
-            <dt className="text-base-content/65 order-2 text-xs">điểm cao</dt>
+            <dt className="text-base-content/65 order-2 text-xs">
+              {t('game.highScoreLabel')}
+            </dt>
             <dd className="order-1 m-0 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
               {highScore}
             </dd>
           </div>
           <div className="flex flex-col">
-            <dt className="text-base-content/65 order-2 text-xs">thời đại</dt>
+            <dt className="text-base-content/65 order-2 text-xs">
+              {t('game.erasLabel')}
+            </dt>
             <dd className="order-1 m-0 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
               {ERAS.length}
             </dd>
@@ -66,13 +74,11 @@ export const SetupModal: FC<SetupModalProps> = ({
         </dl>
 
         <section>
-          <h3 className="font-display text-lg font-bold">Cách chơi</h3>
+          <h3 className="font-display text-lg font-bold">
+            {t('game.howToPlay')}
+          </h3>
           <ol className="mt-3 flex flex-col gap-2.5">
-            {[
-              'Đọc sự kiện khi năm và các manh mối thời gian bị che.',
-              'Chọn một khoảng trống giữa các mốc trên dòng thời gian.',
-              'Sự kiện đúng được đánh dấu xanh và chuyển ngay sang lượt mới; đặt sai là ván chơi kết thúc.',
-            ].map((item, index) => (
+            {steps.map((item, index) => (
               <li key={item} className="flex gap-3 text-sm leading-6">
                 <span className="text-primary font-mono font-semibold tabular-nums">
                   {index + 1}.
@@ -89,14 +95,14 @@ export const SetupModal: FC<SetupModalProps> = ({
             onClick={onStart}
             className="btn btn-primary btn-lg flex-1"
           >
-            Bắt đầu chơi
+            {t('game.startGame')}
           </button>
           <button
             type="button"
             onClick={onBrowse}
             className="btn btn-outline btn-lg flex-1"
           >
-            Xem dòng thời gian
+            {t('game.viewTimeline')}
           </button>
         </div>
       </div>

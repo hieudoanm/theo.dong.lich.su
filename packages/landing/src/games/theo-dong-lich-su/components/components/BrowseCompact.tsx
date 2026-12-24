@@ -1,4 +1,5 @@
 import { FC } from 'react';
+import { useI18n } from '@/i18n';
 import type { HistoricalEvent } from '../../types';
 import { formatYear, groupByCentury } from '../../engine';
 
@@ -13,7 +14,8 @@ export const BrowseCompact: FC<BrowseCompactProps> = ({
   selectedSlug,
   onSelect,
 }) => {
-  const groups = groupByCentury(events);
+  const { language, t } = useI18n();
+  const groups = groupByCentury(events, language);
 
   return (
     <div className="flex flex-1 flex-col gap-5 overflow-y-auto">
@@ -24,7 +26,7 @@ export const BrowseCompact: FC<BrowseCompactProps> = ({
               {group.label}
             </h2>
             <span className="text-base-content/65 text-[10px] tabular-nums">
-              {group.events.length} sự kiện
+              {t('common.eventCount', { count: group.events.length })}
             </span>
           </header>
           <div className="mt-2 flex flex-wrap gap-1.5">
@@ -42,7 +44,7 @@ export const BrowseCompact: FC<BrowseCompactProps> = ({
                   }`}
                 >
                   <span className="font-mono text-[10px] tabular-nums">
-                    {formatYear(event.year)}
+                    {formatYear(event.year, language)}
                   </span>
                   <span className="max-w-44 truncate">{event.title}</span>
                 </button>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { FC, useState } from 'react';
 import { Modal } from '@/components/Modal';
-import { CATEGORY_LABELS } from '../../data/categories';
+import { useI18n } from '@/i18n';
 import { ERAS, VIETNAM_EVENTS } from '../../data/constants';
 import { formatYear, sortByYear } from '../../engine';
 import type { HistoricalEvent } from '../../types';
@@ -17,6 +17,7 @@ interface BrowseModalProps {
 export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
   const [view, setView] = useState<ViewMode>('compact');
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
+  const { language, messages, t } = useI18n();
 
   const events = sortByYear(VIETNAM_EVENTS);
   const selected = events.find((event) => event.slug === selectedSlug) ?? null;
@@ -26,7 +27,7 @@ export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
 
   return (
     <Modal
-      title={`${events.length} sự kiện`}
+      title={t('common.eventCount', { count: events.length })}
       size="xl"
       onClose={onClose}
       className="h-[82dvh]"
@@ -35,8 +36,8 @@ export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
       <div className="flex h-full min-h-0 flex-col gap-4 p-4">
         <div className="flex shrink-0 flex-wrap items-center justify-between gap-3">
           <p className="text-base-content/65 text-xs">
-            {formatYear(events.at(0)?.year ?? 0)} —{' '}
-            {formatYear(events.at(-1)?.year ?? 0)}
+            {formatYear(events.at(0)?.year ?? 0, language)} —{' '}
+            {formatYear(events.at(-1)?.year ?? 0, language)}
           </p>
           <div className="bg-base-200 rounded-box flex gap-1 p-1">
             <button
@@ -44,14 +45,14 @@ export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
               onClick={() => setView('compact')}
               className={`btn btn-xs ${view === 'compact' ? 'btn-primary' : 'btn-ghost'}`}
             >
-              Gọn
+              {t('game.browseCompact')}
             </button>
             <button
               type="button"
               onClick={() => setView('spread')}
               className={`btn btn-xs ${view === 'spread' ? 'btn-primary' : 'btn-ghost'}`}
             >
-              Trải theo thời gian
+              {t('game.browseSpread')}
             </button>
           </div>
         </div>
@@ -71,7 +72,7 @@ export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
                   </h3>
                 </div>
                 <span className="font-mono text-sm font-semibold whitespace-nowrap tabular-nums">
-                  {formatYear(selected.year)}
+                  {formatYear(selected.year, language)}
                 </span>
               </div>
               <p className="text-base-content/70 text-xs leading-relaxed">
@@ -79,13 +80,15 @@ export const BrowseModal: FC<BrowseModalProps> = ({ onClose }) => {
               </p>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-base-content/65 text-xs">
-                  {selected.tags.map((tag) => CATEGORY_LABELS[tag]).join(' · ')}
+                  {selected.tags
+                    .map((tag) => messages.categories[tag])
+                    .join(' · ')}
                 </span>
                 <Link
                   href={`/events/${selected.slug}`}
                   className="link link-primary ml-auto text-xs font-semibold"
                 >
-                  Xem chi tiết →
+                  {t('game.viewDetails')}
                 </Link>
               </div>
             </div>

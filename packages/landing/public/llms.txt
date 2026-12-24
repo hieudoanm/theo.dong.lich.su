@@ -1,22 +1,25 @@
-# Theo Dòng Lịch Sử
+# Theo Dòng Lịch Sử / Through the Years
 
-> Trò chơi dòng thời gian lịch sử Việt Nam — sắp xếp các sự kiện lịch sử vào đúng vị trí trên dòng thời gian. Miễn phí, chạy hoàn toàn trên trình duyệt, giao diện tiếng Việt.
+> Vietnamese-history timeline game — place historical events in their correct positions on the timeline. Free, runs entirely in the browser. Vietnamese and English UI.
 
 - Repository: https://github.com/hieudoanm/theo.dong.lich.su
 - Site: https://hieudoanm.github.io/theo.dong.lich.su/
-- Data: 100 sự kiện lịch sử Việt Nam (từ Văn Lang đến hiện đại) trong 12 thời kỳ, nguồn mở tại `packages/data/events/vietnam.yaml`
+- Data: 502 Vietnamese historical events (prehistory to modern day) across 13 eras, open data at `packages/data/events/vietnam.yaml` (schema v3: structured dates, event types, source registry, citations)
+- Sitemap: https://hieudoanm.github.io/theo.dong.lich.su/sitemap.xml
 
-## Chơi
+## Play
 
-- `/` — trang chủ, giới thiệu trò chơi
-- `/play/` — màn hình chơi: chọn chế độ, số lượng thẻ và bắt đầu ván
-- `/eras/` — danh sách 12 thời kỳ lịch sử Việt Nam
-- `/eras/[slug]/` — chi tiết một thời kỳ
-- `/events/` — danh sách 100 sự kiện
-- `/events/[slug]/` — chi tiết một sự kiện (năm, tóm tắt, độ khó, nguồn tham khảo)
+- `/` — home page, game introduction
+- `/play/` — game screen: pick a mode, number of cards, start a round
+- `/eras/` — index of 13 Vietnamese historical eras
+- `/eras/[slug]/` — era detail with its events
+- `/events/[slug]/` — event detail (year, summary, difficulty, references)
 
-## Nội dung dữ liệu
+## Data notes
 
-Mỗi sự kiện gồm: `slug`, `title`, `year`, `date_label`, `era`, `summary`,
+Each event has: `slug`, `title`, `year`, `date_label`, `era`, `summary`,
 `tags` (war, science, politics, sports, music, film, technology, space,
-culture, medicine), `sources` (URL tham khảo) và `difficulty` (1–5).
+culture, medicine), `sources` (reference URLs) and `difficulty` (1–5).
+Dates carry `precision` and `certainty` metadata; `approximate` dates are
+ordering estimates, not verified chronology. Wikipedia links are discovery
+aids, not authoritative sources.

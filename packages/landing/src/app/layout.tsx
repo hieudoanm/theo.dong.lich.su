@@ -1,34 +1,56 @@
 import type { Metadata, Viewport } from 'next';
 import type { FC, ReactNode } from 'react';
+import { AppProviders } from '@/components/AppProviders';
 import { SiteFooter } from '@/components/SiteFooter';
+import { SiteHeader } from '@/components/SiteHeader';
+import {
+  BASE_PATH,
+  GITHUB_URL,
+  JSON_LD,
+  OG_IMAGE,
+  SITE_DESCRIPTION,
+  SITE_KEYWORDS,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from '@/lib/seo';
 import { withBasePath } from '@/lib/publicPath';
 import { ScrollContainer } from '@/components/ScrollContainer';
-import { SiteHeader } from '@/components/SiteHeader';
 import '@/styles/globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Theo Dòng Lịch Sử',
-    template: '%s | Theo Dòng Lịch Sử',
+    default: SITE_NAME,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    'Trò chơi dòng thời gian lịch sử Việt Nam: sắp xếp các sự kiện từ thời tiền sử đến Việt Nam hiện đại.',
-  metadataBase: new URL('https://hieudoanm.github.io/theo.dong.lich.su/'),
+  description: SITE_DESCRIPTION,
+  keywords: SITE_KEYWORDS,
+  authors: [{ name: 'hieudoanm', url: GITHUB_URL }],
+  creator: 'hieudoanm',
+  publisher: 'hieudoanm',
+  category: 'games',
+  alternates: { canonical: SITE_URL },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  formatDetection: { email: false, telephone: false, address: false },
+  manifest: `${BASE_PATH}/manifest.webmanifest`,
   openGraph: {
     type: 'website',
-    siteName: 'Theo Dòng Lịch Sử',
-    url: 'https://hieudoanm.github.io/theo.dong.lich.su/',
-    title: 'Theo Dòng Lịch Sử',
-    description:
-      'Đặt các sự kiện lịch sử Việt Nam vào đúng vị trí trên dòng thời gian.',
-    images: [
-      {
-        url: 'og.png',
-        width: 1280,
-        height: 640,
-        alt: 'Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam',
-      },
-    ],
+    siteName: SITE_NAME,
+    locale: 'vi_VN',
+    url: SITE_URL,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE],
   },
   icons: {
     icon: [
@@ -45,10 +67,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Theo Dòng Lịch Sử',
-    description:
-      'Đặt các sự kiện lịch sử Việt Nam vào đúng vị trí trên dòng thời gian.',
-    images: ['og.png'],
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE.url],
   },
 };
 
@@ -57,36 +78,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const SITE_URL = 'https://hieudoanm.github.io/theo.dong.lich.su/';
-const DESCRIPTION =
-  'Trò chơi dòng thời gian lịch sử Việt Nam: sắp xếp các sự kiện từ thời tiền sử đến Việt Nam hiện đại.';
-
-const THEME_INIT_SCRIPT = `(function(){try{var s=localStorage.getItem('theo-dong-lich-su:theme');var t=s==='theo-dark'||s==='theo-light'?s:(matchMedia('(prefers-color-scheme: dark)').matches?'theo-dark':'theo-light');document.documentElement.dataset.theme=t;}catch(e){}})();`;
-
-const JSON_LD = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebSite',
-      name: 'Theo Dòng Lịch Sử',
-      url: SITE_URL,
-      description: DESCRIPTION,
-      inLanguage: 'vi',
-    },
-    {
-      '@type': 'VideoGame',
-      name: 'Theo Dòng Lịch Sử',
-      url: SITE_URL,
-      description: DESCRIPTION,
-      inLanguage: 'vi',
-      genre: 'EducationalGame',
-      gamePlatform: 'Web browser',
-      applicationCategory: 'GameApplication',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      codeRepository: 'https://github.com/hieudoanm/theo.dong.lich.su',
-    },
-  ],
-};
+const THEME_INIT_SCRIPT = `(function(){try{var s=localStorage.getItem('theo-dong-lich-su:theme');var t=s==='theo-dark'||s==='theo-light'?s:(matchMedia('(prefers-color-scheme: dark)').matches?'theo-dark':'theo-light');document.documentElement.dataset.theme=t;var l=localStorage.getItem('theo-dong-lich-su:language');document.documentElement.lang=l==='en'?'en':'vi';}catch(e){}})();`;
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
   <html lang="vi" data-theme="theo-light" suppressHydrationWarning>
@@ -96,9 +88,11 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
-      <SiteHeader />
-      <ScrollContainer>{children}</ScrollContainer>
-      <SiteFooter />
+      <AppProviders>
+        <SiteHeader />
+        <ScrollContainer>{children}</ScrollContainer>
+        <SiteFooter />
+      </AppProviders>
     </body>
   </html>
 );

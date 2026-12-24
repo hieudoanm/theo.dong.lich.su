@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "description": "Trò chơi dòng thời gian lịch sử Việt Nam: sắp xếp các sự kiện từ thời tiền sử đến Việt Nam hiện đại.",
+    "shortDescription": "Đặt các sự kiện lịch sử Việt Nam vào đúng vị trí trên dòng thời gian.",
+    "ogAlt": "Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam",
+    "playTitle": "Chơi",
+    "erasTitle": "Các thời đại",
+    "erasDescription": "Khám phá lịch sử Việt Nam qua các thời đại lớn."
+  },
+  "common": {
+    "appName": "Theo Dòng Lịch Sử",
+    "close": "Đóng",
+    "home": "Trang chủ",
+    "play": "Chơi",
+    "playNow": "Chơi ngay",
+    "eras": "Thời đại",
+    "breadcrumb": "Đường dẫn",
+    "loading": "Đang tải trang…",
+    "eventCount": "{count} sự kiện"
+  },
+  "brand": {
+    "alt": "Biểu tượng Theo Dòng Lịch Sử",
+    "home": "Theo Dòng Lịch Sử — trang chủ"
+  },
+  "nav": {
+    "main": "Điều hướng chính"
+  },
+  "footer": {
+    "copyright": "© 2026 Theo Dòng Lịch Sử"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "vietnamese": "Tiếng Việt",
+    "english": "Tiếng Anh"
+  },
+  "theme": {
+    "dark": "Tối",
+    "toggle": "Bật hoặc tắt giao diện tối"
+  },
+  "notFound": {
+    "title": "Trang này chưa xuất hiện trong dòng lịch sử",
+    "body": "Hãy quay lại trang chủ hoặc bắt đầu một lượt chơi mới."
+  },
+  "home": {
+    "eyebrow": "Trò chơi xếp dòng thời gian lịch sử Việt Nam",
+    "headlineA": "Dòng thời gian.",
+    "headlineB": "Sai một lần là hết.",
+    "intro": "Đặt từng sự kiện vào đúng khoảng trống giữa các mốc đã có. Mỗi câu đúng được một điểm; chỉ một lựa chọn sai cũng kết thúc ván chơi.",
+    "browseEras": "Xem các thời đại",
+    "statsEvents": "sự kiện",
+    "statsEras": "thời đại",
+    "statsYears": "năm lịch sử",
+    "previewRound": "Lượt 1",
+    "previewScore": "Điểm 0",
+    "previewNote": "Vị trí hợp lệ luôn nằm giữa các mốc trên dòng thời gian — không đặt trước mốc đầu hoặc sau mốc cuối.",
+    "howToTitle": "Cách chơi",
+    "howToDescription": "Luật chơi ngắn gọn, nhưng đủ khó để thử thách trí nhớ lịch sử của bạn.",
+    "stepReadTitle": "Đọc sự kiện",
+    "stepReadBody": "Nhận một sự kiện với năm và các manh mối thời gian bị che.",
+    "stepPlaceTitle": "Chọn vị trí",
+    "stepPlaceBody": "Chọn một khoảng trống giữa các mốc đã xuất hiện trên dòng thời gian.",
+    "stepStreakTitle": "Giữ chuỗi đúng",
+    "stepStreakBody": "Mỗi vị trí đúng được một điểm. Sai một lần là ván chơi kết thúc.",
+    "dataTitle": "Từ tiền sử đến hiện đại",
+    "dataBody": "Dữ liệu được lưu trong YAML, kiểm tra bằng Python và xuất thành các trang tĩnh cho từng sự kiện. Bạn có thể học theo từng thời đại hoặc đọc từng cột mốc độc lập.",
+    "exploreEras": "Khám phá {count} thời đại"
+  },
+  "eras": {
+    "title": "Các thời đại",
+    "description": "{count} giai đoạn lớn từ thời tiền sử đến đổi mới và hội nhập.",
+    "eventsAria": "Sự kiện thời {era}"
+  },
+  "eventDetail": {
+    "sources": "Nguồn tham khảo",
+    "adjacent": "Sự kiện liền kề",
+    "certainty": {
+      "established": "xác lập",
+      "approximate": "ước lượng",
+      "disputed": "ước lượng, còn tranh cãi",
+      "traditional": "truyền thuyết",
+      "uncertain": "chưa chắc chắn"
+    },
+    "uncertainDateNote": "Niên đại chỉ mang tính {certainty} — người đọc nên đối chiếu thêm nguồn."
+  },
+  "categories": {
+    "war": "Chiến tranh",
+    "science": "Khoa học",
+    "politics": "Chính trị",
+    "sports": "Thể thao",
+    "music": "Âm nhạc",
+    "film": "Điện ảnh",
+    "technology": "Công nghệ",
+    "space": "Vũ trụ",
+    "culture": "Văn hóa",
+    "medicine": "Y tế"
+  },
+  "units": {
+    "year": "năm {year}",
+    "bce": "{year} TCN",
+    "century": "Thế kỷ {century}",
+    "centuryBce": "Thế kỷ {century} TCN",
+    "decade": "Thập niên {decade}",
+    "decadeBce": "Thập niên {decade} TCN"
+  },
+  "game": {
+    "finalTimeline": "Dòng thời gian cuối cùng",
+    "placeEvent": "Đặt sự kiện",
+    "ready": "Sẵn sàng chưa?",
+    "readyBody": "Xếp từng sự kiện vào đúng khoảng thời gian. Mỗi sự kiện đúng là một điểm; một sai lầm kết thúc ván chơi.",
+    "startGame": "Bắt đầu chơi",
+    "viewTimeline": "Xem dòng thời gian",
+    "viewInstructions": "Xem hướng dẫn",
+    "instructions": "Hướng dẫn",
+    "start": "Bắt đầu",
+    "exitGame": "Thoát ván chơi",
+    "playAgain": "Chơi lại",
+    "result": "Kết quả",
+    "maxTurns": "{count} lượt tối đa",
+    "scoreRule": "1 sự kiện = 1 điểm",
+    "highScore": "Kỷ lục: {score}",
+    "turn": "Lượt {count}",
+    "score": "Điểm: {score}",
+    "streak": "Chuỗi {count}",
+    "gameOver": "Ván chơi kết thúc",
+    "points": "{score} điểm",
+    "endedByMistakeCard": "Một sai lầm đã kết thúc chuỗi sự kiện của bạn.",
+    "endedByMistakeResult": "Một sai lầm đã kết thúc ván chơi.",
+    "completedHistory": "Bạn đã hoàn thành toàn bộ dòng lịch sử.",
+    "highestScore": "Điểm cao nhất",
+    "roundsPlayed": "Lượt đã chơi",
+    "newRecord": "Kỷ lục mới trên thiết bị này",
+    "wrongEvent": "Sự kiện vừa đặt sai",
+    "correctYear": "Năm đúng:",
+    "chosenPosition": "Bạn chọn vị trí {position}",
+    "correctPosition": "Vị trí đúng {position}",
+    "shareResult": "Chia sẻ kết quả",
+    "creatingImage": "Đang tạo ảnh…",
+    "viewArrangedTimeline": "Xem dòng đã xếp",
+    "browseDataset": "Tra cứu toàn bộ dữ liệu",
+    "backToStart": "Về màn bắt đầu",
+    "shareText": "Tôi đạt {score} điểm trong Theo Dòng Lịch Sử với {count} sự kiện đúng. Bạn có thể vượt qua không?",
+    "shareOpened": "Đã mở chia sẻ",
+    "shareDownloaded": "Đã tải ảnh kết quả — hãy đính kèm khi chia sẻ",
+    "shareUnsupported": "Không thể chia sẻ trên trình duyệt này",
+    "positionBetween": "Giữa {before} và {after}",
+    "positionAfter": "Sau {event}",
+    "positionBefore": "Trước {event}",
+    "positionTimeline": "Trên dòng thời gian",
+    "placeHere": "Đặt ở đây",
+    "chosenMarker": "Bạn đã chọn vị trí này",
+    "correctMarker": "Vị trí đúng",
+    "timelineAria": "Dòng thời gian",
+    "justPlacedCorrect": "Sự kiện vừa đặt đúng",
+    "wiki": "Đọc thêm trên Wikipedia ↗",
+    "setupIntro": "{count} sự kiện, một dòng thời gian và một quy tắc duy nhất: mỗi sự kiện đúng được một điểm, sai một lần là ván chơi kết thúc.",
+    "dataRange": "Dữ liệu từ {start} đến {end}",
+    "maximumTurns": "lượt tối đa",
+    "highScoreLabel": "điểm cao",
+    "erasLabel": "thời đại",
+    "howToPlay": "Cách chơi",
+    "step1": "Đọc sự kiện khi năm và các manh mối thời gian bị che.",
+    "step2": "Chọn một khoảng trống giữa các mốc trên dòng thời gian.",
+    "step3": "Sự kiện đúng được đánh dấu xanh và chuyển ngay sang lượt mới; đặt sai là ván chơi kết thúc.",
+    "browseCompact": "Gọn",
+    "browseSpread": "Trải theo thời gian",
+    "viewDetails": "Xem chi tiết →"
+  },
+  "error": {
+    "title": "Đã có lỗi xảy ra",
+    "body": "Trang gặp sự cố không mong muốn. Bạn có thể thử tải lại.",
+    "retry": "Thử lại",
+    "digest": "Mã lỗi: {digest}"
+  }
+}

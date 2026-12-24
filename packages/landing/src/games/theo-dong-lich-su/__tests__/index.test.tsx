@@ -171,7 +171,7 @@ describe('TheoDongLichSu', () => {
       screen.getByRole('heading', { name: 'Dòng thời gian cuối cùng' })
     ).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: 'Kết quả' }));
+    fireEvent.click(screen.getAllByRole('button', { name: 'Kết quả' })[0]);
     expect(
       screen.getByRole('button', { name: 'Chia sẻ kết quả' })
     ).toBeInTheDocument();

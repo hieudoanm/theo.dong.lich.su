@@ -1,6 +1,8 @@
 'use client';
 
+import { motion } from 'motion/react';
 import { FC, PropsWithChildren, useEffect, useId, useRef } from 'react';
+import { useI18n } from '@/i18n';
 
 interface ModalProps {
   title: string;
@@ -29,6 +31,7 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
 }) => {
   const titleId = useId();
   const panelRef = useRef<HTMLElement>(null);
+  const { t } = useI18n();
 
   useEffect(() => {
     const previouslyFocused = document.activeElement;
@@ -83,18 +86,24 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
       onWheel={(event) => event.stopPropagation()}
       onTouchMove={(event) => event.stopPropagation()}
     >
-      <div
+      <motion.div
         aria-hidden="true"
         className="bg-base-content/45 absolute inset-0"
         onClick={onClose}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.18 }}
       />
-      <section
+      <motion.section
         ref={panelRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
         className={`bg-base-100 border-base-300 relative flex max-h-full w-full flex-col overflow-hidden rounded-2xl border outline-none ${sizeClasses[size]} ${className}`}
+        initial={{ opacity: 0, y: 22, scale: 0.97 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
       >
         <header className="border-base-300 flex shrink-0 items-center justify-between gap-3 border-b px-4 py-3">
           <h2 id={titleId} className="font-display text-xl font-bold">
@@ -104,7 +113,7 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
             <button
               type="button"
               onClick={onClose}
-              aria-label="Đóng"
+              aria-label={t('common.close')}
               className="btn btn-ghost btn-sm btn-square"
             >
               ×
@@ -114,7 +123,7 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
         <div className={`min-h-0 flex-1 ${bodyClassName ?? 'overflow-y-auto'}`}>
           {children}
         </div>
-      </section>
+      </motion.section>
     </div>
   );
 };

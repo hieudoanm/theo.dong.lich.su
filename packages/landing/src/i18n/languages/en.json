@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "description": "A Vietnamese-history timeline game: arrange events from prehistory to modern Vietnam.",
+    "shortDescription": "Place Vietnamese historical events in their correct positions on the timeline.",
+    "ogAlt": "Through the Years — a Vietnamese-history timeline game",
+    "playTitle": "Play",
+    "erasTitle": "Eras",
+    "erasDescription": "Explore Vietnamese history through its major eras."
+  },
+  "common": {
+    "appName": "Through the Years",
+    "close": "Close",
+    "home": "Home",
+    "play": "Play",
+    "playNow": "Play now",
+    "eras": "Eras",
+    "breadcrumb": "Breadcrumb",
+    "loading": "Loading page…",
+    "eventCount": "{count} events"
+  },
+  "brand": {
+    "alt": "Through the Years logo",
+    "home": "Through the Years — home"
+  },
+  "nav": {
+    "main": "Main navigation"
+  },
+  "footer": {
+    "copyright": "© 2026 Through the Years"
+  },
+  "language": {
+    "label": "Language",
+    "vietnamese": "Vietnamese",
+    "english": "English"
+  },
+  "theme": {
+    "dark": "Dark",
+    "toggle": "Turn dark mode on or off"
+  },
+  "notFound": {
+    "title": "This page has not appeared in the flow of history",
+    "body": "Return home or start a new round."
+  },
+  "home": {
+    "eyebrow": "A Vietnamese-history timeline game",
+    "headlineA": "The river of time.",
+    "headlineB": "One mistake ends the run.",
+    "intro": "Place each event in the correct gap between the milestones already on the timeline. Every correct answer is worth one point; one wrong choice ends the round.",
+    "browseEras": "Explore the eras",
+    "statsEvents": "events",
+    "statsEras": "eras",
+    "statsYears": "years of history",
+    "previewRound": "Turn 1",
+    "previewScore": "Score 0",
+    "previewNote": "Valid positions are always between timeline milestones — never before the first milestone or after the last one.",
+    "howToTitle": "How to play",
+    "howToDescription": "The rules are short, but difficult enough to test your historical memory.",
+    "stepReadTitle": "Read the event",
+    "stepReadBody": "Receive an event with its year and time clues hidden.",
+    "stepPlaceTitle": "Choose a position",
+    "stepPlaceBody": "Choose a gap between the milestones already on the timeline.",
+    "stepStreakTitle": "Keep the streak",
+    "stepStreakBody": "Each correct position is worth one point. One mistake ends the round.",
+    "dataTitle": "From prehistory to the present",
+    "dataBody": "The dataset is stored in YAML, validated with Python, and exported as static pages for every event. Learn era by era or read each milestone independently.",
+    "exploreEras": "Explore {count} eras"
+  },
+  "eras": {
+    "title": "Eras",
+    "description": "{count} major periods from prehistory to renovation and integration.",
+    "eventsAria": "Events in {era}"
+  },
+  "eventDetail": {
+    "sources": "Sources",
+    "adjacent": "Adjacent events",
+    "certainty": {
+      "established": "established",
+      "approximate": "approximate",
+      "disputed": "approximate and disputed",
+      "traditional": "traditional",
+      "uncertain": "uncertain"
+    },
+    "uncertainDateNote": "The date is {certainty} — readers should compare additional sources."
+  },
+  "categories": {
+    "war": "War",
+    "science": "Science",
+    "politics": "Politics",
+    "sports": "Sports",
+    "music": "Music",
+    "film": "Film",
+    "technology": "Technology",
+    "space": "Space",
+    "culture": "Culture",
+    "medicine": "Medicine"
+  },
+  "units": {
+    "year": "{year}",
+    "bce": "{year} BCE",
+    "century": "{century} century",
+    "centuryBce": "{century} century BCE",
+    "decade": "{decade}s",
+    "decadeBce": "{decade}s BCE"
+  },
+  "game": {
+    "finalTimeline": "The final timeline",
+    "placeEvent": "Place the event",
+    "ready": "Ready?",
+    "readyBody": "Place each event in the correct time gap. Every correct event is worth one point; one mistake ends the round.",
+    "startGame": "Start playing",
+    "viewTimeline": "View the timeline",
+    "viewInstructions": "View instructions",
+    "instructions": "Instructions",
+    "start": "Start",
+    "exitGame": "Leave the round",
+    "playAgain": "Play again",
+    "result": "Result",
+    "maxTurns": "{count} maximum turns",
+    "scoreRule": "1 event = 1 point",
+    "highScore": "Best: {score}",
+    "turn": "Turn {count}",
+    "score": "Score: {score}",
+    "streak": "Streak {count}",
+    "gameOver": "Game over",
+    "points": "{score} points",
+    "endedByMistakeCard": "One mistake ended your event streak.",
+    "endedByMistakeResult": "One mistake ended the round.",
+    "completedHistory": "You completed the entire flow of history.",
+    "highestScore": "Best score",
+    "roundsPlayed": "Turns played",
+    "newRecord": "New record on this device",
+    "wrongEvent": "The event you misplaced",
+    "correctYear": "Correct year:",
+    "chosenPosition": "You chose position {position}",
+    "correctPosition": "Correct position {position}",
+    "shareResult": "Share result",
+    "creatingImage": "Creating image…",
+    "viewArrangedTimeline": "View the arranged timeline",
+    "browseDataset": "Browse the full dataset",
+    "backToStart": "Back to the start screen",
+    "shareText": "I scored {score} points in Through the Years with {count} correct events. Can you beat it?",
+    "shareOpened": "Share sheet opened",
+    "shareDownloaded": "Result image downloaded — attach it when sharing",
+    "shareUnsupported": "Sharing is not available in this browser",
+    "positionBetween": "Between {before} and {after}",
+    "positionAfter": "After {event}",
+    "positionBefore": "Before {event}",
+    "positionTimeline": "On the timeline",
+    "placeHere": "Place here",
+    "chosenMarker": "You chose this position",
+    "correctMarker": "Correct position",
+    "timelineAria": "Timeline",
+    "justPlacedCorrect": "Event just placed correctly",
+    "wiki": "Read more on Wikipedia ↗",
+    "setupIntro": "{count} events, one timeline, and only one rule: every correct event is worth one point, and one mistake ends the round.",
+    "dataRange": "Data from {start} to {end}",
+    "maximumTurns": "maximum turns",
+    "highScoreLabel": "best score",
+    "erasLabel": "eras",
+    "howToPlay": "How to play",
+    "step1": "Read the event while its year and time clues are hidden.",
+    "step2": "Choose a gap between the milestones on the timeline.",
+    "step3": "A correct event is highlighted green and the next turn starts immediately; a wrong placement ends the round.",
+    "browseCompact": "Compact",
+    "browseSpread": "Spread across time",
+    "viewDetails": "View details →"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "The page ran into an unexpected problem. You can try again.",
+    "retry": "Try again",
+    "digest": "Error digest: {digest}"
+  }
+}

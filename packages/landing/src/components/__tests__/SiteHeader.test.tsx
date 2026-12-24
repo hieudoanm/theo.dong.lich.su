@@ -1,0 +1,27 @@
+import { render, screen } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
+import { AppProviders } from '@/components/AppProviders';
+import { SiteHeader } from '@/components/SiteHeader';
+
+describe('SiteHeader', () => {
+  it('renders brand, nav links and toggles', () => {
+    render(
+      <AppProviders>
+        <SiteHeader />
+      </AppProviders>
+    );
+    expect(
+      screen.getByRole('link', { name: /Theo Dòng Lịch Sử/ })
+    ).toHaveAttribute('href', '/');
+    expect(screen.getByRole('link', { name: 'Thời đại' })).toHaveAttribute(
+      'href',
+      '/eras'
+    );
+    expect(screen.getByRole('link', { name: 'Chơi' })).toHaveAttribute(
+      'href',
+      '/play'
+    );
+    expect(screen.getByRole('button', { name: 'VI' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'EN' })).toBeInTheDocument();
+  });
+});

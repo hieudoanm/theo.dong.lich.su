@@ -1,6 +1,7 @@
 'use client';
 
 import { ChangeEvent, FC, useEffect, useRef } from 'react';
+import { useI18n } from '@/i18n';
 
 type Theme = 'theo-light' | 'theo-dark';
 const STORAGE_KEY = 'theo-dong-lich-su:theme';
@@ -12,6 +13,7 @@ const applyTheme = (theme: Theme) => {
 
 export const ThemeToggle: FC = () => {
   const inputRef = useRef<HTMLInputElement>(null);
+  const { t } = useI18n();
 
   useEffect(() => {
     const stored = window.localStorage.getItem(STORAGE_KEY);
@@ -42,9 +44,9 @@ export const ThemeToggle: FC = () => {
         type="checkbox"
         onChange={handleChange}
         className="toggle toggle-primary toggle-xs"
-        aria-label="Bật hoặc tắt giao diện tối"
+        aria-label={t('theme.toggle')}
       />
-      <span className="text-xs">Tối</span>
+      <span className="hidden text-xs sm:inline">{t('theme.dark')}</span>
     </label>
   );
 };

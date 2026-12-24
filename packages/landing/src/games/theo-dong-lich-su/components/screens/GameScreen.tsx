@@ -1,7 +1,9 @@
 import { toBlob } from 'html-to-image';
+import { AnimatePresence, motion } from 'motion/react';
 import { FC, useEffect, useMemo, useRef, useState } from 'react';
 import { BrandMark } from '@/components/BrandMark';
 import { Modal } from '@/components/Modal';
+import { useI18n } from '@/i18n';
 import { createLogger } from '@/lib/logger';
 import { VIETNAM_EVENTS } from '../../data/constants';
 import { formatYear, getInitialEvents } from '../../engine';
@@ -12,6 +14,7 @@ import { BrowseModal } from '../modals/BrowseModal';
 import { SetupModal } from '../modals/SetupModal';
 
 const gameLogger = createLogger('game');
+const ease = [0.22, 1, 0.36, 1] as const;
 
 export const GameScreen: FC = () => {
   const {
@@ -36,6 +39,7 @@ export const GameScreen: FC = () => {
   const [setupDismissed, setSetupDismissed] = useState(false);
   const [browseOpen, setBrowseOpen] = useState(false);
   const [resultDismissed, setResultDismissed] = useState(false);
+  const { language, t } = useI18n();
 
   const isMenu = phase === 'menu';
   const isGameOver = phase === 'gameover';
@@ -89,15 +93,18 @@ export const GameScreen: FC = () => {
       const file = new File([blob], 'theo-dong-lich-su-ket-qua.png', {
         type: 'image/png',
       });
-      const text = `Tôi đạt ${stats.score} điểm trong Theo Dòng Lịch Sử với ${stats.correctCount} sự kiện đúng. Bạn có thể vượt qua không?`;
+      const text = t('game.shareText', {
+        score: stats.score,
+        count: stats.correctCount,
+      });
 
       if (navigator.canShare?.({ files: [file] })) {
         await navigator.share({
           files: [file],
-          title: 'Theo Dòng Lịch Sử',
+          title: t('common.appName'),
           text,
         });
-        setShareMessage('Đã mở chia sẻ');
+        setShareMessage(t('game.shareOpened'));
         return;
       }
 
@@ -107,36 +114,41 @@ export const GameScreen: FC = () => {
       anchor.download = file.name;
       anchor.click();
       window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-      setShareMessage('Đã tải ảnh kết quả — hãy đính kèm khi chia sẻ');
+      setShareMessage(t('game.shareDownloaded'));
     } catch (error) {
       if (error instanceof Error && error.name === 'AbortError') return;
       gameLogger.warn('Unable to share the result image', error);
-      setShareMessage('Không thể chia sẻ trên trình duyệt này');
+      setShareMessage(t('game.shareUnsupported'));
     } finally {
       setIsSharing(false);
     }
   };
 
   const heading = isMenu
-    ? 'Theo Dòng Lịch Sử'
+    ? t('common.appName')
     : isGameOver
-      ? 'Dòng thời gian cuối cùng'
-      : 'Đặt sự kiện';
+      ? t('game.finalTimeline')
+      : t('game.placeEvent');
   const endedByMistake = stats.correctCount < stats.totalEvents;
   const resultItems = [
-    { label: 'Điểm cao nhất', value: highScore },
-    { label: 'Lượt đã chơi', value: stats.totalEvents },
+    { label: t('game.highestScore'), value: highScore },
+    { label: t('game.roundsPlayed'), value: stats.totalEvents },
   ];
   const describePosition = (position: number) => {
     const before = timeline[position - 1];
     const after = timeline[position];
     const label = (event: (typeof timeline)[number]) =>
-      `${event.title} (${formatYear(event.year)})`;
+      `${event.title} (${formatYear(event.year, language)})`;
 
-    if (before && after) return `Giữa ${label(before)} và ${label(after)}`;
-    if (before) return `Sau ${label(before)}`;
-    if (after) return `Trước ${label(after)}`;
-    return 'Trên dòng thời gian';
+    if (before && after) {
+      return t('game.positionBetween', {
+        before: label(before),
+        after: label(after),
+      });
+    }
+    if (before) return t('game.positionAfter', { event: label(before) });
+    if (after) return t('game.positionBefore', { event: label(after) });
+    return t('game.positionTimeline');
   };
 
   const menuCard = (
@@ -144,29 +156,28 @@ export const GameScreen: FC = () => {
       <div className="card-body min-h-0 gap-4 overflow-y-auto p-5">
         <BrandMark size={44} decorative />
         <div>
-          <h2 className="card-title font-display text-xl">Sẵn sàng chưa?</h2>
+          <h2 className="card-title font-display text-xl">{t('game.ready')}</h2>
           <p className="text-base-content/70 mt-2 text-sm leading-6">
-            Xếp từng sự kiện vào đúng khoảng thời gian. Mỗi sự kiện đúng là một
-            điểm; một sai lầm kết thúc ván chơi.
+            {t('game.readyBody')}
           </p>
         </div>
         <div className="mt-auto flex flex-col gap-2 pt-3">
           <button type="button" onClick={startGame} className="btn btn-primary">
-            Bắt đầu chơi
+            {t('game.startGame')}
           </button>
           <button
             type="button"
             onClick={() => setBrowseOpen(true)}
             className="btn btn-outline"
           >
-            Xem dòng thời gian
+            {t('game.viewTimeline')}
           </button>
           <button
             type="button"
             onClick={() => setSetupDismissed(false)}
             className="btn btn-ghost btn-sm"
           >
-            Xem hướng dẫn
+            {t('game.viewInstructions')}
           </button>
         </div>
       </div>
@@ -177,16 +188,16 @@ export const GameScreen: FC = () => {
     <article className="card border-primary/30 bg-base-100 h-full w-full overflow-hidden border">
       <div className="card-body min-h-0 gap-4 overflow-y-auto p-5">
         <p className="text-base-content/65 text-xs font-semibold tracking-wide uppercase">
-          Ván chơi kết thúc
+          {t('game.gameOver')}
         </p>
         <div>
           <h2 className="font-display text-4xl font-bold tabular-nums">
-            {stats.score} điểm
+            {t('game.points', { score: stats.score })}
           </h2>
           <p className="text-base-content/70 mt-2 text-sm leading-6">
             {endedByMistake
-              ? 'Một sai lầm đã kết thúc chuỗi sự kiện của bạn.'
-              : 'Bạn đã hoàn thành toàn bộ dòng lịch sử.'}
+              ? t('game.endedByMistakeCard')
+              : t('game.completedHistory')}
           </p>
         </div>
         <div className="mt-auto flex flex-col gap-2 pt-3">
@@ -195,19 +206,25 @@ export const GameScreen: FC = () => {
             onClick={() => setResultDismissed(false)}
             className="btn btn-primary"
           >
-            Xem kết quả
+            {t('game.result')}
           </button>
           <button
             type="button"
             onClick={handleRestart}
             className="btn btn-outline"
           >
-            Chơi lại
+            {t('game.playAgain')}
           </button>
         </div>
       </div>
     </article>
   );
+
+  const cardKey = currentCard
+    ? currentCard.slug
+    : isMenu
+      ? 'menu-card'
+      : 'game-over-card';
 
   return (
     <>
@@ -218,7 +235,15 @@ export const GameScreen: FC = () => {
       >
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 lg:min-h-0 lg:flex-1">
           <header className="flex items-center justify-between gap-3">
-            <h1 className="font-display text-xl font-bold">{heading}</h1>
+            <motion.h1
+              key={heading}
+              className="font-display text-xl font-bold"
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.24, ease }}
+            >
+              {heading}
+            </motion.h1>
             <div className="flex items-center gap-2">
               {isMenu && (
                 <>
@@ -227,14 +252,14 @@ export const GameScreen: FC = () => {
                     onClick={() => setSetupDismissed(false)}
                     className="btn btn-ghost btn-sm"
                   >
-                    Hướng dẫn
+                    {t('game.instructions')}
                   </button>
                   <button
                     type="button"
                     onClick={startGame}
                     className="btn btn-primary btn-sm"
                   >
-                    Bắt đầu
+                    {t('game.start')}
                   </button>
                 </>
               )}
@@ -244,7 +269,7 @@ export const GameScreen: FC = () => {
                   onClick={handleReset}
                   className="btn btn-ghost btn-sm"
                 >
-                  Thoát ván chơi
+                  {t('game.exitGame')}
                 </button>
               )}
               {isGameOver && (
@@ -254,14 +279,14 @@ export const GameScreen: FC = () => {
                     onClick={handleRestart}
                     className="btn btn-outline btn-sm"
                   >
-                    Chơi lại
+                    {t('game.playAgain')}
                   </button>
                   <button
                     type="button"
                     onClick={() => setResultDismissed(false)}
                     className="btn btn-primary btn-sm"
                   >
-                    Kết quả
+                    {t('game.result')}
                   </button>
                 </>
               )}
@@ -272,28 +297,38 @@ export const GameScreen: FC = () => {
             {isMenu ? (
               <>
                 <span className="text-base-content/65">
-                  {Math.max(0, VIETNAM_EVENTS.length - 2)} lượt tối đa
+                  {t('game.maxTurns', {
+                    count: Math.max(0, VIETNAM_EVENTS.length - 2),
+                  })}
                 </span>
                 <span className="font-mono font-semibold tabular-nums">
-                  1 sự kiện = 1 điểm
+                  {t('game.scoreRule')}
                 </span>
                 <span className="text-base-content/65 font-mono tabular-nums">
-                  Kỷ lục: {highScore}
+                  {t('game.highScore', { score: highScore })}
                 </span>
               </>
             ) : (
               <>
-                <span className="text-base-content/65">Lượt {totalRounds}</span>
+                <span className="text-base-content/65">
+                  {t('game.turn', { count: totalRounds })}
+                </span>
                 <span className="font-mono font-semibold tabular-nums">
-                  Điểm: {stats.score}
+                  {t('game.score', { score: stats.score })}
                 </span>
                 <span className="text-base-content/65 font-mono tabular-nums">
-                  Kỷ lục: {highScore}
+                  {t('game.highScore', { score: highScore })}
                 </span>
                 {stats.currentStreak > 1 && (
-                  <span className="text-success font-mono font-semibold tabular-nums">
-                    Chuỗi {stats.currentStreak}
-                  </span>
+                  <motion.span
+                    key={stats.currentStreak}
+                    className="text-success font-mono font-semibold tabular-nums"
+                    initial={{ scale: 1.25, opacity: 0 }}
+                    animate={{ scale: 1, opacity: 1 }}
+                    transition={{ type: 'spring', stiffness: 500, damping: 24 }}
+                  >
+                    {t('game.streak', { count: stats.currentStreak })}
+                  </motion.span>
                 )}
               </>
             )}
@@ -302,17 +337,28 @@ export const GameScreen: FC = () => {
           <div className="flex flex-col gap-4 lg:min-h-0 lg:flex-1 lg:flex-row lg:items-stretch lg:gap-0">
             <div className="lg:border-base-300 contents lg:flex lg:min-h-0 lg:w-[380px] lg:flex-none lg:flex-col lg:gap-3 lg:border-r lg:pr-5">
               <div className="order-1 lg:order-none lg:min-h-0 lg:flex-1">
-                {currentCard ? (
-                  <Card
-                    event={currentCard}
-                    showYear={Boolean(mistakeResult)}
-                    wikiUrl={mistakeResult ? currentCard.wiki : undefined}
-                  />
-                ) : isMenu ? (
-                  menuCard
-                ) : (
-                  gameOverCard
-                )}
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.div
+                    key={cardKey}
+                    className="h-full min-h-0"
+                    initial={{ opacity: 0, x: -22, scale: 0.985 }}
+                    animate={{ opacity: 1, x: 0, scale: 1 }}
+                    exit={{ opacity: 0, x: 18, scale: 0.985 }}
+                    transition={{ duration: 0.24, ease }}
+                  >
+                    {currentCard ? (
+                      <Card
+                        event={currentCard}
+                        showYear={Boolean(mistakeResult)}
+                        wikiUrl={mistakeResult ? currentCard.wiki : undefined}
+                      />
+                    ) : isMenu ? (
+                      menuCard
+                    ) : (
+                      gameOverCard
+                    )}
+                  </motion.div>
+                </AnimatePresence>
               </div>
             </div>
 
@@ -342,7 +388,7 @@ export const GameScreen: FC = () => {
 
       {showResult && (
         <Modal
-          title="Kết quả"
+          title={t('game.result')}
           onClose={() => setResultDismissed(true)}
           bodyClassName="overflow-y-auto"
         >
@@ -352,18 +398,29 @@ export const GameScreen: FC = () => {
               className="bg-base-100 flex w-full flex-col items-center gap-5 p-2 text-center"
             >
               <div>
-                <h2 className="font-display text-4xl font-bold tabular-nums">
-                  {stats.score} điểm
-                </h2>
+                <motion.h2
+                  key={stats.score}
+                  className="font-display text-4xl font-bold tabular-nums"
+                  initial={{ scale: 0.92, opacity: 0 }}
+                  animate={{ scale: 1, opacity: 1 }}
+                  transition={{ type: 'spring', stiffness: 420, damping: 24 }}
+                >
+                  {t('game.points', { score: stats.score })}
+                </motion.h2>
                 <p className="text-base-content/65 mt-2 text-sm leading-6">
                   {endedByMistake
-                    ? 'Một sai lầm đã kết thúc ván chơi.'
-                    : 'Bạn đã hoàn thành toàn bộ dòng lịch sử.'}
+                    ? t('game.endedByMistakeResult')
+                    : t('game.completedHistory')}
                 </p>
                 {isNewHighScore && (
-                  <p className="text-success mt-2 text-sm font-semibold">
-                    Kỷ lục mới trên thiết bị này
-                  </p>
+                  <motion.p
+                    className="text-success mt-2 text-sm font-semibold"
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.12, duration: 0.25 }}
+                  >
+                    {t('game.newRecord')}
+                  </motion.p>
                 )}
               </div>
 
@@ -382,23 +439,30 @@ export const GameScreen: FC = () => {
             </div>
 
             {lastResult && !lastResult.correct && (
-              <section className="rounded-box border-error/20 bg-error/10 px-4 py-3 text-left">
+              <motion.section
+                className="rounded-box border-error/20 bg-error/10 px-4 py-3 text-left"
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.3, delay: 0.08, ease }}
+              >
                 <h3 className="text-error text-sm font-semibold">
-                  Sự kiện vừa đặt sai
+                  {t('game.wrongEvent')}
                 </h3>
                 <p className="mt-1 text-sm font-medium">
                   {lastResult.event.title}
                 </p>
                 <p className="text-base-content/70 mt-1 text-xs leading-5">
-                  Năm đúng:{' '}
+                  {t('game.correctYear')}{' '}
                   <span className="font-mono font-semibold tabular-nums">
-                    {formatYear(lastResult.event.year)}
+                    {formatYear(lastResult.event.year, language)}
                   </span>
                 </p>
                 <dl className="mt-3 flex flex-col gap-2 text-xs leading-5">
                   <div>
                     <dt className="text-error font-semibold">
-                      Bạn chọn vị trí {lastResult.playerIndex + 1}
+                      {t('game.chosenPosition', {
+                        position: lastResult.playerIndex + 1,
+                      })}
                     </dt>
                     <dd className="text-base-content/70 m-0">
                       {describePosition(lastResult.playerIndex)}
@@ -406,25 +470,28 @@ export const GameScreen: FC = () => {
                   </div>
                   <div>
                     <dt className="text-success font-semibold">
-                      Vị trí đúng {lastResult.correctIndex + 1}
+                      {t('game.correctPosition', {
+                        position: lastResult.correctIndex + 1,
+                      })}
                     </dt>
                     <dd className="text-base-content/70 m-0">
                       {describePosition(lastResult.correctIndex)}
                     </dd>
                   </div>
                 </dl>
-              </section>
+              </motion.section>
             )}
 
             <div className="flex w-full flex-col gap-3">
-              <button
+              <motion.button
                 type="button"
                 onClick={handleShare}
                 disabled={isSharing}
                 className="btn btn-primary btn-lg w-full"
+                whileTap={{ scale: 0.98 }}
               >
-                {isSharing ? 'Đang tạo ảnh…' : 'Chia sẻ kết quả'}
-              </button>
+                {isSharing ? t('game.creatingImage') : t('game.shareResult')}
+              </motion.button>
               {shareMessage && (
                 <p className="text-base-content/65 text-xs" role="status">
                   {shareMessage}
@@ -436,14 +503,14 @@ export const GameScreen: FC = () => {
                   onClick={handleRestart}
                   className="btn btn-outline"
                 >
-                  Chơi lại
+                  {t('game.playAgain')}
                 </button>
                 <button
                   type="button"
                   onClick={() => setResultDismissed(true)}
                   className="btn btn-outline"
                 >
-                  Xem dòng đã xếp
+                  {t('game.viewArrangedTimeline')}
                 </button>
               </div>
               <div className="flex items-center justify-center gap-4 text-xs">
@@ -452,14 +519,14 @@ export const GameScreen: FC = () => {
                   onClick={() => setBrowseOpen(true)}
                   className="link link-primary font-semibold"
                 >
-                  Tra cứu toàn bộ dữ liệu
+                  {t('game.browseDataset')}
                 </button>
                 <button
                   type="button"
                   onClick={handleReset}
                   className="link text-base-content/65"
                 >
-                  Về màn bắt đầu
+                  {t('game.backToStart')}
                 </button>
               </div>
             </div>

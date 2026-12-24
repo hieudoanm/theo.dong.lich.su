@@ -1,10 +1,10 @@
 import type { Metadata, NextPage } from 'next';
 import { TheoDongLichSu } from '@/games/theo-dong-lich-su';
+import viMessages from '@/i18n/languages/vi.json';
 
 export const metadata: Metadata = {
-  title: 'Chơi',
-  description:
-    'Đặt các sự kiện lịch sử Việt Nam vào đúng vị trí trên dòng thời gian.',
+  title: viMessages.metadata.playTitle,
+  description: viMessages.metadata.shortDescription,
 };
 
 const PlayPage: NextPage = () => <TheoDongLichSu />;

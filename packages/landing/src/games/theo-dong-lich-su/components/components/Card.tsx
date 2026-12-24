@@ -1,6 +1,7 @@
+import { motion } from 'motion/react';
 import { FC } from 'react';
+import { useI18n } from '@/i18n';
 import type { HistoricalEvent } from '../../types';
-import { CATEGORY_LABELS } from '../../data/categories';
 import { declue, formatYear } from '../../engine';
 
 interface CardProps {
@@ -11,6 +12,7 @@ interface CardProps {
 
 export const Card: FC<CardProps> = ({ event, showYear, wikiUrl }) => {
   const primaryTag = event.tags[0];
+  const { language, messages, t } = useI18n();
 
   return (
     <article className="flex h-full min-h-0 w-full flex-col gap-3 overflow-y-auto">
@@ -18,9 +20,15 @@ export const Card: FC<CardProps> = ({ event, showYear, wikiUrl }) => {
         <h3 className="font-display text-lg font-bold">
           {declue(event.title)}
         </h3>
-        <div className="font-mono text-lg font-bold whitespace-nowrap tabular-nums">
-          {showYear ? formatYear(event.year) : '????'}
-        </div>
+        <motion.div
+          key={showYear ? 'year' : 'hidden'}
+          className="font-mono text-lg font-bold whitespace-nowrap tabular-nums"
+          initial={{ opacity: 0, y: -6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.22 }}
+        >
+          {showYear ? formatYear(event.year, language) : '????'}
+        </motion.div>
       </div>
 
       <p className="text-base-content/70 text-sm leading-relaxed">
@@ -30,7 +38,7 @@ export const Card: FC<CardProps> = ({ event, showYear, wikiUrl }) => {
       <div className="mt-auto flex flex-col gap-2 pt-4">
         {primaryTag && (
           <p className="text-base-content/65 text-xs">
-            {CATEGORY_LABELS[primaryTag]}
+            {messages.categories[primaryTag]}
           </p>
         )}
 
@@ -41,7 +49,7 @@ export const Card: FC<CardProps> = ({ event, showYear, wikiUrl }) => {
             rel="noopener noreferrer"
             className="link link-primary text-xs font-medium"
           >
-            Đọc thêm trên Wikipedia ↗
+            {t('game.wiki')}
           </a>
         )}
       </div>
