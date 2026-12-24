@@ -30,6 +30,135 @@ sources:
   verification: pending
   source_type: reference
   language: vi
+- id: src-jacar-archives-go-jp-008
+  url: https://www.jacar.archives.go.jp/das/meta-en/C14060807900
+  title: "Memorandum on use of armed force by Japan on March 9, 1945"
+  author: "Ministry of the Army"
+  publisher: "Japan Center for Asian Historical Records"
+  year: 1945
+  source_type: archival
+  language: ja
+  verification: content_accessed
+- id: src-luutru-gov-vn-009
+  url: https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/cach-mang-thang-tam-va-su-ra-doi-cua-chinh-phu-lam-thoi-qua-mot-so-tu-lieu-tai-lieu-luu-tru-tiep-theo.htm
+  title: "Cách mạng tháng Tám và sự ra đời của Chính phủ Lâm thời qua một số tư liệu, tài liệu lưu trữ (tiếp theo)"
+  publisher: "Cục Văn thư và Lưu trữ nhà nước"
+  year: 2020
+  source_type: archival
+  language: vi
+  verification: content_accessed
+- id: src-chinhphu-vn-010
+  url: https://chinhphu.vn/quoc-ky-quoc-huy-quoc-ca-tuyen-ngon-68378
+  title: "Quốc kỳ, Quốc huy, Quốc ca, Tuyên ngôn"
+  publisher: "Cổng Thông tin điện tử Chính phủ"
+  source_type: primary
+  language: vi
+  verification: content_accessed
+- id: src-luutru-gov-vn-011
+  url: https://luutru.gov.vn/tong-tuyen-cu-1946-va-ky-hop-dau-tien-cua-quoc-hoi-khoa-i.htm
+  title: "Tổng tuyển cử 1946 và kỳ họp đầu tiên của Quốc hội khóa I"
+  publisher: "Cục Văn thư và Lưu trữ nhà nước"
+  source_type: archival
+  language: vi
+  verification: content_accessed
+- id: src-archives-gov-012
+  url: https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-1-4
+  title: "Remembering Vietnam: Episodes 1–4"
+  publisher: "U.S. National Archives and Records Administration"
+  year: 2019
+  source_type: archival
+  language: en
+  verification: content_accessed
+- id: src-avalon-law-yale-edu-013
+  url: https://avalon.law.yale.edu/20th_century/inch001.asp
+  title: "Agreement on the Cessation of Hostilities in Viet-Nam, July 20, 1954"
+  author: "United States Department of State, Historical Division"
+  publisher: "Yale Law School, Lillian Goldman Law Library, Avalon Project"
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-archives-gov-014
+  url: https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-5-8
+  title: "Remembering Vietnam: Episodes 5–8"
+  publisher: "U.S. National Archives and Records Administration"
+  year: 2019
+  source_type: archival
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-015
+  url: https://history.state.gov/historicaldocuments/frus1964-68v02/d175
+  title: "Editorial Note on Operation Rolling Thunder, Foreign Relations of the United States, 1964–1968, Volume II"
+  publisher: "Office of the Historian, U.S. Department of State"
+  year: 1965
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-loc-gov-016
+  url: https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf
+  title: "Report of the Department of the Army Review of the Preliminary Investigations into the My Lai Incident, Volume I: The Report of the Investigation"
+  author: "United States Department of the Army"
+  publisher: "Library of Congress"
+  year: 1974
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-archives-gov-017
+  url: https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-9-12
+  title: "Remembering Vietnam: Episodes 9–12"
+  publisher: "U.S. National Archives and Records Administration"
+  year: 2019
+  source_type: archival
+  language: en
+  verification: content_accessed
+- id: src-luutru-gov-vn-018
+  url: https://luutru.gov.vn/mat-tran-dan-toc-giai-phong-mien-nam-viet-nam-qua-tai-lieu-luu-tru.htm
+  title: "Mặt trận Dân tộc Giải phóng Miền Nam Việt Nam qua tài liệu lưu trữ"
+  publisher: "Cục Văn thư và Lưu trữ nhà nước"
+  year: 2020
+  source_type: archival
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-019
+  url: https://history.state.gov/historicaldocuments/frus1961-63v01/d321
+  title: "Telegram From the Department of State to the Embassy in Vietnam, December 14, 1961"
+  publisher: "Office of the Historian, U.S. Department of State"
+  year: 1961
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-vbpl-vn-020
+  url: https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-khong-so-ve-ten-nuoc-quoc-ky-quoc-huy-thu-do-quoc-ca--1605
+  title: "Nghị quyết về tên nước, quốc kỳ, quốc huy, thủ đô, quốc ca"
+  author: "Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  publisher: "Cơ sở dữ liệu quốc gia về pháp luật"
+  year: 1976
+  source_type: primary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-021
+  url: https://history.state.gov/historicaldocuments/frus1977-80v22/d36
+  title: "Telegram From the Embassy in Thailand to the Department of State, January 4, 1979"
+  publisher: "Office of the Historian, U.S. Department of State"
+  year: 1979
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-hoover-org-022
+  url: https://www.hoover.org/research/1979-sino-vietnamese-war-and-its-consequences
+  title: "The 1979 Sino-Vietnamese War and Its Consequences"
+  author: "Miles Maochun Yu"
+  publisher: "Hoover Institution"
+  year: 2022
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-tulieuvankien-dangcongsan-vn-023
+  url: https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19
+  title: "Đại hội đại biểu toàn quốc lần thứ VI của Đảng"
+  publisher: "Tư liệu Văn kiện Đảng Cộng sản Việt Nam"
+  source_type: archival
+  language: vi
+  verification: content_accessed
 eras:
 - slug: tien-su
   title: Thời tiền sử
@@ -1326,16 +1455,29 @@ events:
     start:
       year: 1945
       month: 3
+      day: 9
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 3 năm 1945
+    display: ngày 9 tháng 3 năm 1945
   summary: Đảo chính Nhật – Pháp tại Đông Dương, còn được phía Nhật Bản gọi là Chiến dịch Minh Hào (明号作戦, Meigō Sakusen, Chiến dịch Giăng Sáng), là một chiến dịch quân sự chớp nhoáng của Đế quốc Nhật Bản nổ ra vào đêm ngày 9 tháng 3 năm 1945, vào giai đoạn cuối của Chiến tranh thế giới thứ hai.
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-jacar-archives-go-jp-008
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "JACAR reference C14060807900, metadata and document contents"
+    note: "Tài liệu lưu trữ Nhật xác nhận việc sử dụng vũ lực ngày 9/3/1945 trong Chiến dịch Minh Hào."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Japanese_coup_d%27%C3%A9tat_in_French_Indochina
   difficulty: 3
 - slug: vn-august-revolution-1945
@@ -1352,11 +1494,23 @@ events:
     certainty: established
     calendar: gregorian
     display: tháng 8 năm 1945
-  summary: Cách mạng tháng Tám, còn gọi là Tổng khởi nghĩa tháng Tám, là sự kiện Việt Minh tiến hành khởi nghĩa chống Đế quốc Nhật Bản, buộc Đế quốc Việt Nam bàn giao chính quyền trung ương và các địa phương và buộc Bảo Đại phải thoái vị trong tháng 8 năm 1945. Việc chuyển giao quyền lực được Chính phủ Đế quốc Việt Nam thực hiện cơ bản trong hòa bình, ít có đụng độ dù xảy ra tranh chấp với lực lượng Nhật, Đại Việt, Hòa Hảo,...
+  summary: "Cách mạng tháng Tám là cuộc tổng khởi nghĩa do Việt Minh lãnh đạo trong tháng 8 năm 1945, giành chính quyền trên cả nước, buộc hoàng đế Bảo Đại thoái vị và mở đường cho nước Việt Nam Dân chủ Cộng hòa."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-luutru-gov-vn-009
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Phần “Chính phủ Lâm thời Việt Nam Dân chủ Cộng hòa được thành lập”"
+    note: "Bài giới thiệu tài liệu lưu trữ xác nhận Tổng khởi nghĩa tháng 8/1945 thành công và các mốc 25–28/8/1945 hình thành chính phủ lâm thời."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/August_Revolution
   difficulty: 3
 - slug: vn-independence-declaration-1945
@@ -1368,37 +1522,63 @@ events:
     start:
       year: 1945
       month: 9
+      day: 2
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 9 năm 1945
-  summary: Bản Tuyên ngôn độc lập của Việt Nam được Hồ Chí Minh soạn thảo, và đọc trước công chúng tại vườn hoa Ba Đình (nay là Quảng trường Ba Đình) ngày 2 tháng 9 năm 1945. Đây được nhiều người xem là bản tuyên ngôn độc lập thứ ba trong lịch sử Việt Nam, sau bài thơ Nam quốc sơn hà ở thế kỷ 11 và Bình Ngô đại cáo của Nguyễn Trãi viết năm 1428.
+    display: ngày 2 tháng 9 năm 1945
+  summary: "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn độc lập tại Quảng trường Ba Đình, tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-chinhphu-vn-010
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Mục “Tuyên ngôn độc lập” và toàn văn tuyên ngôn"
+    note: "Cổng Chính phủ xác nhận địa điểm, người đọc, ngày 2/9/1945 và việc tuyên ngôn khai sinh nước Việt Nam Dân chủ Cộng hòa."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Declaration_of_independence_of_the_Democratic_Republic_of_Vietnam
   difficulty: 3
 - slug: vn-national-assembly-1946
-  title: Quốc hội khóa I
+  title: Kỳ họp đầu tiên Quốc hội khóa I
   era: khang-chien
   type: political_change
   historical_status: established
   date:
     start:
       year: 1946
-      month: 1
+      month: 3
+      day: 2
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1946
-  summary: Quốc hội đầu tiên họp phiên và thành lập chính phủ của nước Việt Nam Dân chủ Cộng hòa.
+    display: ngày 2 tháng 3 năm 1946
+  summary: "Quốc hội khóa I họp kỳ đầu tiên ngày 2 tháng 3 năm 1946 sau cuộc tổng tuyển cử ngày 6 tháng 1, thành lập Chính phủ Liên hiệp kháng và Ban Thường trực Quốc hội."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-luutru-gov-vn-011
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Các đoạn mở đầu về Tổng tuyển cử 6/1/1946 và kỳ họp 2/3/1946"
+    note: "Tài liệu lưu trữ phân biệt ngày bầu cử 6/1/1946 với kỳ họp đầu tiên ngày 2/3/1946; sự kiện này lấy ngày kỳ họp, không lấy ngày bầu cử."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam
   difficulty: 5
 - slug: vn-first-indochina-war-1946
@@ -1410,16 +1590,29 @@ events:
     start:
       year: 1946
       month: 12
+      day: 19
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1946
+    display: ngày 19 tháng 12 năm 1946
   summary: Ngày 19 tháng 12 năm 1946, quân đội Việt Nam Dân chủ Cộng hòa tấn công các vị trí Pháp tại Hà Nội, mở đầu Chiến tranh Đông Dương lần thứ nhất (1946–1954).
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-012
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 1 key dates"
+    note: "Triển lãm NARA ghi ngày 19/12/1946 là khởi đầu Chiến tranh Đông Dương lần thứ nhất tại miền Bắc Việt Nam."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/First_Indochina_War
   difficulty: 3
 - slug: vn-dien-bien-phu-1954
@@ -1430,17 +1623,33 @@ events:
   date:
     start:
       year: 1954
+      month: 3
+      day: 13
+    end:
+      year: 1954
       month: 5
-    end: null
-    precision: month
+      day: 7
+    precision: range
     certainty: established
     calendar: gregorian
-    display: tháng 5 năm 1954
-  summary: Quân đội Việt Nam đánh bại quân Pháp tại Điện Biên Phủ.
+    display: 13 tháng 3 – 7 tháng 5 năm 1954
+  summary: "Từ ngày 13 tháng 3 đến ngày 7 tháng 5 năm 1954, quân Việt Minh đánh bại lực lượng Pháp tại Điện Biên Phủ, kết thúc chiến dịch then chốt của Chiến tranh Đông Dương lần thứ nhất."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-012
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 2 key dates"
+    note: "NARA ghi khoảng 13/3–7/5/1954 là thời gian Việt Minh đánh bại Pháp tại Điện Biên Phủ."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu
   difficulty: 2
 - slug: vn-geneva-accords-1954
@@ -1452,16 +1661,29 @@ events:
     start:
       year: 1954
       month: 7
+      day: 20
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 7 năm 1954
-  summary: 'Hiệp định Genève 1954 (tiếng Việt: Hiệp định Giơ-ne-vơ năm 1954) là hiệp định đình chiến được ký kết tại thành phố Genève, Thụy Sĩ nhằm khôi phục hòa bình ở Đông Dương. Hiệp định dẫn đến chấm dứt sự hiện diện của quân đội Pháp trên bán đảo Đông Dương và chính thức chấm dứt chế độ thực dân Pháp tại Đông Dương.'
+    display: ngày 20 tháng 7 năm 1954
+  summary: "Hiệp định đình chiến tại Việt Nam được ký ngày 20 tháng 7 năm 1954 trong khuôn khổ Hội nghị Genève, quy định ngừng chiến sự và tạm phân chia hai khu vực quân sự chờ tổng tuyển cử."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-avalon-law-yale-edu-013
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Agreement on the Cessation of Hostilities in Viet-Nam, especially Articles 1–6 and the Final Declaration reference"
+    note: "Văn bản hiệp định đình chiến xác nhận ngày 20/7/1954, giới tuyến quân sự tạm thời và mục tiêu ngừng chiến sự; đây là văn kiện ký kết, không phải toàn bộ tuyên bố cuối cùng ngày 21/7."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/1954_Geneva_Conference
   difficulty: 3
 - slug: vn-hanoi-liberated-1954
@@ -1514,38 +1736,63 @@ events:
   date:
     start:
       year: 1959
-      month: 1
+      month: 5
     end: null
     precision: month
-    certainty: approximate
+    certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1959
-  summary: Hệ thống đường vận chuyển qua Lào đưa binh lực và vũ khí vào miền Nam.
+    display: tháng 5 năm 1959
+  summary: "Tháng 5 năm 1959, miền Bắc bắt đầu xây dựng hệ thống đường vận chuyển qua Lào, sau này được gọi là đường mòn Hồ Chí Minh, để đưa người và vật tư vào miền Nam."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-012
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 2 key dates"
+    note: "NARA ghi việc xây dựng đường mòn Hồ Chí Minh bắt đầu tháng 5/1959 trên lãnh thổ Lào; nguồn không hỗ trợ tháng 1/1959 như dữ liệu cũ."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ho_Chi_Minh_trail
   difficulty: 4
 - slug: vn-nlf-founded-1960
   title: Mặt trận Dân tộc Giải phóng thành lập
   era: khang-chien
-  type: battle
+  type: political_change
   historical_status: established
   date:
     start:
       year: 1960
       month: 12
+      day: 20
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1960
-  summary: Mặt trận Dân tộc Giải phóng miền Nam được thành lập để chống lại chính quyền miền Nam.
+    display: ngày 20 tháng 12 năm 1960
+  summary: "Ngày 20 tháng 12 năm 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam được thành lập tại Tân Lập, Tây Ninh, trở thành tổ chức chính trị tập hợp lực lượng đấu tranh ở miền Nam."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-luutru-gov-vn-018
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Đoạn xác lập ngày 20/12/1960 tại xã Tân Lập"
+    note: "Tài liệu lưu trữ xác nhận ngày, địa điểm và vai trò chính trị của Mặt trận; điều này cho thấy phân loại battle cũ là sai."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Viet_Cong
   difficulty: 4
 - slug: vn-agent-orange-1961
@@ -1562,34 +1809,64 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 12 năm 1961
-  summary: 'Chất độc da cam hay Chất độc màu da cam (tiếng Anh: Agent Orange, n.đ. ''Tác nhân màu da cam'') là một loại hóa chất diệt cỏ và làm rụng lá cây được quân đội Hoa Kỳ sử dụng tại Việt Nam trong Chiến dịch Ranch Hand, một phần của chiến tranh hóa học của Hoa Kỳ trong thời kỳ Chiến tranh Việt Nam.'
+  summary: "Tháng 12 năm 1961, Hoa Kỳ chuẩn bị cho giai đoạn đầu các hoạt động phun thuốc diệt cỏ tại Việt Nam; chương trình sau đó mở rộng thành chiến dịch Ranch Hand, trong đó có việc sử dụng chất độc da cam."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-history-state-gov-019
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Document 321, telegram dated December 14, 1961"
+    note: "FRUS xác nhận Washington chuẩn bị cho giai đoạn đầu của hoạt động diệt cỏ, nhưng không xác nhận đây là lần đầu chất độc da cam cụ thể được phun; ngày và tiêu đề chỉ được hỗ trợ một phần."
+    claim_status: partial
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Agent_Orange
   difficulty: 4
+  status_note: "Nguồn đợt này xác nhận quyết định triển khai hoạt động diệt cỏ trong tháng 12/1961 nhưng chưa xác lập chính xác lần đầu chất độc da cam được sử dụng."
 - slug: vn-gulf-of-tonkin-1964
   title: Sự kiện Vịnh Bắc Bộ
   era: khang-chien
   type: military_campaign
-  historical_status: established
+  historical_status: disputed
   date:
     start:
       year: 1964
       month: 8
-    end: null
-    precision: month
-    certainty: established
+      day: 2
+    end:
+      year: 1964
+      month: 8
+      day: 4
+    precision: range
+    certainty: disputed
     calendar: gregorian
-    display: tháng 8 năm 1964
-  summary: Các vụ tấn công được báo cáo đã dẫn đến sự can thiệp sâu hơn của Hoa Kỳ.
+    display: 2–4 tháng 8 năm 1964
+  summary: "Ngày 2 tháng 8 năm 1964 xảy ra đụng độ giữa USS Maddox và tàu Bắc Việt Nam; báo cáo về vụ tấn công thứ hai ngày 4 tháng 8 sau đó bị nghi ngờ. Quốc hội Hoa Kỳ thông qua Nghị quyết Vịnh Bắc Bộ ngày 7 tháng 8."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-012
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 4 narrative and key dates"
+    note: "NARA phân biệt vụ việc đầu tiên ngày 2/8 với “alleged second” ngày 4/8 và trích báo cáo nghi ngờ radar/sonar; bất đồng về vụ thứ hai được giữ lại thay vì xóa."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident
   difficulty: 3
+  status_note: "Vụ đụng độ ngày 2/8/1964 được xác nhận; vụ tấn công thứ hai được báo cáo ngày 4/8/1964 còn tranh luận và không được trình bày như một sự kiện đã xác lập."
 - slug: vn-rolling-thunder-1965
   title: Chiến dịch Sấm Rền
   era: khang-chien
@@ -1599,16 +1876,29 @@ events:
     start:
       year: 1965
       month: 3
+      day: 2
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 3 năm 1965
-  summary: Máy bay Hoa Kỳ bắt đầu ném bom kéo dài xuống miền Bắc.
+    display: ngày 2 tháng 3 năm 1965
+  summary: "Ngày 2 tháng 3 năm 1965, phi đội Hoa Kỳ và Việt Nam Cộng hòa thực hiện nhiệm vụ Rolling Thunder đầu tiên, mở đầu chiến dịch ném bom kéo dài xuống miền Bắc."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-history-state-gov-015
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "FRUS editorial note, paragraph describing Rolling Thunder V on March 2"
+    note: "FRUS xác nhận nhiệm vụ Rolling Thunder đầu tiên cất cánh ngày 2/3/1965 cùng mục tiêu và lực lượng tham gia."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Operation_Rolling_Thunder
   difficulty: 4
 - slug: vn-tet-offensive-1968
@@ -1620,16 +1910,29 @@ events:
     start:
       year: 1968
       month: 1
+      day: 31
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1968
-  summary: Lực lượng miền Bắc và Mặt trận Dân tộc Giải phóng tấn công các thành phố khắp miền Nam.
+    display: ngày 31 tháng 1 năm 1968
+  summary: "Trong dịp Tết Mậu Thân, bắt đầu ngày 31 tháng 1 năm 1968, khoảng 70.000 quân miền Bắc và Mặt trận Dân tộc Giải phóng tấn công hơn 100 thành phố, thị xã ở miền Nam."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-014
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 7 narrative, opening paragraph and key dates"
+    note: "NARA xác nhận ngày 31/1/1968, quy mô khoảng 70.000 quân và hơn 100 đô thị bị tấn công."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Tet_Offensive
   difficulty: 2
 - slug: vn-khe-sanh-1968
@@ -1662,16 +1965,29 @@ events:
     start:
       year: 1968
       month: 3
+      day: 16
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 3 năm 1968
-  summary: Thảm sát Mỹ Lai hay thảm sát Sơn Mỹ là một tội ác chiến tranh của Lục quân Hoa Kỳ gây ra trong thời gian Chiến tranh Việt Nam. Trong tiếng Anh, vụ thảm sát này có tên My Lai Massacre, Son My Massacre hoặc Pinkville, trong đó Pinkville là tên địa danh của quân đội Hoa Kỳ đặt cho khu vực Mỹ Lai.
+    display: ngày 16 tháng 3 năm 1968
+  summary: "Ngày 16 tháng 3 năm 1968, lính Lục quân Hoa Kỳ giết hại dân thường tại thôn Mỹ Lai, xã Sơn Mỹ; vụ việc sau đó được điều tra trong báo cáo Peers."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-loc-gov-016
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Volume I, letter of transmittal, first numbered paragraph"
+    note: "Báo cáo Peers xác nhận các sự việc được điều tra xảy ra trong giai đoạn 16–19/3/1968 tại thôn Sơn Mỹ; trang giới thiệu thư viện xác định ngày trọng tâm 16/3/1968."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/My_Lai_massacre
   difficulty: 3
 - slug: vn-paris-accords-1973
@@ -1683,20 +1999,33 @@ events:
     start:
       year: 1973
       month: 1
+      day: 27
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1973
+    display: ngày 27 tháng 1 năm 1973
   summary: 'Hiệp định Paris về Việt Nam (hay hiệp định Paris 1973, Hiệp định Ba Lê) là hiệp định chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam do 4 bên tham chiến: Hoa Kỳ, Việt Nam Dân chủ Cộng hòa, Cộng hòa miền Nam Việt Nam và Việt Nam Cộng hòa ký kết tại Paris ngày 27 tháng 1 năm 1973.'
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-017
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 11 narrative and key dates"
+    note: "NARA xác nhận Hiệp định Hòa bình Paris được ký ngày 27/1/1973 và lệnh ngừng bắn bắt đầu ngày hôm sau."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Paris_Peace_Accords
   difficulty: 3
 - slug: vn-fall-of-saigon-1975
-  title: Sài Gòn được giải phóng
+  title: Sự kiện 30 tháng 4 tại Sài Gòn
   era: thong-nhat-doi-moi
   type: military_campaign
   historical_status: established
@@ -1704,16 +2033,29 @@ events:
     start:
       year: 1975
       month: 4
+      day: 30
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 4 năm 1975
-  summary: 'Sự kiện 30 tháng 4 năm 1975, hay được biết đến với tên gọi của truyền thông quốc tế là sự kiện Sài Gòn sụp đổ (tiếng Anh: Fall of Saigon) và tại Việt Nam là Ngày Giải phóng miền Nam, thống nhất đất nước, là sự kiện Quân Giải phóng miền Nam Việt Nam (QGPMNVN) tiến vào Sài Gòn, dẫn tới sự sụp đổ của Việt Nam Cộng hòa và chấm dứt chiến tranh Việt Nam.'
+    display: ngày 30 tháng 4 năm 1975
+  summary: "Ngày 30 tháng 4 năm 1975, lực lượng miền Bắc tiến vào trung tâm Sài Gòn, chính quyền Việt Nam Cộng hòa sụp đổ và chiến tranh Việt Nam kết thúc; sự kiện được gọi là Fall of Saigon hoặc Ngày Giải phóng miền Nam tùy truyền thống lịch sử."
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-archives-gov-017
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Episode 12 narrative and key dates"
+    note: "NARA xác nhận xe tăng miền Bắc tiến vào dinh ngày 30/4/1975 sau khi Tổng thống Thiệu từ chức và cuộc di tản cuối cùng bắt đầu; nguồn không dùng cách gọi “được giải phóng”."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Fall_of_Saigon
   difficulty: 2
 - slug: vn-reunification-1976
@@ -1725,16 +2067,29 @@ events:
     start:
       year: 1976
       month: 7
+      day: 2
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 7 năm 1976
-  summary: Việt Nam chính thức thống nhất về mặt nhà nước.
+    display: ngày 2 tháng 7 năm 1976
+  summary: "Ngày 2 tháng 7 năm 1976, Quốc hội khóa VI quyết định đặt tên nước là Cộng hoà xã hội chủ nghĩa Việt Nam, qua đó hoàn tất thống nhất hai miền về mặt nhà nước."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-vbpl-vn-020
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Nghị quyết ngày 02/7/1976, điểm 1"
+    note: "Nghị quyết Quốc hội ghi ngày 2/7/1976 và quyết định nước Việt Nam độc lập, thống nhất mang tên Cộng hoà xã hội chủ nghĩa Việt Nam."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Reunification_Day
   difficulty: 3
 - slug: vn-cambodia-invasion-1978
@@ -1746,16 +2101,29 @@ events:
     start:
       year: 1978
       month: 12
+      day: 25
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1978
+    display: ngày 25 tháng 12 năm 1978
   summary: Lực lượng Việt Nam tiến vào Campuchia và sau đó lật đổ chế độ Khmer Đỏ.
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-history-state-gov-021
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Telegram from Bangkok, January 4, 1979, opening assessment"
+    note: "Điện ngoại giao Hoa Kỳ ghi rõ cuộc xâm nhập Kampuchea của Việt Nam bắt đầu ngày 25/12/1978."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Cambodian%E2%80%93Vietnamese_War
   difficulty: 3
 - slug: vn-boat-people-1978
@@ -1780,7 +2148,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnamese_boat_people
   difficulty: 4
 - slug: vn-doi-moi-1986
-  title: Cải cách Đổi Mới
+  title: Đại hội VI khởi xướng Đổi Mới
   era: thong-nhat-doi-moi
   type: political_change
   historical_status: established
@@ -1788,16 +2156,32 @@ events:
     start:
       year: 1986
       month: 12
-    end: null
-    precision: month
+      day: 15
+    end:
+      year: 1986
+      month: 12
+      day: 18
+    precision: range
     certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1986
-  summary: Đảng khởi xướng các cải cách kinh tế thị trường được gọi là Đổi Mới.
+    display: 15–18 tháng 12 năm 1986
+  summary: "Đại hội đại biểu toàn quốc lần thứ VI của Đảng Cộng sản Việt Nam họp tại Hà Nội từ ngày 15 đến ngày 18 tháng 12 năm 1986, khởi xướng đường lối đổi mới kinh tế sau này được gọi là Đổi Mới."
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-tulieuvankien-dangcongsan-vn-023
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Trang “Đại hội đại biểu toàn quốc lần thứ VI của Đảng”"
+    note: "Trang văn kiện xác nhận thời gian 15–18/12/1986 tại Hà Nội; trang dùng thuật ngữ đổi mới trong bối cảnh đại hội nhưng Đổi Mới là một quá trình dài hơn chính kỳ họp."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/%C4%90%E1%BB%95i_M%E1%BB%9Bi
   difficulty: 2
 - slug: vn-us-embargo-lifted-1994
@@ -2289,7 +2673,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Han_conquest_of_Nanyue
   difficulty: 3
 - slug: vn-to-ruong-moi-mau-nop-100-thang-thoc-100
-  title: Tô ruộng mỗi mẫu nộp 100 thăng thóc
+  title: "Định mức tô ruộng thời Bắc thuộc: 100 thăng thóc mỗi mẫu"
   era: bac-thuoc
   type: political_change
   historical_status: established
@@ -2302,7 +2686,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 100
-  summary: Tô ruộng mỗi mẫu nộp 100 thăng thóc.
+  summary: Dưới thời Bắc thuộc, ruộng đất Giao Châu bị đánh thuế theo định mức 100 thăng thóc mỗi mẫu.
   tags:
   - politics
   citations:
@@ -2344,7 +2728,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 3 năm 100
-  summary: Tướng nhà Tống bắt hơn 100 người làm loạn trả lại cho Đại Cồ Việt.
+  summary: Một tướng nhà Tống đã bắt hơn 100 người làm loạn và giải trả lại cho Đại Cồ Việt.
   tags:
   - politics
   citations:
@@ -2765,7 +3149,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 939
-  summary: Ngô Quyền xưng vương, kinh đô Cổ Loa.
+  summary: Năm 939, sau chiến thắng trên sông Bạch Đằng trước quân Nam Hán, Ngô Quyền xưng vương và đóng đô ở Cổ Loa, mở đầu thời kỳ độc lập sau hơn nghìn năm Bắc thuộc.
   tags:
   - politics
   citations:
@@ -3059,7 +3443,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/%C4%90inh_B%E1%BB%99_L%C4%A9nh
   difficulty: 3
 - slug: vn-ham-doi-chiem-thanh-hon-nghin-chiec-do-vua-parameshvara-979
-  title: Hạm đội Chiêm Thành hơn nghìn chiếc do vua Parameshvaravarman I (Bê Mi Thuế) chỉ huy, phò
+  title: Bão đắm hạm đội Chiêm Thành ngoài khơi Đại Ác – Tiểu Khang
   era: ngo-dinh-le
   type: economic_event
   historical_status: established
@@ -3122,7 +3506,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/L%C3%AA_Ho%C3%A0n
   difficulty: 3
 - slug: vn-chien-tranh-tong-viet-981
-  title: Chiến tranh Tống - Việt
+  title: Chiến tranh Tống–Việt lần thứ nhất
   era: ngo-dinh-le
   type: military_campaign
   historical_status: established
@@ -3325,7 +3709,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1005
   difficulty: 3
 - slug: vn-le-hoan-sau-24-nam-tri-vi-cung-qua-doi-tai-truong-xuan-1005
-  title: Lê Hoàn sau 24 năm trị vì cũng qua đời tại Trường Xuân điện
+  title: Lê Hoàn qua đời sau 24 năm trị vì
   era: ngo-dinh-le
   type: dynastic_transition
   historical_status: established
@@ -3338,7 +3722,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1005
-  summary: Lê Hoàn sau 24 năm trị vì cũng qua đời tại Trường Xuân điện.
+  summary: Sau 24 năm trị vì, Lê Hoàn qua đời tại Trường Xuân điện năm 1005.
   tags:
   - technology
   citations:
@@ -3490,7 +3874,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-con-vua-chiem-thanh-la-dia-ba-lat-va-lac-thuan-sa-dau-l-1039
-  title: Con vua Chiêm Thành là Địa Bà Lạt và Lạc Thuẫn, Sạ Đâu, La Kế, A Thát Lạt 50 người sang
+  title: Quan lại Chiêm Thành quy thuận Lý Thái Tông
   era: nha-ly
   type: cultural_event
   historical_status: established
@@ -3510,7 +3894,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-quan-giu-trai-bo-chinh-cua-nuoc-chiem-thanh-la-bo-linh-1040
-  title: Quan giữ trại Bố Chính của nước Chiêm Thành là Bố Linh, Bố Kha, Lan Đà Tinh đem bộ thuộc
+  title: Quan trấn Bố Chính của Chiêm Thành sang quy phục
   era: nha-ly
   type: political_change
   historical_status: established
@@ -3550,7 +3934,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/L%C3%BD_Th%C3%A1i_T%C3%B4ng
   difficulty: 3
 - slug: vn-voi-ly-do-tien-de-mat-di-den-nay-da-16-nam-roi-ma-chiem-1044
-  title: Với lý do "Tiên đế mất đi, đến nay đã 16 năm rồi, mà Chiêm Thành chưa từng sai một sứ giả
+  title: Lý Thái Tông thân chinh đánh Chiêm Thành
   era: nha-ly
   type: diplomatic_event
   historical_status: established
@@ -3562,7 +3946,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1044
-  summary: Với lý do "Tiên đế mất đi, đến nay đã 16 năm rồi, mà Chiêm Thành chưa từng sai một sứ giả nào sang", vua Lý Thái Tông thân chinh đi chinh phạt ra oai với Chiêm Thành. Binh lính chưa chạm mà quân Chiêm đã tan vỡ, quan quân đuổi chém được 30 vạn thủ cấp. Tướng Quách Gia Di chém được đầu vua Chiêm là Sạ Đẩu tại trận. Đoạt được hơn 300 voi thuần, bắt sống hơn 50 nghìn quân Chiêm, số còn thì bị giết ch.
+  summary: Với lý do "Tiên đế mất đi, đến nay đã 16 năm rồi, mà Chiêm Thành chưa từng sai một sứ giả nào sang", vua Lý Thái Tông thân chinh đi chinh phạt ra oai với Chiêm Thành. Binh lính chưa chạm mà quân Chiêm đã tan vỡ, quan quân đuổi chém được 30 vạn thủ cấp. Tướng Quách Gia Di chém được đầu vua Chiêm là Sạ Đẩu tại trận. Đoạt được hơn 300 voi thuần, bắt sống hơn 50 nghìn quân Chiêm, số còn lại bị giết.
   tags:
   - war
   citations:
@@ -3611,7 +3995,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-vua-ly-thanh-tong-than-chinh-danh-cham-pa-tuong-ly-thuo-1069
-  title: Vua Lý Thánh tông thân chinh đánh Chăm Pa, tướng Lý Thường Kiệt chỉ huy hải quân tấn công
+  title: Lý Thánh Tông đánh Chiêm Thành, Lý Thường Kiệt đốt Vijaya
   era: nha-ly
   type: military_campaign
   historical_status: established
@@ -3632,7 +4016,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/L%C3%BD_Th%C6%B0%E1%BB%9Dng_Ki%E1%BB%87t
   difficulty: 3
 - slug: vn-chien-tranh-tong-viet-1075
-  title: Chiến tranh Tống-Việt
+  title: Chiến tranh Tống–Việt lần thứ hai
   era: nha-ly
   type: military_campaign
   historical_status: established
@@ -3653,9 +4037,9 @@ events:
   wiki: https://en.wikipedia.org/wiki/Song%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_war
   difficulty: 3
 - slug: vn-su-kien-noi-bat-nhat-dien-ra-tren-dat-quang-tay-vao-cuo-1075
-  title: Sự kiện nổi bật nhất diễn ra trên đất Quảng Tây vào cuối năm 1075
+  title: Lý Thường Kiệt đánh chiếm Ung Châu (Quảng Tây)
   era: nha-ly
-  type: political_change
+  type: military_campaign
   historical_status: established
   date:
     start:
@@ -3666,7 +4050,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1075
-  summary: Sự kiện nổi bật nhất diễn ra trên đất Quảng Tây vào cuối năm 1075.
+  summary: Cuối năm 1075, trong chiến dịch chủ động tiến công nhà Tống, quân Đại Cồ Việt do Lý Thường Kiệt chỉ huy đánh chiếm thành Ung Châu ở đất Quảng Tây.
   tags:
   - politics
   citations:
@@ -3972,7 +4356,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1200
-  summary: Chăm Pa mở rộng phạm vi thương mại tới tận Philippines vào thập niên 1200.
+  summary: Vào thập niên 1200, phạm vi thương mại của Chăm Pa mở rộng tới tận Philippines.
   tags:
   - politics
   citations:
@@ -4182,7 +4566,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1229
   difficulty: 3
 - slug: vn-vua-tran-thai-tong-than-chinh-danh-chiem-thanh-bat-duoc-1252
-  title: Vua Trần Thái Tông thân chính đánh Chiêm Thành, bắt được vợ của vua Chiêm Thành là Bố Da
+  title: Trần Thái Tông đánh Chiêm Thành, bắt Bố Da La
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4265,7 +4649,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1265
   difficulty: 3
 - slug: vn-chiem-thanh-sai-che-nang-tra-diep-sang-cong-1279
-  title: Chiêm Thành sai Chế Năng, Tra Diệp sang cống
+  title: Chiêm Thành cống Chế Năng, Tra Diệp sang nhà Trần
   era: nha-tran
   type: scientific_event
   historical_status: established
@@ -4306,7 +4690,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-chiem-thanh-cu-bo-ba-ma-cac-sang-dang-voi-trang-1282
-  title: Chiêm Thành cử Bố Bà Ma Các sang dâng voi trắng
+  title: Chiêm Thành dâng voi trắng; tin đồn Toa Đô mượn đường
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4389,7 +4773,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-toa-do-dem-50-van-quan-tu-van-nam-qua-nuoc-lao-qua-tuc-1285
-  title: Toa Đô đem 50 vạn quân từ Vân Nam qua nước Lão Qua (tức Lào ngày nay), thẳng đến Chiêm
+  title: Toa Đô đem 50 vạn quân tiến vào Đại Việt
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4491,7 +4875,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng
   difficulty: 3
 - slug: vn-chiem-thanh-cho-che-bo-dai-sang-dai-viet-dang-hien-vang-1305
-  title: Chiêm Thành cho Chế Bồ Đài sang Đại Việt dâng hiến vàng bạc, hương quý, vật lạ làm lễ vật
+  title: Chiêm Thành cầu hôn, hai châu Ô Lý làm sính lễ
   era: nha-tran
   type: scientific_event
   historical_status: established
@@ -4531,7 +4915,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-vua-tran-anh-tong-than-chinh-di-danh-chiem-thanh-vi-cho-1311
-  title: Vua Trần Anh Tông thân chinh đi đánh Chiêm Thành, vì cho rằng vua nước Chiêm là Chế Chí
+  title: Trần Anh Tông đánh Chiêm Thành, bắt Chế Chí
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4593,7 +4977,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-vua-tran-minh-tong-sai-hue-vu-dai-vuong-tran-quoc-chan-1318
-  title: Vua Trần Minh Tông sai Huệ Vũ Đại Vương Trần Quốc Chẩn đi chinh phạt Chiêm Thành
+  title: Trần Quốc Chẩn chinh phạt Chiêm Thành
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4614,7 +4998,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_T%C3%B4ng
   difficulty: 3
 - slug: vn-che-nang-tiep-tuc-dem-quan-danh-pha-nhung-van-khong-ket-1318
-  title: Chế Năng tiếp tục đem quân đánh phá nhưng vẫn không kết quả
+  title: Chế Năng tiếp tục tấn công Đại Việt bất thành
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4627,7 +5011,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1318
-  summary: Chế Năng tiếp tục đem quân đánh phá nhưng vẫn không kết quả.
+  summary: Năm 1318, vua Chiêm Thành Chế Năng tiếp tục đem quân đánh phá Đại Việt nhưng vẫn không đạt kết quả.
   tags:
   - war
   citations:
@@ -4635,7 +5019,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1318
   difficulty: 3
 - slug: vn-tran-minh-tong-sai-hue-tuc-vuong-tran-dai-nien-1306-136-1326
-  title: Trần Minh Tông sai Huệ Túc Vương Trần Đại Niên (1306-1360) đi đánh Chiêm Thành nhưng
+  title: Trần Đại Niên chinh phạt Chiêm Thành bất thành
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4697,7 +5081,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1342
   difficulty: 3
 - slug: vn-pham-nguyen-hang-sang-su-chiem-thanh-trach-hoi-ve-viec-1345
-  title: Phạm Nguyên Hằng sang sứ Chiêm Thành, trách hỏi về việc thiếu lễ triều cống hàng năm
+  title: Phạm Nguyên Hằng sứ sang Chiêm Thành trách lễ cống
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4717,7 +5101,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-che-mo-con-che-a-nan-nguoi-chiem-thanh-chay-sang-dai-vi-1352
-  title: Chế Mỗ (con Chế A Nan) người Chiêm Thành chạy sang Đại Việt, dâng voi trắng, ngựa trắng
+  title: Chế Mỗ chạy sang Đại Việt, được lập làm vua Chiêm
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4737,7 +5121,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-dai-viet-dem-dai-binh-di-danh-chiem-thanh-de-dua-che-mo-1353
-  title: Đại Việt đem đại binh đi đánh Chiêm thành để đưa Chế Mỗ về nước, nhưng gặp trở ngại trong
+  title: Đại Việt đem quân đưa Chế Mỗ về nước bất thành
   era: nha-tran
   type: political_change
   historical_status: established
@@ -4777,7 +5161,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1358
   difficulty: 3
 - slug: vn-vua-chiem-che-bong-nga-vuot-bien-danh-vao-cua-bien-di-l-1361
-  title: Vua Chiêm Chế Bồng Nga vượt biển đánh vào cửa biển Dĩ Lý (xã Lý Hoà, huyện Bố Trạch, tỉnh
+  title: Chế Bồng Nga vượt biển đánh Dĩ Lý bị đánh tan
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4809,7 +5193,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1362
-  summary: Quân Chiêm tiếp tục tấn công Hóa Châu.
+  summary: Quân Chiêm Thành tiếp tục tấn công châu Hóa trong các đợt bắc phạt của Chế Bồng Nga.
   tags:
   - war
   citations:
@@ -4829,7 +5213,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1366
-  summary: Quân Chiêm cướp phủ Lâm Bình, bị quan phủ Phạm A Song đánh bại.
+  summary: Quân Chiêm cướp phá phủ Lâm Bình nhưng bị quan phủ Phạm A Song đánh bại.
   tags:
   - war
   citations:
@@ -4877,7 +5261,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-tu-cua-bien-dai-an-nghia-hung-nam-dinh-ngay-nay-che-bon-1371
-  title: Từ cửa biển Đại An (Nghĩa Hưng, Nam Định ngày nay) Chế Bồng Nga tập trung quân Chiêm tiến
+  title: Chế Bồng Nga chiếm Thăng Long, đốt phá kinh thành
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4898,7 +5282,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Ngh%C4%A9a_H%C6%B0ng_district
   difficulty: 3
 - slug: vn-nhieu-cuoc-bac-phat-cua-quan-doi-cham-pa-tu-nam-1371-de-1371
-  title: Nhiều cuộc bắc phạt của quân đội Chăm Pa từ năm 1371 đến 1390 đã nhiều lần đánh phá
+  title: Chuỗi bắc phạt của quân Chăm Pa (1371–1390)
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4919,7 +5303,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-che-bong-nga-mot-lan-nua-tan-cong-hoa-chau-1376
-  title: Chế Bồng Nga một lần nữa tấn công Hóa Châu
+  title: Trần Duệ Tông thân chinh đánh Chiêm Thành bị tử trận
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4932,7 +5316,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 1376
-  summary: Chế Bồng Nga một lần nữa tấn công Hóa Châu. Tháng Giêng năm Đinh Tỵ (1377) vua Trần Duệ Tông thân chinh đem 12 vạn quân đánh Chiêm bị tử trận cùng các đại tướng như Đỗ Lễ, Nguyễn Nạp Hòa, và Hành khiển Phạm Huyền Linh. Đỗ Tử Bình chỉ huy hậu quân, không đến cứu vua nên thoát chết. Lê Quý Ly đang làm nhiệm vụ đốc quân chở lương, nghe tin vua băng, bỏ trốn về nước, nhưng Ngự Câu Vương Trần Húc lại đ.
+  summary: Chế Bồng Nga một lần nữa tấn công Hóa Châu. Tháng Giêng năm Đinh Tỵ (1377) vua Trần Duệ Tông thân chinh đem 12 vạn quân đánh Chiêm bị tử trận cùng các đại tướng như Đỗ Lễ, Nguyễn Nạp Hòa, và Hành khiển Phạm Huyền Linh. Đỗ Tử Bình chỉ huy hậu quân, không đến cứu vua nên thoát chết. Lê Quý Ly đang làm nhiệm vụ đốc quân chở lương, nghe tin vua băng, bỏ trốn về nước.
   tags:
   - war
   citations:
@@ -4961,7 +5345,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1376
   difficulty: 3
 - slug: vn-chiem-thanh-lai-dua-tran-huc-ke-dau-hang-nay-den-cuop-p-1378
-  title: Chiêm Thành lại đưa Trần Húc, kẻ đầu hàng này, đến cướp phủ Nghệ An, tiếm xưng vị hiệu
+  title: Chiêm Thành đưa Trần Húc cướp phủ Nghệ An
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -4973,7 +5357,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1378
-  summary: Chiêm Thành lại đưa Trần Húc, kẻ đầu hàng này, đến cướp phủ Nghệ An, tiếm xưng vị hiệu, chiêu dụ dân chúng. Quân Chiêm đánh vào sông Đại Hoàng, vua Trần Phế Đế sai Hành khiển Đỗ Tử Bình đi chống giữ. Quan quân Việt tan vỡ. Quân Chiêm liền đánh vào Thăng Long, bắt người cướp của rồi rút về. An phủ sứ Lê Giốc bị quân Chiêm bắt giết. ref "Giặc buộc Giốc phải lạy, Giốc trả lời chúng.
+  summary: Chiêm Thành lại đưa Trần Húc, kẻ đầu hàng này, đến cướp phủ Nghệ An, tiếm xưng vị hiệu, chiêu dụ dân chúng. Quân Chiêm đánh vào sông Đại Hoàng, vua Trần Phế Đế sai Hành khiển Đỗ Tử Bình đi chống giữ. Quan quân Việt tan vỡ. Quân Chiêm liền đánh vào Thăng Long, bắt người cướp của rồi rút về. An phủ sứ Lê Giốc bị quân Chiêm bắt giết.
   tags:
   - war
   citations:
@@ -4981,7 +5365,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Ph%E1%BA%BF_%C4%90%E1%BA%BF
   difficulty: 3
 - slug: vn-nguoi-chiem-ra-nghe-an-dien-chau-thanh-hoa-cuop-cua-bat-1380
-  title: Người Chiêm ra Nghệ An, Diễn Châu, Thanh Hóa cướp của bắt người
+  title: Quân Chiêm cướp phá Nghệ An – Thanh Hóa
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -5041,7 +5425,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Jaya_Simhavarman_VI
   difficulty: 3
 - slug: vn-quan-chiem-tan-cong-thanh-hoa-1389
-  title: Quân Chiêm tấn công Thanh Hóa
+  title: Lê Quý Ly thua trận trước quân Chiêm ở Thanh Hóa
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -5081,7 +5465,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-le-quy-ly-sai-vien-tuong-coi-quan-ta-thanh-duc-hoang-ph-1391
-  title: Lê Quý Ly sai viên tướng coi quân Tả Thánh Dực Hoàng Phụng Thế đem quân đi tuần đất Chiêm
+  title: Hoàng Phụng Thế đem quân tuần Chiêm Thành bị bắt
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -5142,7 +5526,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/H%E1%BB%93_dynasty
   difficulty: 3
 - slug: vn-trieu-dinh-sai-tuong-chi-huy-quan-long-tiep-la-tran-tun-1396
-  title: Triều đình sai tướng chỉ huy quân Long Tiệp là Trần Tùng đi đánh Chiêm Thành, bắt được
+  title: Trần Tùng đánh Chiêm Thành, bắt tướng Bố Đông
   era: nha-tran
   type: military_campaign
   historical_status: established
@@ -5184,7 +5568,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/H%E1%BB%93_Qu%C3%BD_Ly
   difficulty: 3
 - slug: vn-tuong-chiem-thanh-la-che-da-biet-cung-voi-em-la-mo-hoa-1397
-  title: Tướng Chiêm Thành là Chế Đa Biệt cùng với em là Mộ Hoa Từ Ca Diệp sang hàng
+  title: Tướng Chiêm Chế Đa Biệt và em sang hàng nhà Trần
   era: nha-tran
   type: political_change
   historical_status: established
@@ -5287,7 +5671,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/H%E1%BB%93_H%C3%A1n_Th%C6%B0%C6%A1ng
   difficulty: 3
 - slug: vn-ho-han-thuong-sai-dai-tuong-quan-pham-nguyen-khoi-lam-t-1403
-  title: Hồ Hán Thương sai đại tướng quân Phạm Nguyên Khôi làm tiết chế, cùng các phó tướng Hồ
+  title: Đại Ngu vây thành Đồ Bàn sáu tháng bất thành
   era: ho-thuoc-minh
   type: military_campaign
   historical_status: established
@@ -5349,7 +5733,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-chien-tranh-dai-ngu-dai-minh-1406
-  title: Chiến tranh Đại Ngu–Đại Minh
+  title: Chiến tranh Đại Ngu – Đại Minh (1406–1407)
   era: ho-thuoc-minh
   type: military_campaign
   historical_status: established
@@ -5361,7 +5745,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1406
-  summary: Chiến tranh Đại Ngu–Đại Minh.
+  summary: "Cuộc chiến giữa Đại Ngu của Hồ Hán Thương và nhà Minh Trung Quốc: quân Minh xâm lược Đại Ngu năm 1406 và diệt nhà Hồ năm 1407."
   tags:
   - war
   citations:
@@ -5411,7 +5795,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Ming_dynasty
   difficulty: 3
 - slug: vn-vua-chiem-thanh-la-ba-dich-lai-dem-quan-danh-dai-ngu-da-1407
-  title: Vua Chiêm Thành là Ba Đích Lại đem quân đánh Đại Ngu, đánh bại các tướng Chế Ma Nô Đà Nan
+  title: Ba Đích Lại đánh bại quân Đại Ngu, thu hồi 4 châu
   era: ho-thuoc-minh
   type: military_campaign
   historical_status: established
@@ -5432,7 +5816,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-nhung-nam-1409-gian-dinh-de-nghe-loi-giem-pha-giet-2-tu-1409
-  title: Nhưng năm 1409, Giản Định đế nghe lời gièm pha, giết 2 tướng trụ cột là Đặng Tất và
+  title: Giản Định đế giết tướng trụ cột; Trùng Quang đế lên ngôi
   era: ho-thuoc-minh
   type: military_campaign
   historical_status: established
@@ -5553,7 +5937,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Mystery_of_L%E1%BB%87_Chi_Vi%C3%AAn
   difficulty: 3
 - slug: vn-vua-chiem-thanh-la-ma-ha-bi-cai-lai-danh-cuop-chau-hoa-1444
-  title: Vua Chiêm Thành là Ma Ha Bí Cai lại đánh cướp châu Hóa
+  title: Ma Ha Bí Cai đánh cướp châu Hóa; triều đình phản kích
   era: nha-le-so
   type: military_campaign
   historical_status: established
@@ -5573,7 +5957,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Anh
   difficulty: 3
 - slug: vn-quan-chiem-thanh-lai-danh-chau-ho-vay-thanh-an-dung-1445
-  title: Quân Chiêm Thành lại đánh châu Hó, vây thành An Dung
+  title: Quân Chiêm vây thành An Dung, quân Việt giữ vững
   era: nha-le-so
   type: military_campaign
   historical_status: established
@@ -5593,7 +5977,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-thai-hau-nguyen-thi-anh-sai-le-thu-le-kha-le-khac-phuc-1446
-  title: Thái hậu Nguyễn Thị Anh sai Lê Thụ, Lê Khả, Lê Khắc Phục đem hơn 60 vạn quân đi chinh
+  title: Quân Việt chiếm thành Chà Bàn, bắt vua Chiêm Bí Cai
   era: nha-le-so
   type: military_campaign
   historical_status: established
@@ -5645,7 +6029,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1469
-  summary: Chiêm Thành vượt biển cướp phá, quấy nhiễu châu Hóa.
+  summary: Quân Chiêm Thành vượt biển cướp phá, quấy nhiễu châu Hóa năm 1469.
   tags:
   - politics
   citations:
@@ -5815,7 +6199,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-dai-viet-bi-phan-liet-1527
-  title: Đại Việt bị phân liệt
+  title: Mạc Đăng Dung cướp ngôi, Đại Việt phân liệt
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -5828,7 +6212,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 1527
-  summary: Đại Việt bị phân liệt.
+  summary: Năm 1527, Mạc Đăng Dung phế truất vua Lê Cung Hoàng và lên ngôi, lập nhà Mạc — mở đầu thời kỳ chia cắt quyền lực ở Đại Việt.
   tags:
   - politics
   citations:
@@ -5857,7 +6241,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/L%C3%AA%E2%80%93M%E1%BA%A1c_War
   difficulty: 3
 - slug: vn-nguyen-kim-lap-le-ninh-lam-vua-tai-lap-nha-le-dong-do-t-1533
-  title: Nguyễn Kim lập Lê Ninh làm vua, tái lập nhà Lê, đóng đô tại Vạn Lại
+  title: Nguyễn Kim lập Lê Ninh, tái lập nhà Lê
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -5870,7 +6254,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1533
-  summary: Nguyễn Kim lập Lê Ninh làm vua, tái lập nhà Lê, đóng đô tại Vạn Lại.
+  summary: Năm 1533, Nguyễn Kim lập Lê Ninh làm vua, tái lập nhà Lê sau khi Mạc Đăng Dung cướp ngôi, đóng đô tại Vạn Lại.
   tags:
   - politics
   citations:
@@ -5910,7 +6294,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1539
-  summary: Nhà Mạc dâng biểu sang nhà Minh xin hàng.
+  summary: Năm 1539, triều Mạc dâng biểu sang nhà Minh xin hàng để tìm kiếm sự công nhận.
   tags:
   - technology
   citations:
@@ -6081,9 +6465,9 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-vi-du-nam-1572-sau-khi-nhieu-phen-bi-nan-binh-dao-thi-t-1572
-  title: Ví dụ năm 1572, sau khi nhiều phen bị nạn binh đao thì tại Nghệ An lại phát dịch
+  title: Dịch bệnh ở Nghệ An
   era: phan-tranh
-  type: cultural_event
+  type: disaster
   historical_status: established
   date:
     start:
@@ -6094,7 +6478,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1572
-  summary: Ví dụ năm 1572, sau khi nhiều phen bị nạn binh đao thì tại Nghệ An lại phát dịch.
+  summary: Năm 1572, sau nhiều phen binh loạn, tại Nghệ An lại phát dịch.
   tags:
   - culture
   citations:
@@ -6155,7 +6539,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 1592
-  summary: Nhà Lê trung hưng đánh bại nhà Mạc, lên nắm quyền điều hành đất nước.
+  summary: Nhà Lê trung hưng do Nguyễn Hoàng, Trịnh Kiểm chỉ huy đánh bại nhà Mạc và lên nắm quyền điều hành đất nước.
   tags:
   - war
   citations:
@@ -6224,7 +6608,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/L%C3%AA_Th%E1%BA%BF_T%C3%B4ng
   difficulty: 3
 - slug: vn-cam-chua-bau-1600
-  title: 'Cam: Chúa Bầu'
+  title: Nguyễn Hoàng xưng Chúa, chấm dứt cống nạp cho Trịnh
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6236,7 +6620,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1600
-  summary: 'Cam: Chúa Bầu. Vào năm 1600, Nguyễn Hoàng chính thức xưng Chúa (về danh chính là "Vương", trong dân gian gọi là "Chúa") và chấm dứt việc nộp thuế khóa hay chi viện binh lực cho chúa Trịnh.'
+  summary: Vào năm 1600, Nguyễn Hoàng chính thức xưng Chúa (về danh chính là "Vương", trong dân gian gọi là "Chúa") và chấm dứt việc nộp thuế khóa hay chi viện binh lực cho chúa Trịnh.
   tags:
   - politics
   citations:
@@ -6244,7 +6628,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-do-nguoi-chiem-thanh-lan-chiem-bien-ai-chua-nguyen-hoan-1611
-  title: Do người Chiêm Thành lấn chiếm biên ải, chúa Nguyễn Hoàng đã sai viên tướng gốc Chăm là
+  title: Nguyễn Hoàng lập phủ Phú Yên, phong Văn Phong lưu thủ
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6304,7 +6688,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Tr%C3%A1ng
   difficulty: 3
 - slug: vn-vua-chiem-thanh-po-rome-cuoi-cong-nu-ngoc-khoa-con-gai-1631
-  title: Vua Chiêm Thành Po Romê cưới Công nữ Ngọc Khoa, con gái thứ ba của chúa Sãi Nguyễn Phúc
+  title: Vua Chiêm Po Romê cưới công nữ Ngọc Khoa
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6324,7 +6708,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Champa
   difficulty: 3
 - slug: vn-khi-nha-minh-mat-1644-cac-vua-nam-minh-tan-du-nha-minh-1644
-  title: Khi nhà Minh mất (1644), các vua Nam Minh - tàn dư nhà Minh - vẫn ủng hộ họ Mạc
+  title: Các vua Nam Minh vẫn ủng hộ họ Mạc sau khi nhà Minh sụp đổ
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6336,7 +6720,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1644
-  summary: Khi nhà Minh mất (1644), các vua Nam Minh - tàn dư nhà Minh - vẫn ủng hộ họ Mạc.
+  summary: Khi nhà Minh mất năm 1644, các vua Nam Minh — tàn dư nhà Minh — vẫn tiếp tục ủng hộ họ Mạc.
   tags:
   - politics
   citations:
@@ -6344,7 +6728,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Southern_Ming
   difficulty: 3
 - slug: vn-co-nhung-giai-doan-bat-dau-tu-nam-1651-quan-nguyen-da-c-1651
-  title: Có những giai đoạn, bắt đầu từ năm 1651, quân Nguyễn đã chủ động phản công vượt sông
+  title: Quân Nguyễn phản công vượt sông Gianh đánh Trịnh
   era: phan-tranh
   type: battle
   historical_status: established
@@ -6364,7 +6748,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-vua-chiem-la-ba-tranh-xam-pham-bien-canh-chua-hien-nguy-1653
-  title: Vua Chiêm là Bà Tranh xâm phạm biên cảnh, chúa Hiền (Nguyễn Phúc Tần) sai người đánh dẹp
+  title: Vua Bà Tranh xâm phạm biên giới; lập 2 phủ mới
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6424,7 +6808,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty
   difficulty: 3
 - slug: vn-vua-cham-ten-ba-tranh-da-tan-cong-vao-phu-dien-ninh-va-1692
-  title: Vua Chăm tên Bà Tranh đã tấn công vào phủ Diên Ninh và dinh Bình Khang tức vùng Diên
+  title: Nguyễn Hữu Cảnh đánh bại vua Bà Tranh tại Diên Khánh
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6464,7 +6848,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Principality_of_Thu%E1%BA%ADn_Th%C3%A0nh
   difficulty: 3
 - slug: vn-phuc-khoat-ra-lenh-truy-thu-thue-cua-ca-nhung-nguoi-bo-1741
-  title: Phúc Khoát ra lệnh truy thu thuế của cả những người bỏ trốn
+  title: Phúc Khoát truy thu thuế cả người bỏ trốn
   era: phan-tranh
   type: economic_event
   historical_status: established
@@ -6476,7 +6860,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1741
-  summary: Phúc Khoát ra lệnh truy thu thuế của cả những người bỏ trốn.
+  summary: Năm 1741, chúa Trịnh Phúc Khoát ra lệnh truy thu thuế của cả những người bỏ trốn.
   tags:
   - politics
   citations:
@@ -6504,7 +6888,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1765
   difficulty: 3
 - slug: vn-bao-cao-ve-viec-tay-son-lap-6-don-tren-vung-thuong-dao-1771
-  title: Báo cáo về việc Tây Sơn lập 6 đồn trên vùng Thượng đạo từ năm trước (1771)
+  title: Tây Sơn lập 6 đồn trên vùng Thượng đạo
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6517,7 +6901,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1771
-  summary: Báo cáo về việc Tây Sơn lập 6 đồn trên vùng Thượng đạo từ năm trước (1771)
+  summary: Tây Sơn lập 6 đồn trên vùng Thượng đạo từ năm trước (1771).
   tags:
   - politics
   citations:
@@ -6559,7 +6943,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1774
-  summary: Quân Trịnh đến Bắc Bố Chính.
+  summary: Quân Trịnh tiến vào Bắc Bố Chính năm 1774 trong các đợt giao tranh với Tây Sơn.
   tags:
   - war
   citations:
@@ -6672,7 +7056,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1777
   difficulty: 3
 - slug: vn-nguyen-nhac-xung-hoang-de-dat-nien-hieu-thai-duc-lap-le-1778
-  title: Nguyễn Nhạc xưng Hoàng đế, đặt niên hiệu Thái Đức, lập lên nhà Tây Sơn, đặt kinh đô tại
+  title: Nguyễn Nhạc xưng Hoàng đế, lập nhà Tây Sơn
   era: phan-tranh
   type: cultural_event
   historical_status: established
@@ -6714,7 +7098,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1778
   difficulty: 3
 - slug: vn-nguyen-anh-duoc-tuong-do-thanh-nhan-nhon-don-va-lap-lam-1778
-  title: Nguyễn Ánh được tướng Đỗ Thanh Nhân (Nhơn) đón và lập làm chúa Nguyễn mới (1778)
+  title: Nguyễn Ánh được lập làm chúa Nguyễn mới
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6727,7 +7111,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 3 năm 1778
-  summary: Nguyễn Ánh được tướng Đỗ Thanh Nhân (Nhơn) đón và lập làm chúa Nguyễn mới (1778)
+  summary: Năm 1778, tướng Đỗ Thanh Nhân đón Nguyễn Ánh và lập ông làm chúa Nguyễn mới.
   tags:
   - politics
   citations:
@@ -6757,7 +7141,7 @@ events:
   difficulty: 3
   status_note: Nguồn niên biểu ghi 1777; các tài liệu khác ghi tháng 1/1780. Năm 1780 được giữ làm ngày chuẩn với mức chắc chắn tranh cãi.
 - slug: vn-andre-ton-thu-ngay-1-7-1784-noi-co-tu-10-000-den-12-000-1784
-  title: Andre Tôn (thư ngày 1/7/1784) nói có từ 10.000 đến 12.000 người chết
+  title: Thư Andre Tôn ước tính 10.000–12.000 người chết
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6769,7 +7153,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1784
-  summary: Andre Tôn (thư ngày 1/7/1784) nói có từ 10.000 đến 12.000 người chết.
+  summary: Andre Tôn trong thư ngày 1/7/1784 ước tính có từ 10.000 đến 12.000 người chết.
   tags:
   - politics
   citations:
@@ -6797,7 +7181,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Battle_of_R%E1%BA%A1ch_G%E1%BA%A7m-Xo%C3%A0i_M%C3%BAt
   difficulty: 3
 - slug: vn-nho-viet-nam-vao-cuoi-the-ky-18-1786
-  title: Nhỏ Việt Nam vào cuối thế kỷ 18
+  title: Tây Sơn tiến quân ra Bắc tiêu diệt chúa Trịnh
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6810,7 +7194,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 1786
-  summary: Nhỏ Việt Nam vào cuối thế kỷ 18. Đạo quân Tây Sơn dưới sự thống lĩnh của Nguyễn Huệ tiến quân ra bắc vào năm 1786 để tiêu diệt chúa Trịnh là Trịnh Khải.
+  summary: Đạo quân Tây Sơn dưới sự thống lĩnh của Nguyễn Huệ tiến quân ra bắc vào năm 1786 để tiêu diệt chúa Trịnh là Trịnh Khải.
   tags:
   - war
   citations:
@@ -6839,7 +7223,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1786
   difficulty: 3
 - slug: vn-ong-cu-nguyen-hue-lam-tong-chi-huy-danh-ra-bac-1786
-  title: Ông cử Nguyễn Huệ làm tổng chỉ huy đánh ra Bắc
+  title: Nguyễn Huệ được cử làm tổng chỉ huy đánh ra Bắc
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6852,7 +7236,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 3 năm 1786
-  summary: Ông cử Nguyễn Huệ làm tổng chỉ huy đánh ra Bắc.
+  summary: Nguyễn Huệ được cử làm tổng chỉ huy đạo quân Tây Sơn đánh ra Bắc năm 1786.
   tags:
   - politics
   citations:
@@ -6881,7 +7265,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1787
   difficulty: 3
 - slug: vn-tai-cung-dinh-cua-vua-louis-xvi-ba-da-loc-da-lam-trung-1787
-  title: Tại cung đình của vua Louis XVI, Bá Đa Lộc đã làm trung gian đàm phán bản Hiệp ước
+  title: Bá Đa Lộc đàm phán Hiệp ước Versailles với Pháp
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6902,7 +7286,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Louis_XVI
   difficulty: 3
 - slug: vn-nguyen-nhac-tu-bo-de-hieu-chi-xung-tay-son-vuong-1788
-  title: Nguyễn Nhạc từ bỏ đế hiệu, chỉ xưng Tây Sơn vương
+  title: Nguyễn Nhạc từ bỏ đế hiệu, xưng Tây Sơn vương
   era: phan-tranh
   type: cultural_event
   historical_status: established
@@ -6915,7 +7299,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 1 năm 1788
-  summary: Nguyễn Nhạc từ bỏ đế hiệu, chỉ xưng Tây Sơn vương.
+  summary: Năm 1788, Nguyễn Nhạc từ bỏ đế hiệu, chỉ xưng Tây Sơn vương.
   tags:
   - culture
   citations:
@@ -6923,7 +7307,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Nh%E1%BA%A1c
   difficulty: 3
 - slug: vn-le-chieu-thong-da-bo-kinh-do-luu-vong-1788
-  title: Lê Chiêu Thống đã bỏ kinh đô lưu vong
+  title: Lê Chiêu Thống bỏ kinh đô lưu vong
   era: phan-tranh
   type: political_change
   historical_status: established
@@ -6936,7 +7320,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1788
-  summary: Lê Chiêu Thống đã bỏ kinh đô lưu vong.
+  summary: Trong bối cảnh quân Tây Sơn tiến công ra Bắc, vua Lê Chiêu Thống bỏ kinh đô lưu vong năm 1788.
   tags:
   - politics
   citations:
@@ -6944,7 +7328,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1788
   difficulty: 3
 - slug: vn-gras-de-preville-thuyen-truong-tau-pandour-cua-phap-o-g-1788
-  title: Gras de Préville, thuyền trưởng tàu Pandour của Pháp ở Gia Định năm 1788 đã viết về
+  title: Thuyền trưởng Pháp Gras de Préville nhận định về Tây Sơn
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6965,7 +7349,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1788
   difficulty: 3
 - slug: vn-trua-mong-5-tet-ky-dau-1789-quan-tay-son-tien-vao-thang-1789
-  title: Trưa mồng 5 Tết Kỷ Dậu – 1789, quân Tây Sơn tiến vào Thăng Long
+  title: Quân Tây Sơn tiến vào Thăng Long
   era: phan-tranh
   type: military_campaign
   historical_status: established
@@ -6978,7 +7362,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 2 năm 1789
-  summary: Trưa mồng 5 Tết Kỷ Dậu – 1789, quân Tây Sơn tiến vào Thăng Long.
+  summary: Trưa mồng 5 Tết Kỷ Dậu (1789), quân Tây Sơn tiến vào Thăng Long sau chiến thắng Ngọc Hồi – Đống Đa.
   tags:
   - war
   citations:
@@ -7082,7 +7466,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1793
-  summary: Nguyễn Ánh đem quân đánh Nguyễn Nhạc.
+  summary: Năm 1793, Nguyễn Ánh đem quân đánh Nguyễn Nhạc.
   tags:
   - war
   citations:
@@ -7102,7 +7486,7 @@ events:
     certainty: established
     calendar: gregorian
     display: năm 1800
-  summary: Nguyễn Ánh chiếm được Quy Nhơn, tướng Vũ Tuấn đầu hàng.
+  summary: Năm 1800, Nguyễn Ánh chiếm được Quy Nhơn, tướng Vũ Tuấn đầu hàng.
   tags:
   - politics
   citations:
@@ -7233,7 +7617,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Phan_B%C3%A1_V%C3%A0nh%27s_Rebellion
   difficulty: 3
 - slug: vn-khi-le-van-duyet-tu-tran-vua-minh-menh-dem-quan-chiem-k-1832
-  title: Khi Lê Văn Duyệt từ trần, vua Minh Mệnh đem quân chiếm khu tự trị Thuận Thành Trấn, trừng
+  title: Minh Mệnh xóa tự trị Thuận Thành Trấn sau khi Lê Văn Duyệt mất
   era: nha-nguyen-doc-lap
   type: military_campaign
   historical_status: established
@@ -7458,7 +7842,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_dynasty
   difficulty: 3
 - slug: vn-hoa-uoc-giap-than-ket-thuc-chien-tranh-phap-dai-nam-tri-1884
-  title: Hòa ước Giáp Thân, kết thúc Chiến tranh Pháp–Đại Nam, triều đình nhà Nguyễn chấp nhận sự
+  title: "Hòa ước Giáp Thân: triều Nguyễn chấp nhận bảo hộ Pháp"
   era: thuoc-dia
   type: military_campaign
   historical_status: established
@@ -7990,7 +8374,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
-  title: Việt Nam Dân chủ Cộng hòa và Pháp ký Hiệp định sơ bộ cho 15.000 quân Pháp ra Bắc thay thế
+  title: "Hiệp định sơ bộ 1946: 15.000 quân Pháp ra Bắc thay Tưởng Giới Thạch"
   era: khang-chien
   type: treaty
   historical_status: established
@@ -8032,7 +8416,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Operation_L%C3%A9a
   difficulty: 3
 - slug: vn-cuoc-chien-dau-giua-viet-minh-va-quan-phap-da-ket-thuc-1947
-  title: Cuộc chiến đấu giữa Việt Minh và quân Pháp đã kết thúc bằng cuộc rút chạy của đại bộ phận
+  title: Quân Pháp rút khỏi Việt Bắc sau chiến dịch
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -8281,7 +8665,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Operation_Passage_to_Freedom
   difficulty: 3
 - slug: vn-lien-minh-seato-duoc-lap-ra-nham-muc-dich-ngan-chan-su-1954
-  title: Liên minh SEATO được lập ra nhằm mục đích ngăn chặn sự bành trướng của chủ nghĩa Cộng sản
+  title: Liên minh SEATO được thành lập
   era: khang-chien
   type: diplomatic_event
   historical_status: established
@@ -8671,7 +9055,7 @@ events:
     certainty: established
     calendar: gregorian
     display: tháng 11 năm 1963
-  summary: Đảo chính lật đổ chính quyền Ngô Đình Diệm.
+  summary: Cuộc đảo chính lật đổ chính quyền Ngô Đình Diệm.
   tags:
   - politics
   citations:
@@ -8763,7 +9147,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Kh%C3%A1nh
   difficulty: 3
 - slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-vinh-bac-bo-cho-phep-t-1964
-  title: Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ, cho phép tổng thống sử dụng quân đội tại
+  title: Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -8868,7 +9252,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Battle_of_%C4%90%E1%BB%93ng_Xo%C3%A0i
   difficulty: 3
 - slug: vn-my-bat-dau-dua-quan-vao-tham-chien-tai-mien-nam-viet-na-1965
-  title: Mỹ bắt đầu đưa quân vào tham chiến tại miền Nam Việt Nam với 3.500 lính thủy quân lục
+  title: Mỹ đưa quân tham chiến trực tiếp tại miền Nam
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -8965,7 +9349,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 11 năm 1966
-  summary: Chiến dịch Attleboro tại phía tây bắc Dầu Tiếng.
+  summary: Chiến dịch Attleboro tại phía tây bắc Dầu Tiếng là một chiến dịch của quân Mỹ và Quân lực Việt Nam Cộng hòa trong chiến tranh Việt Nam.
   tags:
   - war
   citations:
@@ -8986,7 +9370,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 3 năm 1966
-  summary: Chiến dịch Masher/White Wing tại Bồng Sơn, An Lão (Bình Định)
+  summary: Chiến dịch Masher/White Wing tại Bồng Sơn, An Lão (Bình Định) là chiến dịch của quân Mỹ và Quân lực Việt Nam Cộng hòa trong chiến tranh Việt Nam.
   tags:
   - war
   citations:
@@ -9078,7 +9462,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnamization
   difficulty: 3
 - slug: vn-tong-thong-johnson-tuyen-bo-cham-dut-nem-bom-mien-bac-v-1968
-  title: Tổng thống Johnson tuyên bố chấm dứt ném bom miền Bắc Việt Nam, sẵn sàng đàm phán để chấm
+  title: Johnson tuyên bố ngừng ném bom miền Bắc, sẵn sàng đàm phán
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -9223,7 +9607,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_B%C3%ACnh
   difficulty: 3
 - slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-doi-tong-thong-phai-du-1973
-  title: Quốc hội Mỹ thông qua nghị quyết đòi tổng thống phải được chấp thuận của Quốc hội 90 ngày
+  title: Quốc hội Mỹ thông qua nghị quyết hạn chế tổng thống
   era: khang-chien
   type: political_change
   historical_status: established
@@ -9467,7 +9851,7 @@ events:
     certainty: approximate
     calendar: gregorian
     display: tháng 10 năm 1975
-  summary: Sở chỉ huy quân đoàn 2 QLVNCH rút khỏi Nha Trang. Tây Nguyên hoàn toàn nằm trong quyền kiểm soát của QGP.
+  summary: Sở chỉ huy quân đoàn 2 QLVNCH rút khỏi Nha Trang; Tây Nguyên hoàn toàn nằm trong quyền kiểm soát của Quân giải phóng.
   tags:
   - war
   citations:
@@ -9475,7 +9859,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-nguyen-thanh-trung-lai-may-bay-f-5e-nem-bom-dinh-doc-la-1975
-  title: Nguyễn Thành Trung lái máy bay F-5E ném bom Dinh Độc Lập
+  title: Nguyễn Thành Trung ném bom Dinh Độc Lập bằng F-5E
   era: thong-nhat-doi-moi
   type: political_change
   historical_status: established
@@ -9488,7 +9872,7 @@ events:
     certainty: established
     calendar: gregorian
     display: tháng 4 năm 1975
-  summary: Nguyễn Thành Trung lái máy bay F-5E ném bom Dinh Độc Lập.
+  summary: Phi công Nguyễn Thành Trung lái máy bay F-5E ném bom Dinh Độc Lập trong những ngày cuối của chiến dịch Hồ Chí Minh.
   tags:
   - technology
   citations:
@@ -9544,16 +9928,33 @@ events:
   date:
     start:
       year: 1979
-    end: null
-    precision: year
+      month: 2
+      day: 17
+    end:
+      year: 1979
+      month: 3
+      day: 16
+    precision: range
     certainty: established
     calendar: gregorian
-    display: năm 1979
-  summary: Chiến tranh biên giới 1979, hay thường được gọi là Chiến tranh biên giới Việt – Trung năm 1979, là một cuộc chiến ngắn nhưng khốc liệt giữa Trung Quốc và Việt Nam, diễn ra vào ngày 17 tháng 2 năm 1979 (ngày 21 tháng Giêng năm Kỷ Mùi âm lịch) khi Trung Quốc đưa quân tấn công Việt Nam trên toàn tuyến biên giới giữa 2 nước.
+    display: 17 tháng 2 – 16 tháng 3 năm 1979
+  summary: "Từ ngày 17 tháng 2 đến ngày 16 tháng 3 năm 1979, Trung Quốc mở cuộc tấn công trên tuyến biên giới Việt – Trung; giao tranh kết thúc khi Trung Quốc đơn phương tuyên bố rút quân sau khoảng một tháng."
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-hoover-org-022
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: "Opening analytical summary, paragraphs on the outbreak and duration of the war"
+    note: "Bài nghiên cứu của Hoover xác nhận cuộc chiến bắt đầu sáng 17/2/1979 và Trung Quốc đơn phương ngừng bắn/rút quân ngày 16/3/1979."
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Sino-Vietnamese_War
   difficulty: 3
 - slug: vn-ke-hoach-cm-12-1981

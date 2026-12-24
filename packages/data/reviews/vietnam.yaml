@@ -586,63 +586,102 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-japanese-coup-1945
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
-- slug: vn-august-revolution-1945
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
-- slug: vn-independence-declaration-1945
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
-- slug: vn-national-assembly-1946
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
-  batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
-- slug: vn-first-indochina-war-1946
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: day-level date established from JACAR archival record"
+  questions: []
+- slug: vn-august-revolution-1945
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: month-level revolutionary sequence retained; unsupported narrative detail removed"
+  questions: []
+- slug: vn-independence-declaration-1945
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: exact day established and interpretive comparison removed"
+  questions: []
+- slug: vn-national-assembly-1946
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: corrected identity/date from general election to first assembly session"
+  questions: []
+- slug: vn-first-indochina-war-1946
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: day-level outbreak date established from NARA chronology"
   questions: []
 - slug: vn-dien-bien-phu-1954
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: month changed to established 13 March–7 May 1954 range"
   questions: []
 - slug: vn-geneva-accords-1954
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: cessation-of-hostilities agreement dated 20 July; final declaration remains a separate 21 July instrument"
   questions: []
 - slug: vn-hanoi-liberated-1954
   status: not_reviewed
@@ -664,52 +703,89 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-ho-chi-minh-trail-1959
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: unsupported January date corrected to May 1959"
   questions: []
 - slug: vn-nlf-founded-1960
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: type corrected from battle to political_change and exact founding date established"
   questions: []
 - slug: vn-agent-orange-1961
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: partially_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
+  assessments:
+    identity: questionable
+    date: consistent
+    content: rewritten
+    type: confirmed
+    sources: gaps_documented
+    historical_status: consistent
+  notes: "phase-5 batch 1: FRUS confirms December 1961 authorization/preparation for defoliant operations but not that this was the first use of Agent Orange specifically"
+  questions:
+  - "When was Agent Orange itself first sprayed in Vietnam, and should this event instead be retitled to the broader herbicide/Ranch Hand program?"
 - slug: vn-gulf-of-tonkin-1964
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: disputed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: disputed_documented
+    content: rewritten
+    type: ambiguous
+    sources: claim_assessed
+    historical_status: corrected
+  notes: "phase-5 batch 1: documented disagreement over the alleged 4 August second attack is preserved; type vocabulary lacks a precise military-incident category"
   questions: []
 - slug: vn-rolling-thunder-1965
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: first mission date corrected to 2 March 1965"
   questions: []
 - slug: vn-tet-offensive-1968
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: opening date corrected to 31 January 1968"
   questions: []
 - slug: vn-khe-sanh-1968
   status: not_reviewed
@@ -720,44 +796,74 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-my-lai-1968
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: exact date corrected to 16 March 1968 using the Peers report"
   questions: []
 - slug: vn-paris-accords-1973
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: signing date corrected to 27 January 1973"
   questions: []
 - slug: vn-fall-of-saigon-1975
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: exact day established; title made less dependent on one commemorative vocabulary"
   questions: []
 - slug: vn-reunification-1976
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: exact 2 July 1976 National Assembly resolution date established"
   questions: []
 - slug: vn-cambodia-invasion-1978
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: confirmed
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: invasion start corrected to 25 December 1978"
   questions: []
 - slug: vn-boat-people-1978
   status: not_reviewed
@@ -768,12 +874,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-doi-moi-1986
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: event identity narrowed to the Sixth Congress that launched the reform line"
   questions: []
 - slug: vn-us-embargo-lifted-1994
   status: content_reviewed
@@ -1021,7 +1133,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 3
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1041,7 +1153,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 3
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1240,7 +1352,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1384,7 +1496,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1411,7 +1523,8 @@ reviews:
   reviewer: ''
   reviewed_at: ''
   batch: 2
-  assessments: {}
+  assessments:
+    content: rewritten
   notes: ''
   questions: []
 - slug: vn-quan-tong-nhan-co-hoi-dem-quan-sang-muon-cuop-nuoc-981
@@ -1507,7 +1620,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1585,7 +1698,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1596,7 +1709,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1615,7 +1728,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1642,7 +1755,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1652,7 +1765,8 @@ reviews:
   reviewer: ''
   reviewed_at: ''
   batch: 2
-  assessments: {}
+  assessments:
+    content: rewritten
   notes: ''
   questions: []
 - slug: vn-su-kien-noi-bat-nhat-dien-ra-tren-dat-quang-tay-vao-cuo-1075
@@ -1661,7 +1775,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1804,7 +1918,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1909,7 +2023,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1950,7 +2064,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -1972,7 +2086,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2007,7 +2121,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2057,7 +2171,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2077,7 +2191,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2107,7 +2221,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2118,7 +2232,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2129,7 +2243,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2159,7 +2273,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2170,7 +2284,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     type: corrected
     identity: confirmed
     sources: referenced
@@ -2182,7 +2296,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2204,7 +2318,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2215,7 +2329,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2226,7 +2340,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2254,7 +2368,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2265,7 +2379,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2276,7 +2390,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2296,7 +2410,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2307,7 +2421,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2335,7 +2449,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2355,7 +2469,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2386,7 +2500,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2406,7 +2520,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2453,7 +2567,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2486,7 +2600,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2514,7 +2628,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2525,7 +2639,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2580,7 +2694,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2591,7 +2705,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2602,7 +2716,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2622,7 +2736,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2703,7 +2817,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2722,7 +2836,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2742,7 +2856,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2821,7 +2935,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2852,7 +2966,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2891,7 +3005,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2902,7 +3016,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2933,7 +3047,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2944,7 +3058,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2955,7 +3069,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2966,7 +3080,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -2995,7 +3109,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3015,7 +3129,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3033,7 +3147,8 @@ reviews:
   reviewer: ''
   reviewed_at: ''
   batch: 2
-  assessments: {}
+  assessments:
+    content: rewritten
   notes: ''
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
@@ -3052,7 +3167,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3118,7 +3233,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3136,7 +3251,8 @@ reviews:
   reviewer: ''
   reviewed_at: ''
   batch: 2
-  assessments: {}
+  assessments:
+    content: rewritten
   notes: ''
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
@@ -3161,7 +3277,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3180,7 +3296,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3200,7 +3316,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3220,7 +3336,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3231,7 +3347,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3242,7 +3358,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3253,7 +3369,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3264,7 +3380,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3313,7 +3429,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3324,7 +3440,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 2
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3355,7 +3471,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: null
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3391,7 +3507,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: null
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3493,7 +3609,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3763,7 +3879,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3782,7 +3898,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -3918,7 +4034,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -4108,7 +4224,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     identity: confirmed
     sources: referenced
@@ -4162,7 +4278,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     identity: confirmed
     sources: referenced
@@ -4215,7 +4331,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     identity: confirmed
     sources: referenced
@@ -4260,7 +4376,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -4271,7 +4387,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -4329,7 +4445,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     identity: confirmed
     sources: referenced
@@ -4407,7 +4523,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     type: corrected
     identity: confirmed
@@ -4530,7 +4646,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     identity: confirmed
     sources: referenced
   notes: ''
@@ -4541,7 +4657,7 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
+    content: rewritten
     date: corrected
     identity: confirmed
     sources: referenced
@@ -4567,12 +4683,18 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-tranh-bien-gioi-phia-bac-1979
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: "phase-5 batch 1: year-only date corrected to the 17 February–16 March 1979 range"
   questions: []
 - slug: vn-ke-hoach-cm-12-1981
   status: not_reviewed

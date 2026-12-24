@@ -3,6 +3,7 @@ from theo_dong_lich_su_data.pipeline import (
     build_bundle,
     build_events,
     load_bundle,
+    _event_sort_key,
     validate_bundle,
 )
 
@@ -37,15 +38,10 @@ def test_build_events_sorts_by_year() -> None:
 
 
 def test_same_year_events_have_deterministic_order() -> None:
-    # Phase 4: months carry real dates, so multiple events may share a
-    # year+month; ordering must remain deterministic via the slug tiebreaker.
+    # Events may share a year, month, or day; ordering remains deterministic
+    # through the certainty-aware chronological key and slug tiebreaker.
     bundle = load_bundle(DEFAULT_EVENTS_PATH)
-    events = build_bundle(bundle)["events"]
-    keys = [
-        (e["year"], e.get("month") or 0, e["slug"])
-        for e in events
-        if isinstance(e.get("year"), int)
-    ]
+    keys = [_event_sort_key(event) for event in build_bundle(bundle)["events"]]
     assert keys == sorted(keys)
 
 
