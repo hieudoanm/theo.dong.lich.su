@@ -40,6 +40,8 @@ def main() -> int:
     args = build_parser().parse_args()
     bundle = load_bundle(args.input)
     result = validate_bundle(bundle)
+    for warning in result.warnings or []:
+        logger.warning("%s", warning)
     if not result.valid:
         for error in result.errors:
             logger.error("%s", error)

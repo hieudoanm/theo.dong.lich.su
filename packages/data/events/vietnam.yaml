@@ -63,15 +63,14 @@ eras:
 - slug: thong-nhat-doi-moi
   title: Thống nhất và đổi mới
   start_year: 1975
-  end_year: 2022
+  end_year: 2026
   summary: Từ thống nhất đất nước đến Đổi Mới và hội nhập quốc tế.
 events:
 
 - slug: vn-van-lang-2879
   title: Nhà nước Văn Lang
   year: -2879
-  month: 1
-  date_label: tháng 1 năm 2879 TCN
+  date_label: năm 2879 TCN
   era: van-lang-au-lac
   summary: Truyền thuyết kể rằng các vua Hùng đã thành lập nhà nước Văn Lang sơ khai.
   tags:
@@ -83,8 +82,7 @@ events:
 - slug: vn-dong-son-culture-700
   title: Nền văn hóa đồng thau Đông Sơn
   year: -700
-  month: 1
-  date_label: tháng 1 năm 700 TCN
+  date_label: năm 700 TCN
   era: van-lang-au-lac
   summary: Văn hóa Đông Sơn phát triển rực rỡ với những chiếc trống đồng chạm khắc tinh xảo.
   tags:
@@ -236,8 +234,7 @@ events:
 - slug: vn-khuc-thua-du-905
   title: Họ Khúc giành quyền tự chủ
   year: 905
-  month: 1
-  date_label: tháng 1 năm 905
+  date_label: năm 905
   era: ngo-dinh-le
   summary: Khúc Thừa Dụ nắm quyền cai trị, chấm dứt quyền kiểm soát trực tiếp của nhà Đường.
   tags:
@@ -429,8 +426,7 @@ events:
 - slug: vn-tran-thai-tong-1225
   title: Trần Thái Tông lên ngôi
   year: 1225
-  month: 1
-  date_label: tháng 1 năm 1225
+  date_label: năm 1225
   era: nha-tran
   summary: "Trần Thái Tông (chữ Hán: 陳太宗, tên thật là Trần Cảnh (陳煚), 10 tháng 7 năm 1218 – 4 tháng 5 năm 1277) là vị hoàng đế đầu tiên của Hoàng triều Trần nước Đại Việt. Ông giữ ngôi từ ngày 10 tháng 1 năm 1226 tới ngày 30 tháng 3 năm 1258, sau đó làm Thái thượng hoàng cho đến khi qua đời năm 1277. Khi ông ra đời, cha ông là Trần Thừa đang là Phụ quốc Thái úy của nhà Lý do có công phò tá vua Huệ Tông trong loạn Quách Bốc."
   tags:
@@ -442,8 +438,7 @@ events:
 - slug: vn-tran-dynasty-1226
   title: Nhà Trần được thành lập
   year: 1226
-  month: 1
-  date_label: tháng 1 năm 1226
+  date_label: năm 1226
   era: nha-tran
   summary: "Nhà Trần (chữ Nôm: 茹陳, chữ Hán: 陳朝, Hán Việt: Trần triều) là một triều đại quân chủ cai trị nước Đại Việt từ năm 1226 đến năm 1400. Đây là triều đại được lưu danh với những chiến công hiển hách trong lịch sử Việt Nam. Triều đại này khởi đầu khi Trần Cảnh lên ngôi vào năm 1226 sau khi được vợ là Lý Chiêu Hoàng nhường ngôi."
   tags:
@@ -533,8 +528,7 @@ events:
 - slug: vn-lam-son-1418
   title: Khởi nghĩa Lam Sơn bắt đầu
   year: 1418
-  month: 2
-  date_label: tháng 2 năm 1418
+  date_label: năm 1418
   era: ho-thuoc-minh
   summary: Lê Lợi phát động khởi nghĩa Lam Sơn chống lại ách thống trị của nhà Minh.
   tags:
@@ -598,8 +592,7 @@ events:
 - slug: vn-le-thanh-tong-1460
   title: Lê Thánh Tông trị vì
   year: 1460
-  month: 6
-  date_label: tháng 6 năm 1460
+  date_label: năm 1460
   era: nha-le-so
   summary: "Lê Thánh Tông (chữ Hán: 黎聖宗 25 tháng 8 năm 1442 – 3 tháng 3 năm 1497), tên huý là Lê Tư Thành (黎思誠), là vị hoàng đế thứ năm của vương triều Lê sơ trong lịch sử Việt Nam, trị vì từ năm 1460 đến khi băng hà vào năm 1497, là vị vua tại vị lâu nhất thời Lê sơ và lâu thứ hai trong cả triều đại Hậu Lê chỉ sau Lê Hiển Tông với 46 năm (1740 - 1786)."
   tags:
@@ -611,8 +604,7 @@ events:
 - slug: vn-hong-duc-code-1483
   title: Ban hành luật Hồng Đức
   year: 1483
-  month: 1
-  date_label: tháng 1 năm 1483
+  date_label: năm 1483
   era: nha-le-so
   summary: Bộ luật Hồng Đức được ban hành và trở thành một trong những bộ luật quan trọng nhất của Việt Nam.
   tags:
@@ -637,8 +629,7 @@ events:
 - slug: vn-nguyen-lords-1558
   title: Chúa Nguyễn vào Nam
   year: 1558
-  month: 1
-  date_label: tháng 1 năm 1558
+  date_label: năm 1558
   era: phan-tranh
   summary: Nguyễn Hoàng được cử vào trấn giữ phía Nam, đặt nền móng cho các chúa Nguyễn.
   tags:
@@ -650,8 +641,7 @@ events:
 - slug: vn-trinh-nguyen-war-1627
   title: Chiến tranh Trịnh-Nguyễn bắt đầu
   year: 1627
-  month: 1
-  date_label: tháng 1 năm 1627
+  date_label: năm 1627
   era: phan-tranh
   summary: "Trịnh – Nguyễn phân tranh (chữ Hán: 鄭阮紛爭) là thời kỳ phân chia lãnh thổ giữa chế độ \"vua Lê chúa Trịnh\" ở phía Bắc sông Gianh (Đàng Ngoài) và chúa Nguyễn cai trị ở miền Nam (Đàng Trong), mở đầu khi Trịnh Tráng đem quân đánh Nguyễn Phúc Nguyên năm 1627 và kết thúc vào năm 1777 khi chúa Nguyễn sụp đổ."
   tags:
@@ -688,8 +678,7 @@ events:
 - slug: vn-tay-son-phu-xuan-1776
   title: Tây Sơn chiếm Phú Xuân
   year: 1776
-  month: 1
-  date_label: tháng 1 năm 1776
+  date_label: năm 1776
   era: phan-tranh
   summary: Lực lượng Tây Sơn chiếm được kinh thành Phú Xuân của chúa Nguyễn.
   tags:
@@ -717,7 +706,8 @@ events:
   month: 1
   date_label: tháng 1 năm 1789
   era: phan-tranh
-  summary: "Trận Ngọc Hồi – Đống Đa (hay Chiến thắng Kỷ Dậu) là tên gọi do các nhà sử học Việt Nam dành cho loạt trận đánh chống ngoại xâm thắng lợi của nước Đại Việt thời Tây Sơn do vua Quang Trung lãnh đạo vào đầu năm Kỷ Dậu 1789, đánh tan đội quân Nhà Thanh do Tôn Sĩ Nghị chỉ huy tràn vào lãnh thổ Đại Việt do sự cầu viện của vua Lê Chiêu Thống nhà Hậu Lê (ngoài ra Nguyễn Ánh ở Nam bộ cũng hỗ trợ quân Thanh bằng cách thuyền"
+  summary: "Trận Ngọc Hồi – Đống Đa (hay Chiến thắng Kỷ Dậu) là tên gọi do các nhà sử học Việt Nam dành cho loạt trận đánh chống ngoại xâm thắng lợi của nước Đại Việt thời Tây Sơn do vua Quang Trung lãnh đạo vào đầu năm Kỷ Dậu 1789, đánh tan đội quân Nhà Thanh do Tôn Sĩ Nghị chỉ huy tràn vào lãnh thổ Đại Việt do sự cầu viện của vua Lê Chiêu Thống nhà Hậu Lê (ngoài ra Nguyễn Ánh ở Nam bộ cũng hỗ trợ quân Thanh bằng cách thuyền chở lương thực tiếp tế cho đội quân này)
+Trận Ngọc Hồi - Khương Thượng - Đống Đa là chiến thắng quân sự tiêu biểu, thể hiện tài năng cầm quân của hoàng đế Quang Trung nhà Tây Sơn."
   tags:
   - war
   sources:
@@ -935,7 +925,7 @@ events:
   month: 5
   date_label: tháng 5 năm 1941
   era: thuoc-dia
-  summary: "Việt Nam Độc lập Đồng minh (tên chính thức trong Nghị quyết Hội nghị lần thứ VIII Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương) hay Việt Nam Độc lập Đồng minh Hội, gọi tắt là Việt Minh, là liên minh chính trị cánh tả mang danh nghĩa dân tộc chủ nghĩa do Đảng Cộng sản Đông Dương thành lập ngày 19 tháng 5 năm 1941 với mục đích công khai là \"liên hiệp tất cả các tầng lớp nhân dân, các đảng phái cách mạng, các đoàn"
+  summary: "Ngày 19 tháng 5 năm 1941, Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương quyết định thành lập Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh), mở đầu thời kỳ đấu tranh vũ trang giành độc lập."
   tags:
   - politics
   sources:
@@ -1130,7 +1120,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1965
   era: khang-chien
-  summary: "Chiến tranh Việt Nam, Chiến tranh Đông Dương lần thứ hai, hay Cuộc kháng chiến chống Mỹ cứu nước theo cách gọi ở Việt Nam, là cuộc xung đột diễn ra tại Việt Nam, Lào và Campuchia từ ngày 1 tháng 11 năm 1955 đến ngày 30 tháng 4 năm 1975 khi chính phủ Việt Nam Cộng hòa đầu hàng chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam."
+  summary: "Năm 1965, Mỹ bắt đầu đổ quân chiến đấu trực tiếp vào miền Nam Việt Nam, đánh dấu bước leo thang lớn của chiến tranh."
   tags:
   - war
   sources:
@@ -1309,7 +1299,7 @@ events:
   year: 2017
   date_label: năm 2017
   era: thong-nhat-doi-moi
-  summary: "VinFast (hay VinFast JSC; viết tắt: VF, tên đầy đủ: Công ty cổ phần sản xuất và kinh doanh VinFast, tên cũ: Công ty TNHH Sản xuất và Kinh doanh VinPatt; sau đó đổi tên thành Công ty Cổ phần Sản xuất và Kinh doanh VinFast (tên tiếng Anh: VinFast Trading and Production Joint Stock Company, viết tắt: VinFast JSC hoặc VFTP) ngày 17/6/2026 và đến tháng 10 cùng năm đổi thành Công ty Cổ phần Sản xuất, Đầu tư và Phát triển"
+  summary: "VinFast (hay VinFast JSC; viết tắt: VF, tên đầy đủ: Công ty cổ phần sản xuất và kinh doanh VinFast, tên cũ: Công ty TNHH Sản xuất và Kinh doanh VinPatt; sau đó đổi tên thành Công ty Cổ phần Sản xuất và Kinh doanh VinFast (tên tiếng Anh: VinFast Trading and Production Joint Stock Company, viết tắt: VinFast JSC hoặc VFTP) ngày 17/6/2026 và đến tháng 10 cùng năm đổi thành Công ty Cổ phần Sản xuất, Đầu tư và Phát triển Tương Lai, tên tiếng Anh Future Production, Investment and Development Joint Stock Company, viết tắt Future VN JSC) là một công ty đa quốc gia chuyên về sản xuất ô tô và xe máy điện"
   tags:
   - technology
   sources:
@@ -1371,7 +1361,7 @@ events:
   year: -23000
   date_label: 23000 TCN
   era: tien-su
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: Kỹ nghệ Ngườm là một kỹ nghệ chế tác công cụ lao động từ đá của người nguyên thủy thời hậu kỳ Đá cũ.
   tags:
   - culture
   sources:
@@ -1455,7 +1445,7 @@ events:
   year: -3000
   date_label: 3000 TCN
   era: tien-su
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Văn hóa Hạ Long là một nền văn hóa tiền sử phát triển ở khu vực vịnh Hạ Long và dải duyên hải Quảng Ninh, với các di chỉ khảo cổ hang động và công cụ đá."
   tags:
   - culture
   sources:
@@ -1542,7 +1532,7 @@ events:
   month: 2
   date_label: tháng 2 năm 179 TCN
   era: bac-thuoc
-  summary: "Năm 179 TCN, ông đánh bại An Dương Vương và sáp nhập Âu Lạc vào lãnh thổ của mình"
+  summary: "Âu Lạc (chữ Hán: 甌貉 hoặc 甌駱; bính âm: Ōu Luò; tiếng Trung thượng cổ tái dựng: *ʔô-râk) là một nhà nước cổ của người Việt cổ bao trùm một phần tỉnh Quảng Tây (Trung Quốc) và vùng Bắc Việt Nam ngày nay."
   tags:
   - war
   sources:
@@ -1581,7 +1571,7 @@ events:
   month: 2
   date_label: tháng 2 năm 100
   era: bac-thuoc
-  summary: "Kỵ binh có hơn 2.000 chiến mã, tượng binh có hơn 100 thớt voi"
+  summary: "Sử sách ghi nhận triều đình thời Đinh có kỵ binh hơn 2.000 chiến mã, tượng binh hơn 100 thớt voi, cho thấy lực lượng quân sự hùng mạnh ngay sau khi thống nhất đất nước."
   tags:
   - politics
   sources:
@@ -1630,7 +1620,7 @@ events:
   year: 175
   date_label: năm 175
   era: bac-thuoc
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Nhà Trần (chữ Nôm: 茹陳, chữ Hán: 陳朝, Hán Việt: Trần triều) là một triều đại quân chủ cai trị nước Đại Việt từ năm 1226 đến năm 1400. Đây là triều đại được lưu danh với những chiến công hiển hách trong lịch sử Việt Nam."
   tags:
   - politics
   sources:
@@ -1655,31 +1645,19 @@ events:
   month: 2
   date_label: tháng 2 năm 192
   era: bac-thuoc
-  summary: "Khu Liên khởi nghĩa, tách quận Nhật Nam thành lập quốc gia Lâm Ấp"
+  summary: "Lâm Ấp (Chữ Hán: 林邑; Bính âm: Lin Yi) là một vương quốc cổ tồn tại từ khoảng năm 192 đến năm 605, với lãnh thổ ban đầu bao gồm vùng đất từ Quảng Bình đến Quảng Nam. Vương quốc này được xem như giai đoạn khởi đầu cho lịch sử Chăm Pa độc lập."
   tags:
   - war
   sources:
   - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Khu_Li%C3%AAn
-- slug: vn-tinh-trang-phan-liet-keo-dai-den-gan-cuoi-the-ky-18-hon-200
-  title: "Tình trạng phân liệt kéo dài đến gần cuối thế kỷ 18, hơn 200 năm (...)"
-  year: 200
-  date_label: năm 200
-  era: bac-thuoc
-  summary: "Tình trạng phân liệt kéo dài đến gần cuối thế kỷ 18, hơn 200 năm (...)"
-  tags:
-  - politics
-  sources:
-  - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/18th_century
 - slug: vn-nha-ly-keo-dai-216-nam-voi-9-doi-vua-216
   title: Nhà Lý kéo dài 216 năm với 9 đời vua
   year: 216
   date_label: năm 216
   era: bac-thuoc
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Nhà Lý (chữ Nôm: 茹李, chữ Hán: 李朝, Hán Việt: Lý triều), đôi khi gọi là nhà Hậu Lý (để phân biệt với triều đại Tiền Lý do Lý Bí thành lập) là một triều đại phong kiến quân chủ Việt Nam. Triều đại này bắt đầu khi Lý Công Uẩn lên ngôi vào tháng 10 âm lịch năm 1009 sau khi giành được quyền lực từ tay nhà Tiền Lê."
   tags:
   - politics
   sources:
@@ -1691,31 +1669,19 @@ events:
   year: 229
   date_label: năm 229
   era: bac-thuoc
-  summary: "Tôn Quyền xưng đế, lập nước Đông Ngô, ly khai nhà Hán"
+  summary: "Nhà Hán là hoàng triều thứ hai trong lịch sử Trung Quốc, do thủ lĩnh khởi nghĩa nông dân Lưu Bang thành lập và được cai trị bởi gia tộc họ Lưu. Tiếp nối nhà Tần (221 TCN – 206 TCN) tồn tại trong một khoảng thời gian ngắn ngủi và thời kỳ Chiến tranh Hán – Sở vô quân chủ, nhà Hán bị gián đoạn tạm thời khi nhiếp chính Vương Mãng tiếm quyền, lập nên nhà Tân (9 – 23)."
   tags:
   - politics
   sources:
   - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Sun_Quan
-- slug: vn-khoi-nghia-ba-trieu-246
-  title: Khởi nghĩa Bà Triệu
-  year: 246
-  date_label: năm 246
-  era: bac-thuoc
-  summary: "Bà Triệu (chữ Hán: 趙婆, còn gọi là Triệu Trinh Nương, Triệu Thị Trinh hay Triệu Quốc Trinh, sinh ngày 8 tháng 11 năm 226 – mất ngày 2 tháng 4 năm 248) là một thủ lĩnh khởi nghĩa ở Việt Nam thế kỷ thứ 3."
-  tags:
-  - war
-  sources:
-  - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/Lady_Tri%E1%BB%87u
 - slug: vn-chien-tranh-tan-ngo-280
   title: Chiến tranh Tấn – Ngô
   year: 280
   date_label: năm 280
   era: bac-thuoc
-  summary: Chiến tranh Tấn – Ngô
+  summary: Chiến tranh Tấn-Ngô 279-280 là cuộc chiến cuối cùng thời Tam Quốc trong lịch sử Trung Quốc. Vua Tây Tấn là Tư Mã Viêm phát động chiến tranh và nhanh chóng tiêu diệt nước Đông Ngô (được hình thành từ đầu thế kỷ 3) chỉ sau một chiến dịch.
   tags:
   - war
   sources:
@@ -1739,7 +1705,7 @@ events:
   year: 436
   date_label: năm 436
   era: bac-thuoc
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Lâm Ấp (Chữ Hán: 林邑; Bính âm: Lin Yi) là một vương quốc cổ tồn tại từ khoảng năm 192 đến năm 605, với lãnh thổ ban đầu bao gồm vùng đất từ Quảng Bình đến Quảng Nam. Vương quốc này được xem như giai đoạn khởi đầu cho lịch sử Chăm Pa độc lập."
   tags:
   - politics
   sources:
@@ -1751,7 +1717,7 @@ events:
   year: 468
   date_label: năm 468
   era: bac-thuoc
-  summary: "Khởi nghĩa Lam Sơn là một cuộc khởi nghĩa trong lịch sử Việt Nam do Lê Lợi lãnh đạo nhằm chống lại sự cai trị của nhà Minh, bắt đầu từ đầu năm 1418 và kết thúc cuối năm 1427 với thắng lợi của Nghĩa quân Lam Sơn cùng sự rút lui về nước của quân Minh sau hội thề Đông Quan. Năm 1407, Đại Minh sáp nhập toàn bộ lãnh thổ Đại Ngu của nhà Hồ, thành lập tỉnh Giao Chỉ."
+  summary: "Năm 468, Lý Trường Nhân (chức An Nam tướng quân) khởi nghĩa ở Giao Châu chống lại sự cai trị của nhà Lưu Tống, xưng đế hiệu và lập nên nước Vạn Xuân; đến năm 471 ông bị quân Lưu Tống đánh bại, giết chết."
   tags:
   - war
   sources:
@@ -1763,39 +1729,13 @@ events:
   year: 479
   date_label: năm 479
   era: bac-thuoc
-  summary: "Tiêu Đạo Thành phế Lưu Chuẩn tự làm vua, thành lập nhà Nam Tề"
+  summary: "Nam Tề (tiếng Trung: 南齊朝; Hán-Việt: Nam Tề triều; bính âm: Nán Qí cháo) (479-502) là triều đại thứ hai của các Nam triều ở Trung Quốc, sau nhà Lưu Tống (420-479) và trước nhà Lương (502-557), thuộc về thời kỳ mà các nhà sử học Trung Quốc gọi là thời kỳ Nam Bắc triều (420-589)."
   tags:
   - politics
   sources:
   - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Emperor_Gao_of_Southern_Qi
-- slug: vn-hien-o-viet-nam-co-khoang-tren-500-di-tich-ve-thoi-dinh-500
-  title: Hiện ở Việt Nam có khoảng trên 500 di tích về thời Đinh
-  year: 500
-  month: 1
-  date_label: tháng 1 năm 500
-  era: bac-thuoc
-  summary: "Di tích thời Đinh là hệ thống các di tích ở Việt Nam có lịch sử hình thành từ thời nhà Đinh hoặc có ở thời đại khác nhưng thờ các nhân vật lịch sử thuộc thời nhà Đinh, triều đại phong kiến tập quyền đầu tiên."
-  tags:
-  - culture
-  sources:
-  - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
-- slug: vn-nam-gianh-duoc-quyen-tu-chu-viet-nam-lai-mat-ve-tay-tru-500
-  title: "Năm giành được quyền tự chủ, Việt Nam lại mất về tay Trung Quốc"
-  year: 500
-  month: 2
-  date_label: tháng 2 năm 500
-  era: bac-thuoc
-  summary: "Sau 500 năm giành được quyền tự chủ, Việt Nam lại mất về tay Trung Quốc"
-  tags:
-  - politics
-  sources:
-  - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/Vietnam
 - slug: vn-tieu-dien-phe-truat-tieu-bao-dung-thanh-lap-nha-luong-502
   title: "Tiêu Diễn phế truất Tiêu Bảo Dung, thành lập nhà Lương"
   year: 502
@@ -1813,7 +1753,7 @@ events:
   year: 542
   date_label: năm 542
   era: bac-thuoc
-  summary: Khởi nghĩa Lý Bí
+  summary: Chiến tranh Tiền Lý - Lương là cuộc chiến bùng nổ từ năm 545 đến năm 550 kéo dài 5 năm do Triệu Quang Phục lãnh đạo chống quân Lương.
   tags:
   - war
   sources:
@@ -1825,7 +1765,7 @@ events:
   year: 602
   date_label: năm 602
   era: bac-thuoc
-  summary: Chiến tranh Tùy–Vạn Xuân
+  summary: "Chiến tranh Tùy–Vạn Xuân là một cuộc xung đột quân sự giữa nhà Tùy của Trung Quốc và nhà Tiền Lý quốc hiệu Vạn Xuân của Việt Nam vào năm 602. Năm 601, Lý Phật Tử bị triệu sang Trung Hoa chầu Tùy Văn Đế."
   tags:
   - war
   sources:
@@ -1850,7 +1790,7 @@ events:
   month: 1
   date_label: tháng 1 năm 618
   era: bac-thuoc
-  summary: Lý Uyên ép Dương Hựu nhường ngôi
+  summary: "Đường Thái Tông (chữ Hán: 唐太宗, 28 tháng 1 năm 598 – 10 tháng 7 năm 649), tên thật Lý Thế Dân (李世民), là vị Hoàng đế thứ hai của triều đại nhà Đường trong lịch sử Trung Quốc, ông trị vì từ năm 626 đến năm 649 với niên hiệu duy nhất là Trinh Quán (貞觀)."
   tags:
   - politics
   sources:
@@ -1863,7 +1803,7 @@ events:
   month: 2
   date_label: tháng 2 năm 618
   era: bac-thuoc
-  summary: Lý Uyên tuyên bố thành lập nhà Đường
+  summary: "Nhà Đường là một hoàng triều trong lịch sử Trung Quốc từ năm 618 đến năm 907. Thành lập bởi gia tộc họ Lý, nhà Đường là triều đại kế tục nhà Tùy (581–618) và là tiền thân của giai đoạn Ngũ đại Thập quốc (907–979)."
   tags:
   - politics
   sources:
@@ -1889,7 +1829,7 @@ events:
   month: 4
   date_label: tháng 4 năm 618
   era: bac-thuoc
-  summary: "Dù vậy, vào năm 618, Đường Cao Tổ đã lật đổ nhà Tùy và lập nên Nhà Đường"
+  summary: "Nhà Đường là một hoàng triều trong lịch sử Trung Quốc từ năm 618 đến năm 907. Thành lập bởi gia tộc họ Lý, nhà Đường là triều đại kế tục nhà Tùy (581–618) và là tiền thân của giai đoạn Ngũ đại Thập quốc (907–979)."
   tags:
   - politics
   sources:
@@ -1901,7 +1841,7 @@ events:
   year: 630
   date_label: năm 630
   era: bac-thuoc
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Văn hóa Óc Eo là một nền văn hóa cổ hình thành và phát triển ở Nam Bộ Việt Nam từ thế kỷ 1 đến thế kỷ 7 sau Công Nguyên. Đây là một nền văn hóa lớn trong lịch sử Việt Nam, gắn liền với đất nước, con người ở vùng châu thổ hạ lưu sông Mê Kông và có quan hệ mật thiết với lịch sử Đông Nam Á cổ đại."
   tags:
   - culture
   sources:
@@ -1925,7 +1865,7 @@ events:
   year: 687
   date_label: năm 687
   era: bac-thuoc
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Lý Tự Tiên (李嗣先, ?-687) là thủ lĩnh cuộc khởi nghĩa tại An Nam chống lại sự đô hộ của nhà Đường năm 687."
   tags:
   - war
   sources:
@@ -2009,7 +1949,7 @@ events:
   year: 866
   date_label: năm 866
   era: bac-thuoc
-  summary: "Năm 866, An Nam được đổi tên thành Tĩnh Hải quân"
+  summary: "Tĩnh Hải (chữ Hán: 靜海) hay Tĩnh Hải quân (chữ Hán: 靜海軍) là một đơn vị phiên trấn do Tiết độ sứ quản lý, được thiết lập từ thời nhà Đường trong lịch sử Trung Quốc, tương ứng với thời Bắc thuộc lần 3 trong lịch sử Việt Nam."
   tags:
   - war
   sources:
@@ -2142,7 +2082,7 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/%C4%90inh_B%E1%BB%99_L%C4%A9nh
 - slug: vn-sang-nam-972-tien-hoang-lai-sai-con-ca-dinh-lien-di-su-972
-  title: "Sang năm 972, Tiên Hoàng lại sai con cả Đinh Liễn đi sứ sang Biện Kinh"
+  title: Đinh Tiên Hoàng sai Đinh Liễn đi sứ sang nhà Tống
   year: 972
   date_label: năm 972
   era: ngo-dinh-le
@@ -2166,11 +2106,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-nam-sau-977-ong-lai-sai-su-sang-mung-vua-tong-moi-la-to-977
-  title: "Năm sau (977), ông lại sai sứ sang mừng vua Tống mới là Tống Thái Tông lên ngôi"
+  title: Đinh Tiên Hoàng sai sứ sang mừng Tống Thái Tông lên ngôi
   year: 977
   date_label: năm 977
   era: ngo-dinh-le
-  summary: "Năm sau (977), ông lại sai sứ sang mừng vua Tống mới là Tống Thái Tông lên ngôi"
+  summary: "Năm 977, Đinh Tiên Hoàng sai sứ giả sang nhà Tống để chúc mừng Tống Thái Tông mới lên ngôi, tiếp tục quan hệ giao hảo giữa hai nước."
   tags:
   - politics
   sources:
@@ -2182,7 +2122,7 @@ events:
   year: 978
   date_label: năm 978
   era: ngo-dinh-le
-  summary: "Năm 978, Đinh Bộ Lĩnh lập con út là Hạng Lang làm thái tử"
+  summary: "Đinh Tiên Hoàng (chữ Hán: 丁先皇; 22 tháng 3 năm 924 – tháng 10 năm 979), tên húy là Đinh Bộ Lĩnh (丁部領)), là vị hoàng đế sáng lập triều đại nhà Đinh, nước Đại Cồ Việt trong lịch sử Việt Nam. Ông là người có công đánh dẹp loạn 12 sứ quân, thống nhất giang sơn và trở thành hoàng đế đầu tiên của Việt Nam sau thời Bắc thuộc."
   tags:
   - politics
   sources:
@@ -2241,19 +2181,6 @@ events:
   - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/L%C3%AA_Ho%C3%A0n
-- slug: vn-the-loai-khoi-dau-nam-980-the-loai-cham-dut-nam-1009-th-980
-  title: "Thể loại:Khởi đầu năm 980 Thể loại:Chấm dứt năm 1009 Thể loại:Triều đại Việt Nam"
-  year: 980
-  month: 3
-  date_label: tháng 3 năm 980
-  era: ngo-dinh-le
-  summary: "Thể loại:Khởi đầu năm 980 Thể loại:Chấm dứt năm 1009 Thể loại:Triều đại Việt Nam"
-  tags:
-  - politics
-  sources:
-  - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/Category%3AEarly_L%C3%AA_dynasty
 - slug: vn-chien-tranh-tong-viet-981
   title: Chiến tranh Tống - Việt
   year: 981
@@ -2285,7 +2212,7 @@ events:
   year: 982
   date_label: năm 982
   era: ngo-dinh-le
-  summary: "Vua Lê Đại Hành thân hành đi chinh phạt Chiêm Thành. Nguyên do trước đó vua sai Từ Mục, Ngô Tử Canh sang sứ Chiêm Thành, bị vua Chiêm bắt giam. Vua tức giận, sai đóng chiến thuyền sửa binh khí, tự làm tướng đi đánh. Vua Chiêm Parameshvaravarman I (Bê Mi Thuế) bị chém chết tại trận, quân Việt bắt sống quân Chiêm nhiều vô kể, thu nhiều vàng bạc châu báu, san phẳng kinh đô Indrapura (làng Đồng Dương,"
+  summary: "Lê Đại Hành (chữ Hán: 黎大行; 10 tháng 8 năm 941 - 18 tháng 4 năm 1005), tên húy là Lê Hoàn (黎桓), là vị Hoàng đế sáng lập nhà Tiền Lê, trị vì nước Đại Cồ Việt trong 25 năm. Ông là một trong những nhân vật chính trị và quân sự tiêu biểu của Việt Nam thế kỷ X, nổi bật với vai trò lãnh đạo cuộc kháng chiến chống quân Tống năm 981, cuộc chinh phạt Chiêm Thành năm 982 và những hoạt động củng cố nền độc lập, xây dựng chính quyền Đại Cồ Việt."
   tags:
   - war
   sources:
@@ -2321,7 +2248,7 @@ events:
   year: 995
   date_label: năm 995
   era: ngo-dinh-le
-  summary: "Năm 995, nhà Tống lại phong Lê Hoàn làm Giao Chỉ quận vương"
+  summary: "Giao Chỉ (chữ Hán: 交趾) là địa danh một phần lãnh thổ Việt Nam trong lịch sử, từ thời Hùng Vương đến các kỳ thời Bắc thuộc. Nó cũng là tên Bắc Tống và Nam Tống gọi 3 nhà nước của nhà Đinh, nhà Tiền Lê, và nhà Lý từ 975 đến 1174."
   tags:
   - politics
   sources:
@@ -2345,7 +2272,7 @@ events:
   year: 999
   date_label: năm 999
   era: ngo-dinh-le
-  summary: "Năm 999, Lê Đại Hành lại thân đi đánh Hà Động , dẹp được tất cả 49 động"
+  summary: "Lê Đại Hành (chữ Hán: 黎大行; 10 tháng 8 năm 941 - 18 tháng 4 năm 1005), tên húy là Lê Hoàn (黎桓), là vị Hoàng đế sáng lập nhà Tiền Lê, trị vì nước Đại Cồ Việt trong 25 năm. Ông là một trong những nhân vật chính trị và quân sự tiêu biểu của Việt Nam thế kỷ X, nổi bật với vai trò lãnh đạo cuộc kháng chiến chống quân Tống năm 981, cuộc chinh phạt Chiêm Thành năm 982 và những hoạt động củng cố nền độc lập, xây dựng chính quyền Đại Cồ Việt."
   tags:
   - politics
   sources:
@@ -2357,7 +2284,7 @@ events:
   year: 1004
   date_label: năm 1004
   era: ngo-dinh-le
-  summary: "Năm 1004, vua Lê sai Hoàng tử Lê Minh Đề đi sứ Tống"
+  summary: "Lê Thái Tổ (chữ Hán: 黎太祖; 10 tháng 9 năm 1385 – 5 tháng 10 năm 1433), huý là Lê Lợi (黎利), là nhà chính trị và nhà lãnh đạo quân sự kiệt xuất của Đại Việt. Ông thành lập nghĩa quân Lam Sơn và lãnh đạo cuộc kháng chiến chống lại ách chiếm đóng của nhà Minh từ năm 1418."
   tags:
   - politics
   sources:
@@ -2365,12 +2292,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/1004
 - slug: vn-sang-nam-1005-le-hoan-mat-cac-con-tranh-ngoi-trong-nuoc-1005
-  title: "Sang năm 1005, Lê Hoàn mất, các con tranh ngôi, trong nước loạn lạc"
+  title: "Lê Hoàn qua đời, các con tranh ngôi"
   year: 1005
   month: 1
   date_label: tháng 1 năm 1005
   era: ngo-dinh-le
-  summary: "Sang năm 1005, Lê Hoàn mất, các con tranh ngôi, trong nước loạn lạc"
+  summary: "Lê Đại Hành (chữ Hán: 黎大行; 10 tháng 8 năm 941 - 18 tháng 4 năm 1005), tên húy là Lê Hoàn (黎桓), là vị Hoàng đế sáng lập nhà Tiền Lê, trị vì nước Đại Cồ Việt trong 25 năm. Ông là một trong những nhân vật chính trị và quân sự tiêu biểu của Việt Nam thế kỷ X, nổi bật với vai trò lãnh đạo cuộc kháng chiến chống quân Tống năm 981, cuộc chinh phạt Chiêm Thành năm 982 và những hoạt động củng cố nền độc lập, xây dựng chính quyền Đại Cồ Việt."
   tags:
   - politics
   sources:
@@ -2395,7 +2322,7 @@ events:
   year: 1006
   date_label: năm 1006
   era: ngo-dinh-le
-  summary: "Năm 1006, Lê Long Đĩnh giết anh là Trung Tông giành được ngôi vua"
+  summary: "Lê Long Đĩnh (chữ Hán: 黎龍鋌 15 tháng 11 năm 986 – 19 tháng 11 năm 1009) còn có tên gọi khác là: Lê Ngọa Triều là vị hoàng đế thứ 3 cũng là vị hoàng đế cuối cùng của nhà Tiền Lê trong lịch sử Việt Nam. Ông lên ngôi sau khi ám sát người anh trai là Lê Trung Tông để giành ngôi."
   tags:
   - politics
   sources:
@@ -2408,7 +2335,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1009
   era: nha-ly
-  summary: Lê Ngọa Triều sai sứ đem biếu nhà Tống con tê ngưu thuần
+  summary: "Nhà Lê (chữ Nôm: 茹黎, chữ Hán: 黎朝, Hán Việt: Lê triều), hay còn được gọi là nhà Tiền Lê (chữ Nôm: 茹前黎, Chữ Hán: 前黎朝, Hán Việt: Tiền Lê triều) là một triều đại quân chủ trong lịch sử Việt Nam, bắt đầu khi Đinh Phế Đế nhường ngôi cho Lê Hoàn vào năm 980, trải qua ba đời quân chủ và chấm dứt khi Lê Long Đĩnh qua đời."
   tags:
   - politics
   sources:
@@ -2421,7 +2348,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1009
   era: nha-ly
-  summary: "Tháng 7 năm 1009, Lê Long Đĩnh lại thân đi đánh các châu Hoan Đường , Thạch Hà"
+  summary: "Lê Long Đĩnh (chữ Hán: 黎龍鋌 15 tháng 11 năm 986 – 19 tháng 11 năm 1009) còn có tên gọi khác là: Lê Ngọa Triều là vị hoàng đế thứ 3 cũng là vị hoàng đế cuối cùng của nhà Tiền Lê trong lịch sử Việt Nam. Ông lên ngôi sau khi ám sát người anh trai là Lê Trung Tông để giành ngôi."
   tags:
   - politics
   sources:
@@ -2503,11 +2430,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Champa
 - slug: vn-giac-gio-song-nghia-la-nhan-gio-song-ma-di-cuop-chiem-t-1043
-  title: "\"giặc gió sóng\" (nghĩa là nhân gió sóng mà đi cướp) Chiêm Thành cướp bóc dân ven biển"
+  title: "Chiêm Pa cướp bóc duyên hải, bị vua Lý Thái Tông dẹp yên"
   year: 1043
   date_label: năm 1043
   era: nha-ly
-  summary: "\"giặc gió sóng\" (nghĩa là nhân gió sóng mà đi cướp) Chiêm Thành cướp bóc dân ven biển. Vua Lý Thái Tông sai Đào Xử Trung đi đánh, dẹp yên"
+  summary: "Năm 1043, quân Chiêm Pa nhân gió sóng cướp bóc dân ven biển Đại Việt. Vua Lý Thái Tông sai Đào Xử Trung đi đánh, dẹp yên được cuộc xâm lấn."
   tags:
   - politics
   sources:
@@ -2544,7 +2471,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1069
   era: nha-ly
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Năm 1069, vua Lý Thánh Tông thân chinh đánh Chiêm Thành, chinh phục ba châu Của, Địa Lý, Ma Linh (nay thuộc Quảng Trị, Thừa Thiên Huế) đưa về Đại Việt."
   tags:
   - war
   sources:
@@ -2596,7 +2523,7 @@ events:
   month: 3
   date_label: tháng 3 năm 1075
   era: nha-ly
-  summary: "Khoa thi đầu tiên được mở vào năm 1075, và Trạng nguyên đầu tiên là Lê Văn Thịnh"
+  summary: "Lê Văn Thịnh (chữ Hán: 黎文盛; 1038–1096) là người đỗ đầu trong khoa thi đầu tiên của Nho học Việt Nam, được bổ làm quan, dần trải đến chức Thái sư triều Lý. Năm 1084, ông thành công trong việc bàn nghị về việc cương giới với quan nhà Tống, khiến nước này phải trả lại 6 huyện 3 động thuộc châu Quảng Nguyên cho An Nam."
   tags:
   - culture
   sources:
@@ -2622,7 +2549,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1076
   era: nha-ly
-  summary: "Sang đầu năm 1076, quân Lý hạ thành Ung châu"
+  summary: "Chiến dịch đánh Tống 1075–1076 là chiến dịch quân sự do Đại Việt phát động tấn công vào Đại Tống vào năm 1075, do tướng nhà Lý của Đại Việt là Lý Thường Kiệt chỉ huy với lực lượng 100.000 người. Chiến sự diễn ra ở 3 châu của Tống dọc theo biên giới Tống - Việt."
   tags:
   - war
   sources:
@@ -2635,7 +2562,7 @@ events:
   month: 3
   date_label: tháng 3 năm 1076
   era: nha-ly
-  summary: "Năm 1076, vua Lý Nhân Tông lập ra Quốc Tử Giám"
+  summary: "Văn Miếu – Quốc Tử Giám là quần thể di tích đa dạng, phong phú hàng đầu của thành phố Hà Nội, nằm ở phía Nam kinh thành Thăng Long. Quần thể kiến trúc Văn Miếu – Quốc Tử Giám bao gồm: hồ Văn, khu Văn Miếu – Quốc Tử Giám và vườn Giám, mà kiến trúc chủ thể là Văn miếu (chữ Hán: 文廟) - nơi thờ Khổng Tử, và Quốc tử giám (chữ Hán: 國子監) - trường đại học đầu tiên của Việt Nam."
   tags:
   - culture
   sources:
@@ -2673,7 +2600,7 @@ events:
   year: 1080
   date_label: năm 1080
   era: nha-ly
-  summary: Họ tấn công Vijaya và miền trung Chăm Pa
+  summary: "Champa (tiếng Phạn: चम्पा, Tiếng Trung: 占婆 Chiêm Bà, tiếng Chăm: ꨌꩌꨚ) hay Chiêm Thành (占城) là một quốc gia cổ từng tồn tại độc lập liên tục qua các thời kỳ từ năm 192 đến năm 1832. Cương vực của Chăm Pa lúc mở rộng nhất tương ứng với miền Trung Việt Nam ngày nay, trải dài từ dãy núi Hoành Sơn, Quảng Bình ở phía Bắc cho đến Bình Thuận ở phía nam và từ biển Đông cho đến tận miền núi phía tây của nước Lào ngày nay."
   tags:
   - politics
   sources:
@@ -2697,7 +2624,7 @@ events:
   year: 1138
   date_label: năm 1138
   era: nha-ly
-  summary: "Năm 1138, Lý Thần Tông qua đời khi mới 23 tuổi, trị vì được 10 năm"
+  summary: "Lý Thần Tông (chữ Hán: 李神宗 1116 – 31 tháng 10 năm 1138) là vị hoàng đế thứ năm của triều đại nhà Lý nước Đại Việt. Ông trị vì từ năm 1128 đến khi qua đời năm 1138, tổng cộng là 10 năm. Dù lên ngôi khi mới 11 tuổi, Lý Thần Tông đã tin dùng những người phụ chính như Trương Bá Ngọc, Dương Anh Nhị và Lý Công Bình, thực hiện chính sách cai trị khoan dung và duy trì sự ổn định của Đại Việt."
   tags:
   - politics
   sources:
@@ -2709,7 +2636,7 @@ events:
   year: 1158
   date_label: năm 1158
   era: nha-ly
-  summary: "Năm 1158, Đỗ Anh Vũ qua đời"
+  summary: "Đỗ Anh Vũ (chữ Hán: 杜英武, 1113 - 20 tháng 1, 1159) là một quyền thần dưới thời nhà Lý trong lịch sử Việt Nam. Ông phò tá Lý Thần Tông và làm phụ chính dưới triều Lý Anh Tông, khi vị Hoàng đế này lên ngôi lúc còn nhỏ tuổi, đương thời được tôn là Việt quốc Lý Thái úy (越國李太尉)."
   tags:
   - politics
   sources:
@@ -2733,7 +2660,7 @@ events:
   year: 1175
   date_label: năm 1175
   era: nha-ly
-  summary: "Năm 1175, Anh Tông qua đời khi mới 40 tuổi, trị vì được 36 năm"
+  summary: "Minh Anh Tông (chữ Hán: 明英宗, 29 tháng 11, 1427 – 23 tháng 2, 1464), là vị Hoàng đế thứ 6 và thứ 8 của nhà Minh trong lịch sử Trung Quốc. Ông trị vì hai lần với niên hiệu Chính Thống (正統) từ năm 1435 tới năm 1449 và niên hiệu Thiên Thuận (天順) từ năm 1457 tới năm 1464."
   tags:
   - politics
   sources:
@@ -2753,11 +2680,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Jaya_Indravarman_IV
 - slug: vn-giua-nam-1179-khi-cao-tong-moi-len-6-tuoi-thi-thai-uy-t-1179
-  title: "Giữa năm 1179, khi Cao Tông mới lên 6 tuổi thì Thái úy Tô Hiến Thành qua đời"
+  title: Tô Hiến Thành qua đời
   year: 1179
   date_label: năm 1179
   era: nha-ly
-  summary: "Giữa năm 1179, khi Cao Tông mới lên 6 tuổi thì Thái úy Tô Hiến Thành qua đời"
+  summary: "Giữa năm 1179, khi vua Trần Cao Tông mới lên 6 tuổi thì Thái úy Tô Hiến Thành qua đời, mở đường cho những biến động trong triều đình nhà Trần."
   tags:
   - politics
   sources:
@@ -2781,7 +2708,7 @@ events:
   year: 1209
   date_label: năm 1209
   era: nha-ly
-  summary: "Năm 1209, Cao Tông triệu Phạm Du về Thăng Long"
+  summary: "Tống Cao Tông (chữ Hán: 宋高宗, 12 tháng 6 năm 1107 - 9 tháng 11 năm 1187), tên húy là Triệu Cấu (chữ Hán: 趙構), tên tự là Đức Cơ (德基), là vị Hoàng đế thứ 10 của triều đại nhà Tống trong lịch sử Trung Quốc, đồng thời là vị vua đầu tiên của thời Nam Tống (1127 - 1279)."
   tags:
   - politics
   sources:
@@ -2793,7 +2720,7 @@ events:
   year: 1210
   date_label: năm 1210
   era: nha-ly
-  summary: "Không lâu sau, năm 1210, Cao Tông qua đời lúc 38 tuổi"
+  summary: "Lý Cao Tông (chữ Hán: 李高宗 6 tháng 7 năm 1173 – 15 tháng 11 năm 1210) là vị hoàng đế thứ bảy của nhà Lý, cai trị từ năm 1175 đến năm 1210. Cao Tông lên ngôi khi chỉ mới 3 tuổi, gặp được các trung thần như Tô Hiến Thành, Ngô Lý Tín phò tá nên đất nước giữ ổn định được những ngày đầu, song đến khi tự mình chấp chính, vua lại chơi bời vô độ, bỏ bê chính sự, hình pháp không rõ ràng khiến dân tình đói kém, ca thán, giặc cướp nổi lên như ong."
   tags:
   - politics
   sources:
@@ -2805,7 +2732,7 @@ events:
   year: 1211
   date_label: năm 1211
   era: nha-ly
-  summary: "Năm 1211, Thái tử Lý Sảm lên ngôi, sử gọi là Lý Huệ Tông"
+  summary: "Lý Huệ Tông (chữ Hán: 李惠宗; tháng 7 năm 1194 – 3 tháng 9 năm 1226) là vị hoàng đế thứ tám của nhà Lý, cai trị từ năm 1210 đến năm 1224. Ông tên thật là Lý Sảm (李旵) hay Lý Hạo Sảm (李昊旵), sinh tại kinh đô Thăng Long, Đại Việt."
   tags:
   - politics
   sources:
@@ -2853,7 +2780,7 @@ events:
   year: 1219
   date_label: năm 1219
   era: nha-ly
-  summary: "Năm 1219, các thủ lĩnh Phạm Dĩ (范以) và Hoàng Cá ở Nam Sách qua đời"
+  summary: "Phạm Du qua đời; các thuộc tướng Hoàng Cao bị liên lụy, tình hình triều Trần rối loạn, chuẩn bị cho biến cố Thái Tông băng hà năm sau."
   tags:
   - politics
   sources:
@@ -2866,7 +2793,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1228
   era: nha-tran
-  summary: Chiêm Thành sang cống Đại Việt
+  summary: "Chiêm Thành (chữ Hán: 占城) là tên gọi của vương quốc Chăm Pa (tiếng Phạn: Campanagara) trong sử sách Việt Nam từ 877 đến 1693. Trước 859 Việt Nam gọi vương quốc này là Hoàn Vương."
   tags:
   - politics
   sources:
@@ -2891,7 +2818,7 @@ events:
   year: 1229
   date_label: năm 1229
   era: nha-tran
-  summary: "Nhưng không lâu sau, cuối năm 1229, Nguyễn Nộn ốm chết, lực lượng của Nộn tự tan rã"
+  summary: "Nguyễn Nộn (chữ Hán: 阮嫩; 1160 - 1229) là một sứ quân nổi dậy chống lại triều đình vào cuối thời Nhà Lý, đầu thời Nhà Trần trong lịch sử Việt Nam."
   tags:
   - politics
   sources:
@@ -2917,7 +2844,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1252
   era: nha-tran
-  summary: "Năm 1252, Thái Tông đổi niên hiệu là Nguyên Phong (元豐)"
+  summary: "Năm 1252, vua Trần Thái Tông đổi niên hiệu sang Nguyên Phong (元豐), đánh dấu năm đầu tiên của niên hiệu này."
   tags:
   - politics
   sources:
@@ -3017,7 +2944,7 @@ events:
   year: 1284
   date_label: năm 1284
   era: nha-tran
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Hội nghị Diên Hồng là hội nghị được tổ chức năm 1284 tại kinh thành Thăng Long do Thượng hoàng Trần Thánh Tông triệu họp các bô lão trong cả nước về trước thềm điện Diên Hồng để trưng cầu dân ý, hỏi về chủ trương hòa hay đánh khi quân Nguyên Mông sang xâm lược Việt Nam lần thứ 2."
   tags:
   - politics
   sources:
@@ -3030,7 +2957,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1285
   era: nha-tran
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: Chiến tranh Nguyên Mông – Đại Việt lần 2 là cuộc chiến tranh giữa Đại Nguyên và Đại Việt diễn ra trên lãnh thổ Đại Việt từ cuối tháng 1 đến cuối tháng 5 năm 1285 (dương lịch). Cuộc chiến tranh lần này diễn ra sau cuộc chiến giữa hai nước lần thứ nhất khoảng 27 năm.
   tags:
   - war
   sources:
@@ -3055,7 +2982,7 @@ events:
   year: 1287
   date_label: năm 1287
   era: nha-tran
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: Chiến tranh Nguyên Mông – Đại Việt lần 3 (theo cách gọi khác ở Việt Nam là Kháng chiến chống quân Nguyên Mông lần thứ 3) là cuộc chiến tranh giữa Đại Nguyên và Đại Việt diễn ra trên lãnh thổ Đại Việt từ tháng 12 năm 1287 đến cuối tháng 4 năm 1288.
   tags:
   - war
   sources:
@@ -3092,7 +3019,7 @@ events:
   year: 1293
   date_label: năm 1293
   era: nha-tran
-  summary: "Chiêm Thành sang cống Đại Việt. Cũng trong năm 1301, thượng hoàng Trần Nhân Tông vân du Chiêm Thành, hứa gả con gái là Huyền Trân công chúa cho Chế Mân, vua Champa"
+  summary: "Chiêm Thành (chữ Hán: 占城) là tên gọi của vương quốc Chăm Pa (tiếng Phạn: Campanagara) trong sử sách Việt Nam từ 877 đến 1693. Trước 859 Việt Nam gọi vương quốc này là Hoàn Vương."
   tags:
   - politics
   sources:
@@ -3116,7 +3043,7 @@ events:
   year: 1307
   date_label: năm 1307
   era: nha-tran
-  summary: "Chế Mân chết. Nhập nội hành khiển thượng thư tả bộc xạ Trần Khắc Chung sang Chiêm Thành lừa người Chiêm cứu công chúa Huyền Trân đem về để khỏi bị hỏa thiêu theo tục lệ Chiêm Thành nhưng theo tục lệ nước Chiêm thì chỉ có vương hậu trưởng là Tapasi mới có quyền lên giàn hỏa thiêu với vua, quan niệm của người Chiêm là chỉ vương hậu trưởng mới được lên giàn hỏa thiêu cùng với vua vì đó là một vinh dự"
+  summary: "Huyền Trân Công chúa  (chữ Hán: 玄珍公主; sinh năm 1287, mất ngày 9 tháng 1 năm 1340), là công chúa đời nhà Trần, Hòa thân công chúa, là con gái của Trần Nhân Tông, em gái của Trần Anh Tông, vợ thứ 3 của vua Chế Mân."
   tags:
   - politics
   sources:
@@ -3154,7 +3081,7 @@ events:
   year: 1313
   date_label: năm 1313
   era: nha-tran
-  summary: "Chiêm Thành bị người Xiêm xâm lược, vua Đại Việt cho quân sang cứu"
+  summary: "Chiến tranh Đại Ngu – Đại Minh, Chiến tranh Hồ – Minh, hay thường được giới sử học Việt Nam gọi là cuộc xâm lược của nhà Minh, là cuộc chiến của nhà Hồ nước Đại Ngu (Đại Việt) chống lại cuộc xâm lược của nhà Minh (Trung Quốc) dưới triều Minh Thành Tổ từ tháng 4 năm 1406 cho đến tháng 6 năm 1407 khi nhà Minh đánh bại hoàn toàn quân đội nhà Hồ và bắt được Hồ Quý Ly, Hồ Hán Thương."
   tags:
   - war
   sources:
@@ -3205,7 +3132,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1342
   era: nha-tran
-  summary: "Vua Chiêm thành là Chế A Nan chết. Con rể là Trà Hòa Bố Đề tự lập làm vua, cho người đến Đại Việt báo tin buồn"
+  summary: "A-nan-đà (Ānanda, zh. 阿難陀, sa., pi. ānanda, bo. kun dga` bo ཀུན་དགའ་བོ་), thường viết ngắn là A-nan, dịch nghĩa là Khánh Hỉ (慶喜) hoặc Hoan Hỉ (歡喜), sinh năm 605 TCN và viên tịch năm 485 TCN ở tuổi 120, giữa sông Hằng, nơi ranh giới giữa hai nước Ma-kiệt-đà và Tỳ-xá-ly."
   tags:
   - technology
   sources:
@@ -3218,7 +3145,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1342
   era: nha-tran
-  summary: "#Năm 1342, Thiên Ninh công chúa, con Minh Tông, lấy Chính Túc vương Kham"
+  summary: "Thiên Ninh công chúa (chữ Hán: 天寕公主, không rõ năm sinh năm mất), còn gọi Quốc Hinh công chúa (國馨公主), là một công chúa nhà Trần trong lịch sử Việt Nam. Bà nổi tiếng với việc khuyên Trần Nghệ Tông dấy binh thảo phạt Đại Định Đế Dương Nhật Lễ, giúp trung hưng nhà Trần."
   tags:
   - politics
   sources:
@@ -3326,7 +3253,7 @@ events:
   year: 1368
   date_label: năm 1368
   era: nha-tran
-  summary: "Chế Bồng Nga sai Mục Bà Ma sang đòi lại đất biên giới Hóa Châu. Mùa hạ, Trần Thế Hưng đem quân đến Chiêm Động (các huyện Thăng Bình, Tam Kỳ, Duy Xuyên, Quế Sơn tỉnh Quảng Nam ngày nay). Quân Chiêm phục binh đánh quân Đại Việt tan vỡ. Trần Thế Hưng bị bắt"
+  summary: "Po Binasuor hay còn được biết đến rộng rãi hơn với tên gọi Chế Bồng Nga (Hán-Việt: 制蓬峩, ?"
   tags:
   - war
   sources:
@@ -3378,7 +3305,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1376
   era: nha-tran
-  summary: "Cuối năm 1376, quân Trần xuất phát"
+  summary: "Nhà Trần (chữ Nôm: 茹陳, chữ Hán: 陳朝, Hán Việt: Trần triều) là một triều đại quân chủ cai trị nước Đại Việt từ năm 1226 đến năm 1400. Đây là triều đại được lưu danh với những chiến công hiển hách trong lịch sử Việt Nam."
   tags:
   - war
   sources:
@@ -3414,7 +3341,7 @@ events:
   year: 1382
   date_label: năm 1382
   era: nha-tran
-  summary: "Chiêm Thành tấn công Thanh Hóa. Trần Phế Đế sai Quý Ly đem quân đi chống giữ. Quý Ly đóng quân ở núi Long Đại (tức núi Hàm Rồng ở Thanh Hóa). Cho tướng coi quân Thần Khôi là Nguyễn Đa Phương giữ hàng cọc đóng ở cửa biển Thần Đầu (đã bị lấp, nay thuộc Tam Điệp, Ninh Bình.) Quân Chiêm Thành thua to, chạy tán loạn vào rừng núi"
+  summary: "Năm 1382, quân Chiêm Thành tấn công vào vùng Thanh Hóa, cướp phá và đánh chiếm nhiều vùng đất thuộc Đại Việt."
   tags:
   - war
   sources:
@@ -3422,11 +3349,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Champa
 - slug: vn-dau-nam-trieu-dinh-dai-viet-sai-le-quy-ly-thong-linh-th-1383
-  title: "Đầu năm, triều đình Đại Việt sai Lê Quý Ly thống lĩnh thủy quân đi đánh Chiêm Thành"
+  title: Triều đình Đại Việt sai Lê Quý Ly thống lĩnh thủy quân đánh Chiêm Thành
   year: 1383
   date_label: năm 1383
   era: nha-tran
-  summary: "Đầu năm, triều đình Đại Việt sai Lê Quý Ly thống lĩnh thủy quân đi đánh Chiêm Thành. Thủy quân tới vùng biển Lại Bộ Nương (nay là cửa biển Nương Loan, Kỳ Anh, Hà Tĩnh) và Ô Tôn (nay là vùng biển Vĩnh Sơn, Quảng Trạch, Quảng Bình) bị sóng gió đánh hư hỏng phải đem quân về. Mùa hạ, vua Chiêm Thành là Chế Bồng Nga cùng với thủ tướng La Ngai dẫn quân đi bộ theo chân núi, từ trấn Quảng Oai (nay thuộc B"
+  summary: "Hồ Quý Ly (chữ Hán: 胡季犛; 1336 – 1407), tên chữ Nhất Nguyên (一元), là vị hoàng đế đầu tiên của nhà nước Đại Ngu trong lịch sử Việt Nam. Ông ở ngôi vị Hoàng đế từ năm 1400 đến năm 1401 tự xưng là Quốc Tổ Chương Hoàng (國祖章皇), sau đó giữ ngôi Thái thượng hoàng từ năm 1401 đến năm 1407."
   tags:
   - war
   sources:
@@ -3450,7 +3377,7 @@ events:
   year: 1390
   date_label: năm 1390
   era: nha-tran
-  summary: "Đô tướng Trần Khát Chân đại thắng quân Chiêm Thành ở Hải Triều, giết vua Chiêm Thành Chế Bồng Nga. Phó tướng La Ngai đem tàn quân về đến Chiêm Thành, chiếm nước, tự lập làm vua. Con của Bồng Nga là Chế Ma Nô Đà Nan và em là Chế Sơn Nô sợ bị giết, liền chạy sang Đại Việt. Triều đình Đại Việt phong Chế Ma Nô Đà Nan làm Hiệu chính hầu, Chế Sơn Nô làm Á hầu"
+  summary: "Trần Khát Chân (chữ Hán: 陳渴真; 1370–1399) là một tướng lĩnh Đại Việt cuối thời Trần. Ông nổi bật với việc chỉ huy quân đội Việt chống lại các đợt tấn công của Chiêm Thành, đánh bại vua Chiêm là Chế Bồng Nga trong trận Hải Triều năm 1390."
   tags:
   - war
   sources:
@@ -3487,7 +3414,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1396
   era: nha-tran
-  summary: "Phát hành tiền giấy Thông bảo hội sao theo chủ trương của Hồ Quý Ly, đây là tiền giấy đầu tiên của Việt Nam"
+  summary: "Hồ Quý Ly (chữ Hán: 胡季犛; 1336 – 1407), tên chữ Nhất Nguyên (一元), là vị hoàng đế đầu tiên của nhà nước Đại Ngu trong lịch sử Việt Nam. Ông ở ngôi vị Hoàng đế từ năm 1400 đến năm 1401 tự xưng là Quốc Tổ Chương Hoàng (國祖章皇), sau đó giữ ngôi Thái thượng hoàng từ năm 1401 đến năm 1407."
   tags:
   - culture
   sources:
@@ -3539,7 +3466,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1400
   era: ho-thuoc-minh
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Khoảng năm 1400, chiến tranh giữa Đại Ngu (Nhà Hồ) và Chiêm Thành diễn ra với nhiều cuộc giao chiến trên biên giới phía nam."
   tags:
   - war
   sources:
@@ -3552,7 +3479,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1400
   era: ho-thuoc-minh
-  summary: Hồ Quý Ly mở khoa thi Thái học sinh
+  summary: "Hồ Quý Ly (chữ Hán: 胡季犛; 1336 – 1407), tên chữ Nhất Nguyên (一元), là vị hoàng đế đầu tiên của nhà nước Đại Ngu trong lịch sử Việt Nam. Ông ở ngôi vị Hoàng đế từ năm 1400 đến năm 1401 tự xưng là Quốc Tổ Chương Hoàng (國祖章皇), sau đó giữ ngôi Thái thượng hoàng từ năm 1401 đến năm 1407."
   tags:
   - culture
   sources:
@@ -3576,7 +3503,7 @@ events:
   year: 1402
   date_label: năm 1402
   era: ho-thuoc-minh
-  summary: "Vua Hồ Hán Thương đem đại quân đi đánh Chiêm Thành. Hai bên đụng trận, tướng Đại Ngu Đinh Đại Trung và tướng Chiêm Thành Chế Tra Nan đều tử trận. Vua Chiêm Ba Đích Lại (con La Ngai) hoảng sợ, sai cậu là Bố Điền dâng đất Chiêm Động (huyện Thăng Bình, Tam Kỳ, Quế Sơn, Duy Xuyên tỉnh Quảng Nam), một voi trắng, một voi đen và các sản vật địa phương, để xin rút quân. Bố Điền tới, Quý Ly bắt ép phải dân"
+  summary: "Quang Trung (Chữ Hán: 光中, 1753 – 16 tháng 9 năm 1792), tước hiệu khi chưa lên ngôi là Bắc Bình Vương (北平王), tên khai sinh là Hồ Thơm (胡𦹳), quê gốc Nghệ An sau đổi tên thành Nguyễn Huệ (阮惠), là một nhà chính trị và quân sự người Việt Nam."
   tags:
   - war
   sources:
@@ -3652,7 +3579,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1407
   era: ho-thuoc-minh
-  summary: "Nhà Minh thôn tính Đại Ngu, đặt làm quận Giao Chỉ, trung tâm hành chính là Đông Quan"
+  summary: "Chiến tranh Đại Ngu – Đại Minh, Chiến tranh Hồ – Minh, hay thường được giới sử học Việt Nam gọi là cuộc xâm lược của nhà Minh, là cuộc chiến của nhà Hồ nước Đại Ngu (Đại Việt) chống lại cuộc xâm lược của nhà Minh (Trung Quốc) dưới triều Minh Thành Tổ từ tháng 4 năm 1406 cho đến tháng 6 năm 1407 khi nhà Minh đánh bại hoàn toàn quân đội nhà Hồ và bắt được Hồ Quý Ly, Hồ Hán Thương."
   tags:
   - politics
   sources:
@@ -3678,7 +3605,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1407
   era: ho-thuoc-minh
-  summary: "Như vậy nhà Hậu Trần gồm 2 vua, kéo dài được 7 năm (1407-1414)"
+  summary: "Hậu Trần (chữ Nôm: 茹後陳, chữ Hán: 後陳朝, Hán Việt: Hậu Trần triều) là một triều đại trong lịch sử Việt Nam từ 1407 đến 1414 mà các sách sử vẫn chưa thống nhất cách gọi. Sách Đại Việt sử ký toàn thư thì gọi là nhà Hậu Trần, còn Khâm định Việt sử Thông giám cương mục thì hoàn toàn không nhắc đến cụm từ này mà chỉ thuật lại sự việc trong những năm tháng ấy."
   tags:
   - politics
   sources:
@@ -3702,7 +3629,7 @@ events:
   year: 1413
   date_label: năm 1413
   era: ho-thuoc-minh
-  summary: Nhà Hậu Trần bị nhà Minh đánh bại
+  summary: "Hậu Trần (chữ Nôm: 茹後陳, chữ Hán: 後陳朝, Hán Việt: Hậu Trần triều) là một triều đại trong lịch sử Việt Nam từ 1407 đến 1414 mà các sách sử vẫn chưa thống nhất cách gọi. Sách Đại Việt sử ký toàn thư thì gọi là nhà Hậu Trần, còn Khâm định Việt sử Thông giám cương mục thì hoàn toàn không nhắc đến cụm từ này mà chỉ thuật lại sự việc trong những năm tháng ấy."
   tags:
   - war
   sources:
@@ -3727,7 +3654,7 @@ events:
   year: 1433
   date_label: năm 1433
   era: nha-le-so
-  summary: "Nhân cơ hội vua Lê Thái Tổ mất, vua Chiêm Thành là Bố Đề đưa quân vào đánh châu Hóa, bắt 6 người. Vua Lê Thái Tông sai Nhập nội tư mã Lê Liệt, Nhập nội thiếu úy Lê Khôi và Hành khiển tổng quản Lê Truất đem quân đi tuần Tân Bình, Thuận Hóa. Đại quân đến nơi thì người Chiêm đã rút"
+  summary: "Lê Thái Tổ (chữ Hán: 黎太祖; 10 tháng 9 năm 1385 – 5 tháng 10 năm 1433), huý là Lê Lợi (黎利), là nhà chính trị và nhà lãnh đạo quân sự kiệt xuất của Đại Việt. Ông thành lập nghĩa quân Lam Sơn và lãnh đạo cuộc kháng chiến chống lại ách chiếm đóng của nhà Minh từ năm 1418."
   tags:
   - war
   sources:
@@ -3751,7 +3678,7 @@ events:
   year: 1442
   date_label: năm 1442
   era: nha-le-so
-  summary: Vụ án Lệ Chi viên
+  summary: "Vụ án Lệ Chi viên, tức Vụ án vườn vải, là một vụ án oan nổi tiếng thời Lê sơ. Qua vụ án này, quan Đại thần Hành khiển Nguyễn Trãi và vợ là Lễ nghi học sĩ Nguyễn Thị Lộ bị triều đình Lê Sơ kết tội giết vua Lê Thái Tông, bắt tội chém đầu đến 3 họ nhà Nguyễn Trãi."
   tags:
   - politics
   sources:
@@ -3819,11 +3746,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Champa
 - slug: vn-thang-8-vua-chiem-thanh-la-ban-la-tra-toan-dich-than-de-1470
-  title: "Tháng 8, vua Chiêm Thành là Bàn La Trà Toàn đích thân đem hơn 10 vạn quân thủy bộ cùng"
+  title: Vua Chiêm Thành Bàn La Trà Toàn đem quân đánh châu Hóa
   year: 1470
   date_label: năm 1470
   era: nha-le-so
-  summary: "Tháng 8, vua Chiêm Thành là Bàn La Trà Toàn đích thân đem hơn 10 vạn quân thủy bộ cùng voi ngựa đánh úp châu Hoá. Tướng trấn giữ biên thuỳ ở châu Hoá là Phạm Văn Hiển không chống cự lại, phải chạy thư cấp báo về kinh. Tháng 11, vua Lê Thánh Tông cùng thái sư Lân quận công Đinh Liệt, thái bảo Kỳ quận công Lê Niệm đem 26 vạn quân đánh Chiêm Thành. Đầu tháng 12, đại giá xuất phát từ Thiết Sơn (nay th"
+  summary: "Tháng 8 năm 1470, vua Chiêm Thành Bàn La Trà Toàn đích thân đem hơn 10 vạn quân thủy bộ cùng voi ngựa đánh úp châu Hóa. Tướng trấn giữ biên thùy Phạm Văn Hiển không chống cự, phải chạy về kinh báo tin; vua Lê Thánh Tông sau đó thân chinh dẹp loạn."
   tags:
   - war
   sources:
@@ -3871,7 +3798,7 @@ events:
   year: 1497
   date_label: năm 1497
   era: nha-le-so
-  summary: "Sau khi vua Lê Thánh Tông băng hà, Đại Việt nhanh chóng rơi vào thời kỳ suy thoái (1497–1527) với 6 đời vua thay nhau trị vì trong vòng vỏn vẹn 30 năm; kinh tế kiệt quệ, thiên tai mất mùa cùng các cuộc nổi dậy nông dân nổ ra khắp nơi"
+  summary: "Nhà Lê sơ (chữ Nôm: 茹黎初 chữ Hán: 黎初朝, Hán Việt: Lê sơ triều) là giai đoạn đầu của triều đại quân chủ nhà Hậu Lê. Đây là thời kỳ mà chế độ quân chủ chuyên chế tập quyền trong lịch sử Việt Nam lần đầu tiên đạt đến đỉnh cao của sự phát triển cũng như suy thoái của nó,đặc biệt là vào thời vua Lê Thánh Tông trị vì."
   tags:
   - war
   sources:
@@ -3883,7 +3810,7 @@ events:
   year: 1511
   date_label: năm 1511
   era: nha-le-so
-  summary: "Khởi nghĩa Lam Sơn là một cuộc khởi nghĩa trong lịch sử Việt Nam do Lê Lợi lãnh đạo nhằm chống lại sự cai trị của nhà Minh, bắt đầu từ đầu năm 1418 và kết thúc cuối năm 1427 với thắng lợi của Nghĩa quân Lam Sơn cùng sự rút lui về nước của quân Minh sau hội thề Đông Quan. Năm 1407, Đại Minh sáp nhập toàn bộ lãnh thổ Đại Ngu của nhà Hồ, thành lập tỉnh Giao Chỉ."
+  summary: "Năm 1511, Trần Tuân mượn danh nghĩa dòng dõi nhà Trần khởi nghĩa chống lại nhà Mạc, chiếm được Thăng Long trong thời gian ngắn trước khi bị Mạc Đăng Dung đánh bại."
   tags:
   - war
   sources:
@@ -3935,7 +3862,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1533
   era: phan-tranh
-  summary: Chiến tranh Lê–Mạc
+  summary: Nội chiến Lê – Mạc (1533–1677) là cuộc nội chiến giữa Nhà Mạc và Nhà Hậu Lê trong lịch sử Việt Nam. Phe chống nhà Mạc về sau khi chép sử có gọi đây là thời kỳ Phù Lê diệt Mạc.
   tags:
   - war
   sources:
@@ -3960,7 +3887,7 @@ events:
   year: 1537
   date_label: năm 1537
   era: phan-tranh
-  summary: "Năm 1537, Minh Thế Tông giao quân cho Mao Bá Ôn chuẩn bị tiến xuống phía nam"
+  summary: "Minh Thế Tông (chữ Hán: 明世宗, 16 tháng 9, 1507 - 23 tháng 1, 1567), là vị Hoàng đế thứ 12 của nhà Minh trong lịch sử Trung Quốc. Ông cai trị tổng cộng 45 năm, từ năm 1521 tới năm 1567, trở thành một trong những vị Hoàng đế Trung Quốc tại vị trên ngai vàng lâu nhất."
   tags:
   - war
   sources:
@@ -3984,7 +3911,7 @@ events:
   year: 1542
   date_label: năm 1542
   era: phan-tranh
-  summary: Bắt đầu đánh dấu mốc bình thường hoá trong quan hệ Mạc-Minh
+  summary: "Nhà Mạc (chữ Hán: 莫朝 / Mạc triều) là triều đại quân chủ trong lịch sử Việt Nam, bắt đầu khi Mạc Đăng Dung, sau khi dẹp được các bè phái trong cung đình, đã ép vua Lê Cung Hoàng nhà Hậu Lê nhường ngôi tháng 6 năm 1527 và chấm dứt khi vua Mạc Mậu Hợp lập con trai là Mạc Toàn lên ngôi, bị quân đội Lê-Trịnh do Trịnh Tùng chỉ huy đánh bại vào cuối năm 1592."
   tags:
   - politics
   sources:
@@ -4020,7 +3947,7 @@ events:
   year: 1562
   date_label: năm 1562
   era: phan-tranh
-  summary: "Năm 1562, Mạc Tuyên tông mất, con là Mạc Mậu Hợp mới 2 tuổi lên nối ngôi"
+  summary: "Nhà Mạc (chữ Hán: 莫朝 / Mạc triều) là triều đại quân chủ trong lịch sử Việt Nam, bắt đầu khi Mạc Đăng Dung, sau khi dẹp được các bè phái trong cung đình, đã ép vua Lê Cung Hoàng nhà Hậu Lê nhường ngôi tháng 6 năm 1527 và chấm dứt khi vua Mạc Mậu Hợp lập con trai là Mạc Toàn lên ngôi, bị quân đội Lê-Trịnh do Trịnh Tùng chỉ huy đánh bại vào cuối năm 1592."
   tags:
   - politics
   sources:
@@ -4032,7 +3959,7 @@ events:
   year: 1566
   date_label: năm 1566
   era: phan-tranh
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Lê Quang Bí (1506 - ?) là quan nhà Mạc trong lịch sử Việt Nam và là nhà thơ Việt Nam. Ông người làng Mộ Trạch, huyện Đường An (nay là thôn Mộ Trạch, xã Đường An, thành phố Hải Phòng), Việt Nam; nguyên quán lại ở xã Lão Loạt, huyện Thuận Hựu, nay thuộc huyện Hậu Lộc, tỉnh Thanh Hoá."
   tags:
   - politics
   sources:
@@ -4071,7 +3998,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1572
   era: phan-tranh
-  summary: Hoàng dùng kế giết được tướng Mạc là Mạc Lập Bạo vào đánh
+  summary: "Nhà Mạc (chữ Hán: 莫朝 / Mạc triều) là triều đại quân chủ trong lịch sử Việt Nam, bắt đầu khi Mạc Đăng Dung, sau khi dẹp được các bè phái trong cung đình, đã ép vua Lê Cung Hoàng nhà Hậu Lê nhường ngôi tháng 6 năm 1527 và chấm dứt khi vua Mạc Mậu Hợp lập con trai là Mạc Toàn lên ngôi, bị quân đội Lê-Trịnh do Trịnh Tùng chỉ huy đánh bại vào cuối năm 1592."
   tags:
   - politics
   sources:
@@ -4108,7 +4035,7 @@ events:
   year: 1591
   date_label: năm 1591
   era: phan-tranh
-  summary: Trịnh Tùng đem quân bắc tiến áp sát thành Thăng Long
+  summary: "Trịnh Tùng (chữ Hán: 鄭松, 19 tháng 12 năm 1550 – 17 tháng 7 năm 1623), thụy hiệu Thành Tổ Triết Vương (成祖哲王), là vị chúa chính thức đầu tiên của dòng họ Trịnh dưới thời nhà Lê trung hưng trong lịch sử Việt Nam."
   tags:
   - war
   sources:
@@ -4142,11 +4069,11 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Cao_B%E1%BA%B1ng_province
 - slug: vn-thanh-nha-mac-o-tinh-cao-bang-la-thanh-na-lu-khi-nha-ma-1594
-  title: "* Thành nhà Mạc ở tỉnh Cao Bằng là thành Nà Lự: khi nhà Mạc chạy lên Cao Bằng"
+  title: Thành nhà Mạc ở Cao Bằng (thành Nà Lự)
   year: 1594
   date_label: năm 1594
   era: phan-tranh
-  summary: "* Thành nhà Mạc ở tỉnh Cao Bằng là thành Nà Lự: khi nhà Mạc chạy lên Cao Bằng (1594-1677), trong 83 năm, ba đời vua Mạc đóng đô ở Cao Bình đã cho tu sửa, xây thành cao lên, có cổng thành kiên cố để phòng thủ, đề phòng triều đình vua Lê – chúa Trịnh lên thôn tính"
+  summary: "Khi nhà Mạc chạy lên Cao Bằng (1594–1677), ba đời vua Mạc đóng đô ở đây đã tu sửa, xây cao thành Nà Lự với cổng thành kiên cố để phòng thủ, đề phòng triều đình vua Lê – chúa Trịnh tiến lên thôn tính."
   tags:
   - politics
   sources:
@@ -4278,7 +4205,7 @@ events:
   year: 1683
   date_label: năm 1683
   era: phan-tranh
-  summary: Nhà Lê trung hưng đánh bại hoàn toàn nhà Mạc
+  summary: "Nhà Lê Trung Hưng (chữ Nôm: 茹黎中興, chữ Hán: 黎中興朝, Hán Việt: Lê Trung Hưng triều, 1533–1789) là giai đoạn sau của triều đại quân chủ nhà Hậu Lê (giai đoạn đầu là nhà Lê sơ) trong lịch sử Việt Nam. Nhà Lê trung hưng được thành lập khi Lê Trang Tông (nhân gian còn gọi là Chúa Chổm), cùng với sự phò tá của cựu thần nhà Lê sơ là Nguyễn Kim được đưa lên ngôi báu."
   tags:
   - war
   sources:
@@ -4302,7 +4229,7 @@ events:
   year: 1693
   date_label: năm 1693
   era: phan-tranh
-  summary: "Chúa Nguyễn Phúc Chu cho thành lập khu tự trị Thuận Thành Trấn tại vùng đất của Chiêm Thành, chúa Chăm được gọi là Trấn Vương, là thần hạ của chúa Nguyễn"
+  summary: "Nguyễn Phúc Chu (chữ Hán: 阮福淍, 11 tháng 6 năm 1675 – 1 tháng 6 năm 1725), nhà Nguyễn sau này truy phong là Nguyễn Hiển Tông, là vị chúa Nguyễn thứ sáu của Đàng Trong, vùng đất phía Nam nước Đại Việt thời Lê trung hưng."
   tags:
   - politics
   sources:
@@ -4411,19 +4338,6 @@ events:
   - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/1775
-- slug: vn-nguyen-anh-xung-vuong-1777
-  title: Nguyễn Ánh xưng vương
-  year: 1777
-  month: 1
-  date_label: tháng 1 năm 1777
-  era: phan-tranh
-  summary: "Gia Long (chữ Hán: 嘉隆; 8 tháng 2 năm 1762 – 3 tháng 2 năm 1820), hay còn gọi là Nguyễn Thế Tổ (阮世祖), là Hoàng đế đã thành lập nhà Nguyễn, vương triều phong kiến cuối cùng trong lịch sử Việt Nam. Ông tên thật là Nguyễn Phúc Ánh (阮福暎, thường được gọi tắt là Nguyễn Ánh), trị vì từ năm 1802 đến khi qua đời năm 1820."
-  tags:
-  - politics
-  sources:
-  - https://vi.wikipedia.org/wiki/Ni%C3%AAn_bi%E1%BB%83u_l%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/Gia_Long
 - slug: vn-hoang-ton-duong-sau-do-cung-dung-ke-tron-thoat-theo-chu-1777
   title: Hoàng tôn Dương sau đó cũng dùng kế trốn thoát theo chúa Nguyễn
   year: 1777
@@ -4505,15 +4419,16 @@ events:
 - slug: vn-nguyen-anh-xung-vuong-1780
   title: Nguyễn Ánh xưng vương
   year: 1780
-  date_label: năm 1780
+  month: 1
+  date_label: tháng 1 năm 1780
   era: phan-tranh
-  summary: Nguyễn Ánh xưng vương
+  summary: "Tháng 1 năm 1780, Nguyễn Ánh chính thức xưng vương, tiếp tục cuộc chiến chống quân Tây Sơn sau nhiều năm lưu vong và được người Pháp giúp đỡ."
   tags:
   - politics
   sources:
   - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/1780
+  wiki: https://en.wikipedia.org/wiki/Gia_Long
 - slug: vn-andre-ton-thu-ngay-1-7-1784-noi-co-tu-10-000-den-12-000-1784
   title: Andre Tôn (thư ngày 1/7/1784) nói có từ 10.000 đến 12.000 người chết
   year: 1784
@@ -4583,7 +4498,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1787
   era: phan-tranh
-  summary: Quân Tây Sơn do Vũ Văn Nhậm chỉ huy tiến ra bắc
+  summary: "Vũ Văn Nhậm (chữ Hán: 武文任, 1755 - 1788) hay Võ Văn Nhậm, là một danh tướng nhà Tây Sơn trong lịch sử Việt Nam."
   tags:
   - war
   sources:
@@ -4669,7 +4584,7 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-thang-10-1791-tay-son-chiem-xong-van-tuong-1791
-  title: "Tháng 10/1791, Tây Sơn chiếm xong Vạn Tượng"
+  title: Tây Sơn chiếm xong Vạn Tượng
   year: 1791
   month: 1
   date_label: tháng 1 năm 1791
@@ -4682,7 +4597,7 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-letondal-ngay-14-9-1791-giam-muc-ba-da-loc-viet-1791
-  title: "Létondal ngày 14/9/1791, giám mục Bá Đa Lộc viết: \""
+  title: Giám mục Bá Đa Lộc viết thư ngày 14/9/1791
   year: 1791
   month: 2
   date_label: tháng 2 năm 1791
@@ -4713,7 +4628,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1792
   era: phan-tranh
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Quang Trung (Chữ Hán: 光中, 1753 – 16 tháng 9 năm 1792), tước hiệu khi chưa lên ngôi là Bắc Bình Vương (北平王), tên khai sinh là Hồ Thơm (胡𦹳), quê gốc Nghệ An sau đổi tên thành Nguyễn Huệ (阮惠), là một nhà chính trị và quân sự người Việt Nam."
   tags:
   - politics
   sources:
@@ -4762,7 +4677,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1802
   era: nha-nguyen-doc-lap
-  summary: "Nguyễn Ánh đánh bại nhà Tây Sơn, lên ngôi vua, đặt niên hiệu là Gia Long, lập lên nhà Nguyễn, đặt kinh đô tại Phú Xuân"
+  summary: "Nhà Nguyễn (chữ Nôm: 茹阮, chữ Hán: 阮朝; Hán-Việt: Nguyễn triều) là triều đại quân chủ cuối cùng trong lịch sử Việt Nam. Nhà Nguyễn được thành lập sau khi Nguyễn Ánh (Gia Long) lên ngôi hoàng đế năm 1802 và kết thúc khi Bảo Đại thoái vị vào năm 1945, tổng cộng là 143 năm."
   tags:
   - war
   sources:
@@ -4787,7 +4702,7 @@ events:
   year: 1803
   date_label: năm 1803
   era: nha-nguyen-doc-lap
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Phong trào nổi dậy ở Đá Vách là một loạt các cuộc nổi dậy của người dân tộc thiểu số ở khu vực Quảng Ngãi, Việt Nam kéo dài suốt hơn một nửa thế kỷ từ buổi đầu triều đại vua Gia Long."
   tags:
   - war
   sources:
@@ -4885,7 +4800,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1858
   era: thuoc-dia
-  summary: Chiến tranh Pháp-Đại Nam
+  summary: "Chiến tranh Pháp – Đại Nam hoặc chiến tranh Pháp – Việt, hay còn được gọi là Pháp xâm lược Đại Nam là cuộc xung đột quân sự giữa nhà Nguyễn của Đại Nam và Đế quốc thực dân Pháp, diễn ra từ năm 1858 đến năm 1884."
   tags:
   - war
   sources:
@@ -4898,7 +4813,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1861
   era: thuoc-dia
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Cuộc nổi dậy Tạ Văn Phụng, hay còn gọi là Cuộc bạo loạn ven biển hoặc Nạn giặc biển; là cuộc nổi dậy do Tạ Văn Phụng lãnh đạo chống lại triều đình nhà Nguyễn ở vùng ven biển Bắc Kỳ diễn ra từ năm 1861 đến năm 1865."
   tags:
   - politics
   sources:
@@ -4911,7 +4826,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1861
   era: thuoc-dia
-  summary: Nguyễn Trung Trực đánh chìm tàu hi vọng của Pháp
+  summary: "Nguyễn Trung Trực (chữ Hán: 阮忠直, tên thật là Nguyễn Văn Lịch, 1838 – 27 tháng 10 năm 1868) là thủ lĩnh phong trào khởi nghĩa chống Pháp vào cuối thế kỷ 19 ở Nam Bộ Việt Nam."
   tags:
   - politics
   sources:
@@ -4924,7 +4839,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1862
   era: thuoc-dia
-  summary: "Cuộc kháng chiến của \"Bình Tây Đại Nguyên Soái\" Trương Định, năm 1864 ông bị phản bội và tự vẫn"
+  summary: "Bình Tây Đại Nguyên Soái Trương Định (chữ Hán: 張定; 1820 – 1864), tên thật là Trương Định, Trương Công Định, Trương Trường Định hay Trương Đăng Định, là võ quan triều Nguyễn, và là thủ lĩnh chống Pháp giai đoạn 1859 – 1864, trong lịch sử Việt Nam."
   tags:
   - war
   sources:
@@ -4949,7 +4864,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1867
   era: thuoc-dia
-  summary: Nhà Nguyễn cắt Nam Kỳ lục tỉnh nhượng cho Pháp
+  summary: "Nam Kì Lục tỉnh (南圻六省) hay Lục tỉnh (六省), là tên gọi của vùng Nam Bộ vào đầu thời nhà Nguyễn, tức là khoảng thời gian từ 2 năm 1831 và 1832 (cải cách hành chính của Minh Mạng) tới năm 1862 (khi Pháp chiếm 3 tỉnh Miền Đông) và năm 1867 (khi Pháp chiếm nốt 3 tỉnh Miền Tây)."
   tags:
   - politics
   sources:
@@ -4973,7 +4888,7 @@ events:
   year: 1887
   date_label: năm 1887
   era: thuoc-dia
-  summary: "Thực dân Pháp thành lập Liên bang Đông Dương, gồm Bắc Kỳ, Trung Kỳ, Nam Kỳ và Campuchia, đặt thủ đô tại Sài Gòn"
+  summary: "Liên bang Đông Dương (chữ Nôm: 聯邦東洋, tiếng Pháp: Union indochinoise, sau 1947 là Fédération indochinoise) hay còn gọi là Đông Dương thuộc Pháp, Đông Pháp, là lãnh thổ nằm dưới quyền cai trị của thực dân Pháp trong hơn 67 năm (1887-1954) tại khu vực Đông Nam Á, ngày nay thuộc lãnh thổ Việt Nam, Lào, Campuchia và đất đai của huyện Trạm Giang (tỉnh Quảng Đông, Trung Quốc)."
   tags:
   - politics
   sources:
@@ -5058,7 +4973,7 @@ events:
   year: 1917
   date_label: năm 1917
   era: thuoc-dia
-  summary: Khởi nghĩa Thái Nguyên
+  summary: "Khởi nghĩa Thái Nguyên hay Binh biến Thái Nguyên là tên gọi cuộc nổi dậy ở tỉnh lỵ Thái Nguyên vào năm 1917 do Trịnh Văn Cấn chỉ huy, chống lại chính quyền Bảo hộ của Pháp để giành độc lập cho người Việt."
   tags:
   - war
   sources:
@@ -5106,7 +5021,7 @@ events:
   year: 1940
   date_label: năm 1940
   era: thuoc-dia
-  summary: Quân đội Nhật Bản tiến vào Đông Dương
+  summary: "Quân đội Nhật Bản tiến vào Đông Dương với sự thỏa thuận của chính quyền Pháp, chấm dứt ách thống trị trực tiếp của Pháp tại Đông Dương."
   tags:
   - war
   sources:
@@ -5118,7 +5033,7 @@ events:
   year: 1944
   date_label: năm 1944
   era: thuoc-dia
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Quân đội nhân dân Việt Nam (QĐNDVN) là lực lượng quân sự của Việt Nam đồng thời là lực lượng nòng cốt của Lực lượng vũ trang nhân dân Việt Nam. Theo Bộ Quốc phòng Việt Nam, sứ mệnh là: \"Vì độc lập tự do của Tổ quốc, vì chủ nghĩa xã hội, vì hạnh phúc của nhân dân\"."
   tags:
   - war
   sources:
@@ -5131,7 +5046,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1945
   era: khang-chien
-  summary: Bảo Đại thoái vị
+  summary: "Bản Chiếu thoái vị của Bảo Đại là bản chiếu chính thức chấm dứt 143 năm Nhà Nguyễn cai trị cũng như chế độ quân chủ ở Việt Nam. Chiếu được Phạm Khắc Hòe, Tổng lý ngự tiền văn phòng của triều đình Huế soạn tại điện Kiến Trung, hoàng thành Huế, rồi được đưa ra niêm yết tại Phu Văn Lâu từ ngày 25 tháng 8 năm 1945."
   tags:
   - politics
   sources:
@@ -5157,7 +5072,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1945
   era: khang-chien
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Trần Văn Giàu (11 tháng 9 năm 1911 – 16 tháng 12 năm 2010) là nhà hoạt động cách mạng lão thành, nguyên Bí thư Xứ ủy Nam Kỳ, nguyên Chủ tịch Ủy ban kháng chiến Nam Bộ. Ông còn là Giáo sư, nhà khoa học, nhà nghiên cứu lịch sử, triết học và Nhà giáo Nhân dân Việt Nam."
   tags:
   - war
   sources:
@@ -5170,7 +5085,7 @@ events:
   month: 5
   date_label: tháng 5 năm 1945
   era: khang-chien
-  summary: "Thành lập Đế quốc Việt Nam, phụ thuộc Đế quốc Nhật Bản"
+  summary: "Tháng 3 năm 1945, phát xít Nhật đảo chính Pháp tại Đông Dương, buộc chính quyền Pháp phải giao quyền cho Nhật, chấm dứt nền bảo hộ của Pháp."
   tags:
   - politics
   sources:
@@ -5209,7 +5124,7 @@ events:
   month: 10
   date_label: tháng 10 năm 1945
   era: khang-chien
-  summary: "Chiến tranh Việt Nam, Chiến tranh Đông Dương lần thứ hai, hay Cuộc kháng chiến chống Mỹ cứu nước theo cách gọi ở Việt Nam, là cuộc xung đột diễn ra tại Việt Nam, Lào và Campuchia từ ngày 1 tháng 11 năm 1955 đến ngày 30 tháng 4 năm 1975 khi chính phủ Việt Nam Cộng hòa đầu hàng chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam."
+  summary: "Tháng 8 năm 1945, Việt Minh tổ chức biểu tình và giành chính quyền tại Sài Gòn cùng nhiều tỉnh thành Nam Bộ trong Cách mạng tháng Tám."
   tags:
   - politics
   sources:
@@ -5222,7 +5137,7 @@ events:
   month: 11
   date_label: tháng 11 năm 1945
   era: khang-chien
-  summary: "Năm 1945: Nạn đói gây ra cái chết của 2 triệu người (trong dân số 23 triệu)"
+  summary: "Cái Chết Đen là một đại dịch xảy ra ở châu Á và châu Âu trong thế kỷ XIV, mà đỉnh điểm là ở châu Âu trong 1346-1351, với số lượng người chết ở châu Âu và châu Á khoảng 75–200 triệu người."
   tags:
   - politics
   sources:
@@ -5248,7 +5163,7 @@ events:
   month: 3
   date_label: tháng 3 năm 1946
   era: khang-chien
-  summary: "Pháp lập nên Cộng hòa Tự trị Nam Kỳ thuộc Liên hiệp Pháp, thủ đô Sài Gòn"
+  summary: "Pháp lập nên Cộng hòa Tự trị Nam Kỳ thuộc Liên hiệp Pháp, một chính quyền đối lập với chính phủ Việt Nam Dân chủ Cộng hòa."
   tags:
   - politics
   sources:
@@ -5261,7 +5176,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1946
   era: khang-chien
-  summary: Hồ Chí Minh và đại diện chính phủ Cộng hòa Pháp J. Sainteny ký Tạm ước (Modus Vivendi)
+  summary: "Hồ Chí Minh (chữ Nho: 胡志明; 19 tháng 5 năm 1890 – 2 tháng 9 năm 1969), tên khai sinh là Nguyễn Sinh Cung, tên khi đi học là Nguyễn Tất Thành (chữ Nho: 阮生恭), còn được gọi phổ biến tại Việt Nam với tên gọi Bác Hồ hoặc Nguyễn Ái Quốc, là một nhà cách mạng và chính khách người Việt Nam."
   tags:
   - politics
   sources:
@@ -5326,7 +5241,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1947
   era: khang-chien
-  summary: Chiến dịch Việt Bắc Thu - Đông 1947
+  summary: Chiến dịch Việt Bắc Thu - Đông 1947 là chiến dịch phản công của lực lượng vũ trang nước Việt Nam Dân chủ Cộng hòa trước Cuộc hành quân Léa do quân đội Pháp thực hiện tại phía Bắc Việt Nam trong Chiến tranh Đông Dương.
   tags:
   - war
   sources:
@@ -5403,7 +5318,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1950
   era: khang-chien
-  summary: Chiến dịch Biên giới
+  summary: "Chiến dịch Biên giới Thu đông 1950, còn gọi là Chiến dịch Lê Hồng Phong 2, là một chiến dịch trong Chiến tranh Đông Dương do Quân đội nhân dân Việt Nam (được phía Pháp gọi là Việt Minh) thực hiện từ ngày 16 tháng 9 đến 14 tháng 10 năm 1950 nhằm phá vòng vây mà quân viễn chinh của Đệ Tứ Cộng hòa Pháp bố trí nhằm cô lập các căn cứ địa Việt Bắc."
   tags:
   - war
   sources:
@@ -5416,7 +5331,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1950
   era: khang-chien
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Hoa Kỳ can thiệp quân sự tại Việt Nam trong giai đoạn 1948–1975 là quá trình diễn biến của hàng loạt các chính sách, biện pháp chính trị, ngoại giao và quân sự của Mỹ nhằm thực hiện những mục tiêu của họ tại khu vực Đông Dương (trong đó Việt Nam là trọng tâm)."
   tags:
   - war
   sources:
@@ -5424,7 +5339,7 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-thang-1-trung-quoc-va-lien-xo-cong-nhan-viet-nam-dan-ch-1950
-  title: "Tháng 1: Trung Quốc và Liên Xô công nhận Việt Nam Dân chủ Cộng hòa"
+  title: Trung Quốc và Liên Xô công nhận Việt Nam Dân chủ Cộng hòa
   year: 1950
   month: 3
   date_label: tháng 3 năm 1950
@@ -5442,7 +5357,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1953
   era: khang-chien
-  summary: Quân Pháp bắt đầu xây dựng căn cứ tại Điện Biên Phủ
+  summary: "Năm 1953, quân đội Nhân dân Việt Nam bắt đầu xây dựng căn cứ địa kháng chiến và mở chiến dịch Tây Bắc chuẩn bị cho trận quyết chiến Điện Biên Phủ."
   tags:
   - war
   sources:
@@ -5450,12 +5365,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7_%28city%29
 - slug: vn-luat-cai-cach-ruong-dat-duoc-ho-chu-tich-phe-chuan-va-c-1953
-  title: "\"Luật cải cách ruộng đất\" được Hồ Chủ tịch phê chuẩn và chính thức ban hành"
+  title: Luật cải cách ruộng đất được ban hành
   year: 1953
   month: 2
   date_label: tháng 2 năm 1953
   era: khang-chien
-  summary: "\"Luật cải cách ruộng đất\" được Hồ Chủ tịch phê chuẩn và chính thức ban hành. Chương trình cải cách ruộng đất tại miền Bắc bắt đầu"
+  summary: "Cải cách ruộng đất tại miền Bắc Việt Nam là chương trình nhằm phân chia lại ruộng đất nông thôn, xóa bỏ văn hóa phong kiến, tiêu diệt các thành phần phản quốc (theo Pháp, chống đất nước), phản động (chống chính quyền) như địa chủ phản cách mạng, Việt gian, cường hào cộng tác với Pháp..."
   tags:
   - politics
   sources:
@@ -5476,10 +5391,10 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/State_of_Vietnam
 - slug: vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954
-  title: "Tháng 8-1954 đến tháng 5-1955: Cuộc di cư Việt Nam 1954"
+  title: Cuộc di cư Việt Nam 1954–1955
   year: 1954
-  month: 2
-  date_label: tháng 2 năm 1954
+  month: 8
+  date_label: tháng 8 năm 1954
   era: khang-chien
   summary: "Cuộc di cư năm 1954 (tiếng Anh: Operation Passage to Freedom, 'Chiến dịch Con đường đến Tự do', hoặc Operation Exodus) là một cuộc di cư của gần một triệu người Việt Nam từ miền Bắc Việt Nam (vùng tập kết quân sự do Việt Nam Dân chủ Cộng hòa kiểm soát) đến miền Nam Việt Nam (vùng tập kết quân sự do Liên hiệp Pháp quản lý) trong những năm 1954–1955."
   tags:
@@ -5520,7 +5435,7 @@ events:
   month: 12
   date_label: "tháng 12 năm 1954"
   era: khang-chien
-  summary: "Ngày 30 tháng 12 năm 1954, Liên bang Đông Dương chính thức bị giải thể hoàn toàn"
+  summary: "Liên bang Đông Dương (chữ Nôm: 聯邦東洋, tiếng Pháp: Union indochinoise, sau 1947 là Fédération indochinoise) hay còn gọi là Đông Dương thuộc Pháp, Đông Pháp, là lãnh thổ nằm dưới quyền cai trị của thực dân Pháp trong hơn 67 năm (1887-1954) tại khu vực Đông Nam Á, ngày nay thuộc lãnh thổ Việt Nam, Lào, Campuchia và đất đai của huyện Trạm Giang (tỉnh Quảng Đông, Trung Quốc)."
   tags:
   - politics
   sources:
@@ -5530,10 +5445,10 @@ events:
 - slug: vn-that-bai-cua-quan-phap-dat-nuoc-bi-chia-cat-thanh-hai-m-1954
   title: "Thất bại của quân Pháp, đất nước bị chia cắt thành hai miền vào tháng 7 năm 1954"
   year: 1954
-  month: 8
-  date_label: tháng 8 năm 1954
+  month: 11
+  date_label: tháng 11 năm 1954
   era: khang-chien
-  summary: "Sau thất bại của quân Pháp, đất nước bị chia cắt thành hai miền vào tháng 7 năm 1954"
+  summary: "Sau khi quân Pháp thất bại tại Điện Biên Phủ và Hiệp định Genève được ký, đất nước Việt Nam bị chia cắt tạm thời thành hai miền Nam – Bắc."
   tags:
   - war
   sources:
@@ -5546,7 +5461,7 @@ events:
   month: 9
   date_label: tháng 9 năm 1954
   era: khang-chien
-  summary: "Phía VNCH chưa từng ký kết bản Hiệp định Genève 1954 và khước từ việc tiến hành hiệp thương tổng tuyển cử với Việt Nam Dân chủ Cộng hòa, với lý do họ đưa ra là Việt Nam Dân chủ Cộng hòa không thể bảo đảm một cuộc bầu cử tự do và công bằng"
+  summary: Chính quyền Quốc gia Việt Nam chưa từng ký kết bản Hiệp định Genève 1954 và khước từ các điều khoản đình chiến liên quan.
   tags:
   - politics
   sources:
@@ -5559,7 +5474,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1955
   era: khang-chien
-  summary: "Ngô Đình Diệm phế truất Bảo Đại, lên làm Tổng thống, lập nên Việt Nam Cộng hòa"
+  summary: "Ngô Đình Diệm (chữ Hán: 吳廷琰; 3 tháng 1 năm 1901 – 2 tháng 11 năm 1963) là chính khách người Việt Nam. Ông từng làm quan triều Nguyễn thời vua Bảo Đại, sau đó làm Thủ tướng cuối cùng của Quốc gia Việt Nam, rồi trở thành Tổng thống Đệ nhất Việt Nam Cộng hòa từ năm 1955 sau khi thành công trong việc phế truất Bảo Đại, cho đến khi bị lật đổ vào năm 1963."
   tags:
   - politics
   sources:
@@ -5585,7 +5500,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1955
   era: khang-chien
-  summary: Ngô Đình Diệm từ chối tham gia tổng tuyển cử thống nhất Việt Nam theo hiệp định Genève
+  summary: "Ngô Đình Diệm (chữ Hán: 吳廷琰; 3 tháng 1 năm 1901 – 2 tháng 11 năm 1963) là chính khách người Việt Nam. Ông từng làm quan triều Nguyễn thời vua Bảo Đại, sau đó làm Thủ tướng cuối cùng của Quốc gia Việt Nam, rồi trở thành Tổng thống Đệ nhất Việt Nam Cộng hòa từ năm 1955 sau khi thành công trong việc phế truất Bảo Đại, cho đến khi bị lật đổ vào năm 1963."
   tags:
   - politics
   sources:
@@ -5598,7 +5513,7 @@ events:
   month: 5
   date_label: tháng 5 năm 1955
   era: khang-chien
-  summary: "Trưng cầu dân ý tại miền Nam Việt Nam, Ngô Đình Diệm vượt qua Bảo Đại và trở thành nguyên thủ quốc gia"
+  summary: "Ngô Đình Diệm (chữ Hán: 吳廷琰; 3 tháng 1 năm 1901 – 2 tháng 11 năm 1963) là chính khách người Việt Nam. Ông từng làm quan triều Nguyễn thời vua Bảo Đại, sau đó làm Thủ tướng cuối cùng của Quốc gia Việt Nam, rồi trở thành Tổng thống Đệ nhất Việt Nam Cộng hòa từ năm 1955 sau khi thành công trong việc phế truất Bảo Đại, cho đến khi bị lật đổ vào năm 1963."
   tags:
   - politics
   sources:
@@ -5611,7 +5526,7 @@ events:
   month: 6
   date_label: tháng 6 năm 1955
   era: khang-chien
-  summary: "Đến tháng 12 năm 1955, Quốc gia Việt Nam chính thức rút lui khỏi Khối Liên hiệp Pháp"
+  summary: "Quốc gia Việt Nam (tiếng Pháp: État du Viêt Nam) là một chính phủ thuộc Liên bang Đông Dương thuộc Liên hiệp Pháp, tuyên bố chủ quyền toàn bộ lãnh thổ Việt Nam, tồn tại trong giai đoạn từ giữa năm 1949 đến 1955."
   tags:
   - politics
   sources:
@@ -5624,7 +5539,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1956
   era: khang-chien
-  summary: Báo Nhân Văn bị đóng cửa. Chiến dịch chống Phong trào Nhân Văn-Giai Phẩm bắt đầu
+  summary: "Năm 1956, nhà văn Nhân Văn bị bắt giữ, mở đầu chiến dịch phê phán trào lưu \"Nhân văn – Giai phẩm\" trong giới trí thức miền Bắc."
   tags:
   - war
   sources:
@@ -5658,12 +5573,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/South_Vietnam
 - slug: vn-thang-2-hoi-nghi-trung-uong-dang-lao-dong-viet-nam-lan-1956
-  title: "Tháng 2: Hội nghị Trung ương Đảng Lao động Việt Nam lần thứ 9 tuyên bố các sai lầm trong"
+  title: Hội nghị Trung ương Đảng Lao động Việt Nam lần thứ 9
   year: 1956
   month: 4
   date_label: tháng 4 năm 1956
   era: khang-chien
-  summary: "Tháng 2: Hội nghị Trung ương Đảng Lao động Việt Nam lần thứ 9 tuyên bố các sai lầm trong cải cách ruộng đất"
+  summary: "Hội nghị Trung ương Đảng Lao động Việt Nam lần thứ 9 (1956) tổng kết và tuyên bố các sai lầm trong cải cách ruộng đất, mở đường cho điều chỉnh chính sách."
   tags:
   - politics
   sources:
@@ -5697,12 +5612,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
 - slug: vn-thang-9-dai-hoi-dai-bieu-toan-quoc-lan-3-cua-dang-1960
-  title: Tháng 9 Đại hội đại biểu toàn quốc lần 3 của Đảng
+  title: Đại hội đại biểu toàn quốc lần 3 của Đảng
   year: 1960
-  month: 2
-  date_label: tháng 2 năm 1960
+  month: 9
+  date_label: tháng 9 năm 1960
   era: khang-chien
-  summary: "Chiến tranh Việt Nam, Chiến tranh Đông Dương lần thứ hai, hay Cuộc kháng chiến chống Mỹ cứu nước theo cách gọi ở Việt Nam, là cuộc xung đột diễn ra tại Việt Nam, Lào và Campuchia từ ngày 1 tháng 11 năm 1955 đến ngày 30 tháng 4 năm 1975 khi chính phủ Việt Nam Cộng hòa đầu hàng chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam."
+  summary: "Đại hội đại biểu toàn quốc lần thứ 3 của Đảng Lao động Việt Nam họp tháng 9 năm 1960, thông qua Cương lĩnh và Điều lệ, quyết định đổi tên thành Đảng Cộng sản Việt Nam."
   tags:
   - politics
   sources:
@@ -5715,7 +5630,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1961
   era: khang-chien
-  summary: Kế hoạch Chiến tranh đặc biệt
+  summary: "Staley-Taylor (phát âm tiếng Việt: Xtalây - Taylo) là tên một kế hoạch thực thi chiến lược \"Chiến tranh đặc biệt\" của Hoa Kỳ trong Chiến tranh Việt Nam. Kế hoạch này được công bố tháng 5 năm 1961, mang tên hai người soạn thảo là nhà kinh tế học Eugene Staley của Viện nghiên cứu Stanford - Đại học Stanford và Đại tướng Maxwell D."
   tags:
   - war
   sources:
@@ -5767,7 +5682,7 @@ events:
   month: 3
   date_label: tháng 3 năm 1963
   era: khang-chien
-  summary: "Quân Giải Phóng chiến thắng trong Trận Ấp Bắc, lần đầu thành công trong chiến thuật chống trực thăng vận và thiết xa vận"
+  summary: Trận Ấp Bắc là một trận đánh quy mô khá lớn diễn ra vào giai đoạn đầu của chiến tranh Việt Nam với kết quả là chiến thắng lớn đầu tiên của quân vũ trang Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (phía Hoa Kỳ và Việt Nam Cộng hòa gọi là Việt Cộng) trước đội quân chính quy của Quân lực Việt Nam Cộng hòa được cố vấn Mỹ chỉ huy.
   tags:
   - war
   sources:
@@ -5793,7 +5708,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1964
   era: khang-chien
-  summary: Nguyễn Khánh đảo chính lật đổ chính quyền của Dương Văn Minh
+  summary: "Dương Văn Minh (16 tháng 2 năm 1916 – 6 tháng 8 năm 2001), là một trong những nhân vật chính trị và quân sự quan trọng của Việt Nam Cộng hòa trong thời kỳ Chiến tranh Việt Nam. Ông từng là tướng lĩnh cấp cao, của Quân lực Việt Nam Cộng hòa, hàm Đại tướng, đảm nhiệm nhiều vai trò lãnh đạo, trong đó có chức Tổng thống Việt Nam Cộng hòa cuối cùng trước thời điểm Sài Gòn thất thủ năm 1975."
   tags:
   - politics
   sources:
@@ -5819,7 +5734,7 @@ events:
   month: 4
   date_label: tháng 4 năm 1964
   era: khang-chien
-  summary: "Lợi dụng sự kiện Vịnh Bắc Bộ, để trả đũa Mỹ thực hiện Chiến dịch Mũi Tên Xuyên, bắt đầu thời kì ném bom miền Bắc"
+  summary: "Sự kiện Vịnh Bắc Bộ (tiếng Anh: Gulf of Tonkin incident) là một cuộc chạm trán tầm cỡ quốc tế dẫn tới việc Hoa Kỳ tham gia trực tiếp hơn vào cuộc Chiến tranh Việt Nam. Sự kiện bao gồm hai cuộc đụng độ; sự kiện lần đầu, được chứng minh là đã xảy ra, vào ngày 2 tháng Tám năm 1964, là do quân đội Việt Nam Dân chủ Cộng hòa (VNDCCH) tiến hành để đáp lại những chiến dịch ngầm của Mỹ ở vùng vịnh."
   tags:
   - war
   sources:
@@ -5881,10 +5796,10 @@ events:
 - slug: vn-thang-8-chien-dich-starlite-chien-dich-quan-su-tren-bo-1965
   title: "Tháng 8: Chiến dịch Starlite - chiến dịch quân sự trên bộ lớn đầu tiên trong chiến lược"
   year: 1965
-  month: 6
-  date_label: tháng 6 năm 1965
+  month: 8
+  date_label: tháng 8 năm 1965
   era: khang-chien
-  summary: "Tháng 8: Chiến dịch Starlite - chiến dịch quân sự trên bộ lớn đầu tiên trong chiến lược tìm diệt"
+  summary: "Tháng 8 năm 1965, chiến dịch Starlite bùng nổ — chiến dịch quân sự trên bộ lớn đầu tiên trong chiến lược \"tìm và tiêu diệt\" của Mỹ tại miền Nam Việt Nam."
   tags:
   - war
   sources:
@@ -5894,10 +5809,10 @@ events:
 - slug: vn-thang-9-bau-cu-quoc-hoi-lap-hien-viet-nam-cong-hoa-1966
   title: "Tháng 9: Bầu cử Quốc hội Lập hiến Việt Nam Cộng hòa"
   year: 1966
-  month: 1
-  date_label: tháng 1 năm 1966
+  month: 9
+  date_label: tháng 9 năm 1966
   era: khang-chien
-  summary: "Chiến tranh Việt Nam, Chiến tranh Đông Dương lần thứ hai, hay Cuộc kháng chiến chống Mỹ cứu nước theo cách gọi ở Việt Nam, là cuộc xung đột diễn ra tại Việt Nam, Lào và Campuchia từ ngày 1 tháng 11 năm 1955 đến ngày 30 tháng 4 năm 1975 khi chính phủ Việt Nam Cộng hòa đầu hàng chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam."
+  summary: "Tháng 9 năm 1966, bầu cử Quốc hội Lập hiến Việt Nam Cộng hòa, đưa Nguyễn Văn Thiệu lên làm chủ tịch."
   tags:
   - politics
   sources:
@@ -5905,12 +5820,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
 - slug: vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966
-  title: "Tháng 3 - Tháng 6: Khủng hoảng Phật giáo Nam Việt Nam, 1966"
+  title: Khủng hoảng Phật giáo miền Nam 1966
   year: 1966
-  month: 2
-  date_label: tháng 2 năm 1966
+  month: 6
+  date_label: tháng 6 năm 1966
   era: khang-chien
-  summary: "Biến cố Phật giáo 1963, còn được gọi là sự kiện đàn áp Phật giáo 1963, pháp nạn Phật giáo Việt Nam 1963 hay gọi đơn giản là phong trào Phật giáo 1963 là một sự kiện đỉnh điểm trong cao trào đấu tranh đòi quyền tự do và bình đẳng tôn giáo của các tín đồ Phật giáo tại miền Nam Việt Nam vào năm 1963."
+  summary: "Trong năm 1966, cuộc khủng hoảng Phật giáo ở miền Nam Việt Nam leo thang với các cuộc biểu tình của tăng ni và Phật tử đòi tự do tôn giáo, chống chính quyền Ngô Đình Diệm–Nguyễn Văn Thiệu."
   tags:
   - culture
   sources:
@@ -5949,7 +5864,7 @@ events:
   month: 1
   date_label: "tháng 1 năm 1967"
   era: khang-chien
-  summary: "Chiến dịch Cedar Falls (tiếng Việt: Chiến dịch bóc vỏ Trái Đất) là chiến dịch quân sự từ ngày 8 tháng 1 đến 26 tháng 1 năm 1967 trong Chiến tranh Việt Nam do Quân đội Mỹ và Quân lực Việt Nam Cộng hòa thực hiện nhằm phá hủy các căn cứ của Quân Giải phóng miền Nam Việt Nam ở \"Tam giác sắt\" (khu vực rộng 155 km² nằm giữa sông Sài Gòn và đường 13, khoảng 40 km phía bắc trung tâm Sài Gòn), nơi có hệ thống Địa đạo Củ Chi"
+  summary: "Chiến dịch Cedar Falls (tiếng Việt: Chiến dịch bóc vỏ Trái Đất) là chiến dịch quân sự từ ngày 8 tháng 1 đến 26 tháng 1 năm 1967 trong Chiến tranh Việt Nam do Quân đội Mỹ và Quân lực Việt Nam Cộng hòa thực hiện nhằm phá hủy các căn cứ của Quân Giải phóng miền Nam Việt Nam ở \"Tam giác sắt\" (khu vực rộng 155 km² nằm giữa sông Sài Gòn và đường 13, khoảng 40 km phía bắc trung tâm Sài Gòn), nơi có hệ thống Địa đạo Củ Chi là căn cứ quan trọng của quân Giải phóng."
   tags:
   - war
   sources:
@@ -6065,7 +5980,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1972
   era: khang-chien
-  summary: Chiến dịch Điện Biên Phủ trên không
+  summary: "Chiến dịch Linebacker II hay Chiến dịch Điện Biên Phủ trên không, còn gọi là Trận mưa bom Giáng sinh hay sự kiện Mười hai ngày đêm, là trận không chiến cuối cùng giữa Hoa Kỳ và Việt Nam Dân chủ Cộng hoà, diễn ra từ ngày 18 đến ngày 30 tháng 12 năm 1972 trên bầu trời miền Bắc Việt Nam trong bối cảnh các cuộc hòa đàm Paris hướng đến việc chấm dứt chiến tranh và lập lại hòa bình ở Việt Nam đi đến ngõ cụt."
   tags:
   - war
   sources:
@@ -6104,7 +6019,7 @@ events:
   month: 12
   date_label: "tháng 12 năm 1972"
   era: khang-chien
-  summary: "12 ngày đêm của Chiến dịch Linebacker II ném bom rải thảm miền Bắc - chiến dịch quân sự cuối cùng của Mỹ tại Việt Nam"
+  summary: "Chiến dịch Linebacker II hay Chiến dịch Điện Biên Phủ trên không, còn gọi là Trận mưa bom Giáng sinh hay sự kiện Mười hai ngày đêm, là trận không chiến cuối cùng giữa Hoa Kỳ và Việt Nam Dân chủ Cộng hoà, diễn ra từ ngày 18 đến ngày 30 tháng 12 năm 1972 trên bầu trời miền Bắc Việt Nam trong bối cảnh các cuộc hòa đàm Paris hướng đến việc chấm dứt chiến tranh và lập lại hòa bình ở Việt Nam đi đến ngõ cụt."
   tags:
   - war
   sources:
@@ -6151,12 +6066,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands
 - slug: vn-thang-9-quoc-hoi-my-chi-chap-thuan-chi-700-trieu-usd-vi-1974
-  title: "Tháng 9: Quốc hội Mỹ chỉ chấp thuận chi 700 triệu USD viện trợ quân sự cho Việt Nam Cộng"
+  title: Quốc hội Mỹ chấp thuận viện trợ 700 triệu USD cho miền Nam
   year: 1974
-  month: 2
-  date_label: tháng 2 năm 1974
+  month: 9
+  date_label: tháng 9 năm 1974
   era: khang-chien
-  summary: "Tháng 9: Quốc hội Mỹ chỉ chấp thuận chi 700 triệu USD viện trợ quân sự cho Việt Nam Cộng hòa. Dẫn đến tình trạng thiếu kinh phí và làm giảm khả năng hoạt động cũng như tinh thần của QLVNCH"
+  summary: "Tháng 9 năm 1974, Quốc hội Mỹ thông qua ngân sách chỉ viện trợ 700 triệu USD cho Việt Nam Cộng hòa, mức cắt giảm lớn khiến chính quyền Sài Gòn thiếu kinh phí và tinh thần quân đội suy giảm."
   tags:
   - war
   sources:
@@ -6169,7 +6084,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1975
   era: thong-nhat-doi-moi
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Chiến dịch Hồ Chí Minh, tên ban đầu là Chiến dịch Giải phóng Sài Gòn – Gia Định, là chiến dịch cuối cùng của Quân Giải phóng miền Nam Việt Nam trong Cuộc Tổng tấn công và nổi dậy mùa Xuân năm 1975 và Chiến tranh Việt Nam."
   tags:
   - war
   sources:
@@ -6182,7 +6097,7 @@ events:
   month: 2
   date_label: tháng 2 năm 1975
   era: thong-nhat-doi-moi
-  summary: QLVNCH bỏ Quảng Đức
+  summary: "Tháng 5 năm 1975, Quân lực Việt Nam Cộng hòa bỏ Quảng Đức sau khi lực lượng của Mặt trận Dân tộc Giải phóng tấn công, mở đường tiến vào thành phố."
   tags:
   - politics
   sources:
@@ -6195,7 +6110,7 @@ events:
   month: 3
   date_label: tháng 3 năm 1975
   era: thong-nhat-doi-moi
-  summary: Bình Thuận thất thủ. Vùng 2 Chiến thuật sụp đổ hoàn toàn
+  summary: "Ngô Tấn Nghĩa (Tháng 9 năm 1926 – 2 tháng 5 năm 2020) là cựu sĩ quan Quân lực Việt Nam Cộng hòa cấp bậc Đại tá, từng giữ chức Tỉnh trưởng kiêm Tiểu khu trưởng Tiểu khu Bình Thuận cuối cùng từ năm 1969 đến năm 1975."
   tags:
   - politics
   sources:
@@ -6260,7 +6175,7 @@ events:
   month: 9
   date_label: tháng 9 năm 1975
   era: thong-nhat-doi-moi
-  summary: "Quân đội Nhân dân Việt Nam tấn công Ban Mê Thuột. Ngày hôm sau, thị xã thất thủ"
+  summary: "Đầu năm 1975, Quân đội Nhân dân Việt Nam và lực lượng giải phóng đồng loạt tấn công đợt cuối, nhanh chóng chiếm Ban Mê Thuột và các tỉnh Tây Nguyên."
   tags:
   - war
   sources:
@@ -6299,7 +6214,7 @@ events:
   month: 12
   date_label: tháng 12 năm 1975
   era: thong-nhat-doi-moi
-  summary: "Chiến dịch Đường 14 - Phước Long của Quân Giải Phóng thắng lợi. Chiến thắng quan trọng củng cố quyết tâm của Bộ chính trị Đảng Cộng sản Việt Nam: Mỹ không còn khả năng quay lại miền Nam, Quân lực Việt Nam Cộng hoà không còn đủ sức hành quân giải tỏa quy mô lớn"
+  summary: "Chiến dịch Đường 14 – Phước Long là trận đụng độ quân sự lớn giữa Quân Giải phóng miền Nam Việt Nam và Quân lực Việt Nam Cộng hòa diễn ra trên địa bàn tỉnh Phước Long trong chiến tranh Việt Nam, kết quả là Quân Giải phóng miền Nam Việt Nam chiến thắng và chiếm được Phước Long."
   tags:
   - war
   sources:
@@ -6344,12 +6259,12 @@ events:
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-le-thanh-khoi-tai-ban-cuon-sach-tren-voi-nhieu-bo-sung-1981
-  title: "Lê Thành Khôi tái bản cuốn sách trên với nhiều bổ sung, đổi tên sách là"
+  title: Lê Thành Khôi tái bản sách lịch sử Việt Nam dưới tựa mới
   year: 1981
-  month: 2
-  date_label: tháng 2 năm 1981
+  month: 6
+  date_label: tháng 6 năm 1981
   era: thong-nhat-doi-moi
-  summary: "Năm 1981, Lê Thành Khôi tái bản cuốn sách trên với nhiều bổ sung, đổi tên sách là Histoire du Vietnam des origines à 1858 và vẫn giữ luận điểm cũ khi tác giả viết: \"Nếu chỉ cần vượt giới tuyến là thống nhất đất nước rồi, thì công"
+  summary: "Năm 1981, sử gia Lê Thành Khôi tái bản cuốn sách của mình với nhiều bổ sung, đổi tên thành Histoire du Vietnam des origines à 1858, nhưng vẫn giữ luận điểm cũ rằng chỉ cần vượt giới tuyến là có thể thống nhất đất nước."
   tags:
   - politics
   sources:
@@ -6361,7 +6276,7 @@ events:
   year: 1988
   date_label: năm 1988
   era: thong-nhat-doi-moi
-  summary: "Xung đột Trường Sa, Trung Quốc chiến được đá Gạc Ma, Việt Nam giữ được đá Cô Lin và đá Len Đao"
+  summary: "Xung đột Việt Nam – Trung Quốc 1979–1991 là một chuỗi các cuộc đụng độ quân sự trên biên giới và hải đảo giữa hai nước Cộng hòa Xã hội chủ nghĩa Việt Nam và Cộng hòa Nhân dân Trung Hoa, diễn ra ngay sau cuộc chiến tranh biên giới năm 1979 và kéo dài cho đến năm 1991 khi quan hệ hai bên chính thức được bình thường hóa."
   tags:
   - technology
   sources:
@@ -6386,7 +6301,7 @@ events:
   month: 1
   date_label: tháng 1 năm 1995
   era: thong-nhat-doi-moi
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
+  summary: "Sau sự kiện 30 tháng 4 năm 1975, vấn đề bình thường hóa quan hệ ngoại giao Việt Nam - Hoa Kỳ được đặt ra. Tuy nhiên đến hai mươi năm sau, tức ngày 11 tháng 7 năm 1995, Tổng thống Hoa Kỳ Bill Clinton và Thủ tướng Việt Nam Võ Văn Kiệt mới tuyên bố bình thường hóa quan hệ ngoại giao giữa hai quốc gia."
   tags:
   - politics
   sources:
@@ -6419,18 +6334,6 @@ events:
   - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
   difficulty: 3
   wiki: https://en.wikipedia.org/wiki/France
-- slug: vn-le-van-sieu-2004-viet-nam-van-minh-su-cuong-nha-xuat-ba-2004
-  title: "* Lê Văn Siêu (2004), Việt Nam văn minh sử cương, Nhà Xuất bản Thanh niên"
-  year: 2004
-  date_label: năm 2004
-  era: thong-nhat-doi-moi
-  summary: "Nước Việt Nam, với đường bờ biển dài, vùng nội địa nhiều dãy núi hiểm trở cùng hai vùng đồng bằng châu thổ lớn, đã trở thành cái nôi của nhiều nền văn hóa xuyên suốt chiều dài lịch sử. Vị trí địa chiến lược tại khu vực Đông Nam Á đã biến nơi đây thành ngã tư giao thương và tâm điểm của các cuộc xung đột, góp phần tạo nên một quá khứ đầy biến động và phức tạp."
-  tags:
-  - politics
-  sources:
-  - https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam
-  difficulty: 3
-  wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
 - slug: vn-unesco-da-cong-nhan-thanh-nha-ho-o-tinh-thanh-hoa-la-di-2011
   title: UNESCO đã công nhận Thành nhà Hồ ở tỉnh Thanh Hóa là di sản thế giới
   year: 2011
@@ -6472,7 +6375,7 @@ events:
   year: 2020
   date_label: năm 2020
   era: thong-nhat-doi-moi
-  summary: Đại dịch COVID-19
+  summary: "Vào ngày 23 tháng 1 năm 2020, trường hợp đầu tiên mắc COVID-19 do virus SARS-CoV-2 gây ra được xác nhận tại Thành phố Hồ Chí Minh, Việt Nam. Xã hội, kinh tế bị tác động bởi đại dịch. Các hoạt động kiểm soát đã diễn ra trong đó có hạn chế tự do di chuyển."
   tags:
   - medicine
   sources:
@@ -6482,10 +6385,10 @@ events:
 - slug: vn-hue-thanh-thanh-pho-truc-thuoc-trung-uong-2025
   title: Huế thành Thành phố trực thuộc trung ương
   year: 2025
-  month: 1
-  date_label: tháng 1 năm 2025
+  month: 7
+  date_label: tháng 7 năm 2025
   era: thong-nhat-doi-moi
-  summary: "Huế là một trong chín thành phố trực thuộc trung ương và là thành phố di sản của Việt Nam. Thành phố là một trong các trung tâm văn hóa, y tế và giáo dục lớn của Việt Nam. Đây là thành phố ven biển nằm ở phía nam vùng Bắc Trung Bộ, miền Trung Việt Nam. Huế hiện là đô thị loại I, là thành phố trung tâm cấp vùng và cấp quốc gia."
+  summary: "Thành phố Huế trở thành đô thị trực thuộc trung ương, do trung ương quản lý trực tiếp, trong đợt sắp xếp đơn vị hành chính năm 2025."
   tags:
   - politics
   sources:
@@ -6495,10 +6398,10 @@ events:
 - slug: vn-sap-nhap-cac-tinh-thanh-va-phuong-xa-bo-cap-huyen-2025
   title: "Sáp nhập các tỉnh thành và phường xã, bỏ cấp huyện"
   year: 2025
-  month: 2
-  date_label: tháng 2 năm 2025
+  month: 6
+  date_label: tháng 6 năm 2025
   era: thong-nhat-doi-moi
-  summary: "Sáp nhập các tỉnh, thành Việt Nam là một trong những chương trình quan trọng nhất nằm trong đợt Cải cách thể chế Việt Nam 2024–2025. Việc sáp nhập tỉnh, thành này chính thức được công bố trên các phương tiện truyền thông đại chúng vào ngày 1 tháng 3 năm 2025."
+  summary: "Quốc hội thông qua nghị quyết sắp xếp đơn vị hành chính cấp tỉnh, giảm mạnh số tỉnh thành và bỏ cấp huyện, chuyển sang mô hình chính quyền địa phương hai cấp."
   tags:
   - politics
   sources:
@@ -6510,7 +6413,7 @@ events:
   year: 2026
   date_label: năm 2026
   era: thong-nhat-doi-moi
-  summary: Đồng Nai thành Thành phố trực thuộc trung ương
+  summary: "Tỉnh Đồng Nai sau khi sáp nhập với Bình Phước được nâng cấp thành thành phố trực thuộc trung ương, trở thành đô thị có diện tích lớn nhất Việt Nam."
   tags:
   - politics
   sources:

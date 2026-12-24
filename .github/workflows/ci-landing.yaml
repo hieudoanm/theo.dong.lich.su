@@ -49,6 +49,8 @@ jobs:
           cache-dependency-glob: 'packages/data/uv.lock'
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
+      - name: Data validation
+        run: pnpm data:validate
       - name: Data pipeline tests
         run: pnpm data:test
       - name: Build event data

@@ -69,3 +69,155 @@ def test_wiki_must_be_valid_url() -> None:
     }
     result = validate_bundle(modified)
     assert any("wiki must be a valid http(s) URL" in error for error in result.errors)
+
+
+def _minimal_event(**overrides):
+    event = {
+        "slug": "vn-test-event",
+        "title": "Sự kiện thử nghiệm",
+        "year": 1900,
+        "date_label": "năm 1900",
+        "era": "test-era",
+        "summary": "Đây là phần mô tả thử nghiệm cho sự kiện kiểm tra validator.",
+        "tags": ["culture"],
+        "sources": ["https://example.com/source"],
+        "wiki": "https://en.wikipedia.org/wiki/Test",
+        "difficulty": 3,
+    }
+    event.update(overrides)
+    return event
+
+
+def _minimal_bundle(events):
+    return {
+        "eras": [
+            {
+                "slug": "test-era",
+                "title": "Thời đại thử",
+                "start_year": 1800,
+                "end_year": 2000,
+                "summary": "Kỷ nguyên thử nghiệm.",
+            }
+        ],
+        "events": events,
+    }
+
+
+def test_year_zero_is_rejected() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", year=0),
+            _minimal_event(slug="b", year=1),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert not result.valid
+
+
+def test_invalid_month_is_rejected() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", month=13),
+            _minimal_event(slug="b"),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert not result.valid
+
+
+def test_duplicate_slug_is_rejected() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="same"),
+            _minimal_event(slug="same"),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert any("duplicate event slug" in error for error in result.errors)
+
+
+def test_unknown_era_is_rejected() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", era="missing-era"),
+            _minimal_event(slug="b"),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert any("does not resolve" in error for error in result.errors)
+
+
+def test_malformed_source_url_is_rejected() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", sources=["not-a-url"]),
+            _minimal_event(slug="b"),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert any("sources must be valid" in error for error in result.errors)
+
+
+def test_shared_year_requires_distinct_months() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", year=1900, month=1),
+            _minimal_event(slug="b", year=1900, month=1),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert any("distinct months" in error for error in result.errors)
+
+
+def test_year_outside_era_is_warning_not_error() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", year=1950),
+            _minimal_event(slug="b", year=1999),
+        ]
+    )
+    # era covers 1800..2000 so move event out instead
+    bundle["events"][0]["year"] = 1700
+    bundle["events"][0]["date_label"] = "năm 1700"
+    result = validate_bundle(bundle)
+    assert result.valid
+    assert any("outside era" in w for w in result.warnings or [])
+
+
+def test_duplicate_summary_across_events_warns() -> None:
+    shared = "Nhiều sự kiện không liên quan có thể dùng chung một mô tả."
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", summary=shared, year=1901),
+            _minimal_event(slug="b", summary=shared, year=1902),
+            _minimal_event(slug="c", summary=shared, year=1903),
+            _minimal_event(slug="d", summary=shared, year=1904),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert result.valid
+    assert any("summary shared by" in w for w in result.warnings or [])
+
+
+def test_summary_identical_to_title_warns() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", summary="Sự kiện thử nghiệm", year=1905),
+            _minimal_event(slug="b", year=1906),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert result.valid
+    assert any("summary identical to title" in w for w in result.warnings or [])
+
+
+def test_wiki_year_article_warns() -> None:
+    bundle = _minimal_bundle(
+        [
+            _minimal_event(slug="a", wiki="https://en.wikipedia.org/wiki/1900", year=1907),
+            _minimal_event(slug="b", year=1908),
+        ]
+    )
+    result = validate_bundle(bundle)
+    assert result.valid
+    assert any("year article" in w for w in result.warnings or [])

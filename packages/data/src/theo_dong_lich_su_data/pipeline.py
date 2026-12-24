@@ -44,10 +44,15 @@ DEFAULT_EVENTS_PATH = PROJECT_ROOT / "events" / "vietnam.yaml"
 @dataclass(frozen=True)
 class ValidationResult:
     errors: list[str]
+    warnings: list[str] | None = None
 
     @property
     def valid(self) -> bool:
         return not self.errors
+
+    @property
+    def all_messages(self) -> list[str]:
+        return [*self.errors, *(self.warnings or [])]
 
 
 def load_bundle(path: Path = DEFAULT_EVENTS_PATH) -> dict[str, Any]:
@@ -140,6 +145,8 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
 
         if not isinstance(event.get("year"), int) or isinstance(event.get("year"), bool):
             errors.append(f"{label}: year must be an integer")
+        elif event["year"] == 0:
+            errors.append(f"{label}: year 0 is not a valid historical year")
         month = event.get("month")
         if month is not None and (
             not isinstance(month, int) or isinstance(month, bool) or not 1 <= month <= 12
@@ -186,7 +193,91 @@ def validate_bundle(bundle: dict[str, Any]) -> ValidationResult:
         elif len(set(months)) != len(months):
             errors.append(f"year {year}: events sharing a year must have distinct months")
 
-    return ValidationResult(errors)
+    warnings = _content_warnings(eras, events)
+    return ValidationResult(errors, warnings)
+
+
+def _content_warnings(
+    eras: list[Any], events: list[dict[str, Any]]
+) -> list[str]:
+    """Editorial warnings — reported but never fatal."""
+    warnings: list[str] = []
+    era_by_slug = {
+        era.get("slug"): era for era in eras if isinstance(era, dict)
+    }
+
+    title_counts: dict[str, int] = {}
+    summary_counts: dict[str, int] = {}
+    source_counts: dict[str, int] = {}
+    for event in events:
+        if not isinstance(event, dict):
+            continue
+        title = str(event.get("title", "")).strip()
+        summary = str(event.get("summary", "")).strip()
+        title_counts[title] = title_counts.get(title, 0) + 1
+        summary_counts[summary] = summary_counts.get(summary, 0) + 1
+        for source in event.get("sources") or []:
+            if isinstance(source, str):
+                source_counts[source] = source_counts.get(source, 0) + 1
+
+    for event in events:
+        if not isinstance(event, dict):
+            continue
+        label = str(event.get("slug", "event"))
+        title = str(event.get("title", "")).strip()
+        summary = str(event.get("summary", "")).strip()
+
+        if title_counts.get(title, 0) > 1:
+            warnings.append(f"{label}: duplicate title {title!r}")
+        if summary == title:
+            warnings.append(f"{label}: summary identical to title")
+        elif 0 < len(summary.split()) < 12:
+            warnings.append(f"{label}: very short summary ({len(summary.split())} words)")
+        if summary and not re.search(r"[.!?…][\"'”’]?$", summary):
+            warnings.append(f"{label}: summary lacks terminal punctuation")
+        if len(title) > 110:
+            warnings.append(f"{label}: unusually long title ({len(title)} chars)")
+        if "thể loại" in title.lower():
+            warnings.append(f"{label}: title contains template residue")
+        year = event.get("year")
+        month = event.get("month")
+        era = era_by_slug.get(event.get("era"))
+        if (
+            isinstance(year, int)
+            and isinstance(era, dict)
+            and not (era["start_year"] <= year <= era["end_year"])
+        ):
+            warnings.append(
+                f"{label}: year {year} outside era {event.get('era')!r} "
+                f"({era['start_year']}..{era['end_year']})"
+            )
+        if (
+            month is not None
+            and isinstance(year, int)
+            and sum(
+                1
+                for other in events
+                if isinstance(other, dict) and other.get("year") == year
+            )
+            == 1
+        ):
+            warnings.append(f"{label}: month set on a unique-year event")
+        wiki = event.get("wiki")
+        if isinstance(wiki, str) and re.fullmatch(r"https://en\.wikipedia\.org/wiki/\d{3,4}", wiki):
+            warnings.append(f"{label}: wiki link points to a year article")
+        for source in event.get("sources") or []:
+            if isinstance(source, str) and "vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_Vi%E1%BB%87t_Nam" in source:
+                warnings.append(f"{label}: generic source (master chronology article)")
+                break
+
+    for summary, count in summary_counts.items():
+        if count > 3 and summary:
+            warnings.append(f"summary shared by {count} events: {summary[:60]!r}…")
+    for source, count in source_counts.items():
+        if count > 200:
+            warnings.append(f"source used by {count} events: {source}")
+
+    return warnings
 
 
 def validate_events(events: list[dict[str, Any]]) -> ValidationResult:

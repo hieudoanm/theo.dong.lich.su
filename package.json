@@ -14,17 +14,18 @@
     "node": "26.15.1"
   },
   "scripts": {
-    "dev": "pnpm --filter @theo-dong-lich-su/landing dev",
-    "predev": "kill-port 3000 || true",
-    "clean": "rimraf packages/landing/.next packages/landing/out",
     "build": "pnpm --filter @theo-dong-lich-su/landing build",
-    "lint": "pnpm --filter @theo-dong-lich-su/landing lint",
-    "test": "pnpm --filter @theo-dong-lich-su/landing test",
-    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck",
+    "clean": "rimraf packages/landing/.next packages/landing/out",
+    "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json",
+    "data:test": "cd packages/data && uv run pytest",
+    "data:validate": "cd packages/data && uv run tdls-data validate",
+    "dev": "pnpm --filter @theo-dong-lich-su/landing dev",
     "format": "pnpm -r --if-present format",
     "format:check": "pnpm -r --if-present format:check",
-    "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json",
-    "data:test": "cd packages/data && uv run pytest"
+    "lint": "pnpm --filter @theo-dong-lich-su/landing lint",
+    "predev": "kill-port 3000 || true",
+    "test": "pnpm --filter @theo-dong-lich-su/landing test",
+    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
