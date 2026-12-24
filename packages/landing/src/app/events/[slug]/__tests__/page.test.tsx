@@ -5,7 +5,7 @@ import EventPage, {
   generateStaticParams,
 } from '@/app/events/[slug]/page';
 import { AppProviders } from '@/components/AppProviders';
-import { EVENTS, getAdjacentEvents, getEra, getEvent } from '@/lib/content';
+import { EVENTS, getAdjacentEvents, getEra } from '@/lib/content';
 
 type EventPageComponent = (props: {
   params: Promise<{ slug: string }>;
@@ -24,7 +24,7 @@ describe('EventPage', () => {
   });
 
   it('generates metadata for a known event and empty for unknown', async () => {
-    const event = getEvent('vn-dinh-bo-linh-968')!;
+    const event = EVENTS[1];
     const meta = await generateMetadata({
       params: Promise.resolve({ slug: event.slug }),
     });
@@ -37,12 +37,10 @@ describe('EventPage', () => {
 
   it('renders event detail with era, sources and neighbours', async () => {
     const element = await renderEventPage({
-      params: Promise.resolve({ slug: 'vn-dinh-bo-linh-968' }),
+      params: Promise.resolve({ slug: EVENTS[1].slug }),
     });
-    render(
-      <AppProviders>{element as React.ReactElement}</AppProviders>
-    );
-    const event = getEvent('vn-dinh-bo-linh-968')!;
+    render(<AppProviders>{element as React.ReactElement}</AppProviders>);
+    const event = EVENTS[1];
     expect(
       screen.getByRole('heading', { name: event.title })
     ).toBeInTheDocument();
@@ -60,9 +58,7 @@ describe('EventPage', () => {
     const element = await renderEventPage({
       params: Promise.resolve({ slug: first.slug }),
     });
-    render(
-      <AppProviders>{element as React.ReactElement}</AppProviders>
-    );
+    render(<AppProviders>{element as React.ReactElement}</AppProviders>);
     expect(
       screen.getByRole('heading', { name: first.title })
     ).toBeInTheDocument();

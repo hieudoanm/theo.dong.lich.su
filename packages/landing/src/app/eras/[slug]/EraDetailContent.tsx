@@ -19,7 +19,10 @@ export const EraDetailContent: FC<EraDetailContentProps> = ({
 
   return (
     <main className="mx-auto w-full max-w-4xl px-4 py-12">
-      <nav className="breadcrumbs mb-6 text-xs" aria-label={t('common.breadcrumb')}>
+      <nav
+        className="breadcrumbs mb-6 text-xs"
+        aria-label={t('common.breadcrumb')}
+      >
         <ul>
           <li>
             <Link href="/eras">{t('common.eras')}</Link>

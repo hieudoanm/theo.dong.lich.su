@@ -1,6 +1,7 @@
 'use client';
 
 import type { FC } from 'react';
+import { translate } from '@/i18n/messages';
 
 interface GlobalErrorProps {
   error: Error & { digest?: string };
@@ -22,14 +23,14 @@ const GlobalError: FC<GlobalErrorProps> = ({ error, reset }) => (
       }}
     >
       <main style={{ textAlign: 'center', padding: '2rem' }}>
-        <h1 style={{ fontSize: '2rem', margin: 0 }}>Đã có lỗi xảy ra</h1>
-        <p style={{ opacity: 0.7 }}>
-          The application hit an unexpected error. The page can try to
-          recover.
-        </p>
+        <h1 style={{ fontSize: '2rem', margin: 0 }}>
+          {translate('vi', 'error.title')}
+        </h1>
+        <p style={{ opacity: 0.7 }}>{translate('vi', 'error.body')}</p>
+        <p style={{ opacity: 0.7 }}>{translate('en', 'error.body')}</p>
         {error.digest && (
           <p style={{ fontSize: '0.75rem', opacity: 0.5 }}>
-            Error digest: {error.digest}
+            {translate('vi', 'error.digest', { digest: error.digest })}
           </p>
         )}
         <button
@@ -46,7 +47,7 @@ const GlobalError: FC<GlobalErrorProps> = ({ error, reset }) => (
             cursor: 'pointer',
           }}
         >
-          Thử lại / Try again
+          {translate('vi', 'error.retry')} / {translate('en', 'error.retry')}
         </button>
       </main>
     </body>

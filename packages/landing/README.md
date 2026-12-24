@@ -9,6 +9,7 @@ timeline game — deployed to GitHub Pages at
 - Next.js 16.5.3 (App Router, Turbopack) with `output: "export"`
 - React 19.3.1, TypeScript 6.0.3 (strict), zustand for client state
 - Tailwind CSS 4.3.5 + daisyUI 5.8.3
+- motion 15.0.3 for gameplay/interface animation
 - Event content: generated JSON from `packages/data` (`pnpm data:build`
   runs automatically in `predev`/`prebuild`)
 - Vitest 5.1.2 + Testing Library
@@ -33,6 +34,8 @@ pnpm e2e:play     # gameplay bot -> e2e/videos/play-{light,dark}.gif
 - `src/data/` — generated event JSON (gitignored; produced by
   `packages/data`)
 - `src/components/`, `src/lib/` — UI and helpers
+- `src/i18n/languages/vi.json`, `src/i18n/languages/en.json` — complete UI
+  dictionaries; `src/i18n/` provides the typed lookup and React context
 - `e2e/lib.ts` — shared static server (strips `basePath`), theme
   seeding, ffmpeg GIF conversion
 - `e2e/screenshots.e2e.ts` — Playwright screenshots per route/theme;
@@ -48,5 +51,9 @@ pnpm e2e:play     # gameplay bot -> e2e/videos/play-{light,dark}.gif
 - `basePath`/`assetPrefix` are `/theo.dong.lich.su` in production only.
 - Server components by default; `"use client"` + zustand for interactive
   game state.
+- Add user-facing copy to both i18n dictionaries and consume it through
+  `useI18n()`/`translate`; do not hardcode English or Vietnamese UI strings.
+- Use `motion` for short interface feedback and keep animations compatible
+  with reduced-motion preferences.
 - Never edit `src/data/` — change YAML in `packages/data/events/` and
   rebuild.

@@ -23,15 +23,15 @@ describe('translate', () => {
   });
 
   it('leaves unknown placeholders intact', () => {
-    expect(
-      translate('en', 'common.eventCount', {} as never)
-    ).toContain('{count}');
+    expect(translate('en', 'common.eventCount', {} as never)).toContain(
+      '{count}'
+    );
   });
 
   it('falls back to the key for missing entries', () => {
-    expect(
-      translate('vi', 'does.not.exist' as TranslationKey)
-    ).toBe('does.not.exist');
+    expect(translate('vi', 'does.not.exist' as TranslationKey)).toBe(
+      'does.not.exist'
+    );
   });
 
   it('mirrors keys between dictionaries', () => {

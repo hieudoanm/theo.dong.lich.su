@@ -22,6 +22,7 @@
   the same wrong/correct placement markers remain visible on the underlying
   timeline when the modal is closed.
 - Local best score plus a generated result image for sharing after each round.
+- Purposeful `motion` animation: question-card transitions, layout-aware timeline insertion, correct-answer emphasis, slot hover/tap feedback, modal/result entrances, and reduced-motion support.
 
 ## Browsing
 
@@ -33,6 +34,7 @@
 
 - Era and event pages use compact editorial layouts with breadcrumbs and
   source links.
+- Vietnamese/English language toggle, persisted across visits.
 - Light/dark theme toggle, persisted across visits.
 
 ## Discovery & sharing

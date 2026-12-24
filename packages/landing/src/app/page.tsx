@@ -1,7 +1,6 @@
 'use client';
 
 import Link from 'next/link';
-import type { NextPage } from 'next';
 import { motion } from 'motion/react';
 import { ERAS, EVENTS } from '@/lib/content';
 import { formatYear } from '@/games/theo-dong-lich-su/engine';
@@ -20,7 +19,7 @@ const eventBySlug = (slug: string, fallbackIndex: number) =>
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-const HomePage: NextPage = () => {
+const HomePage = () => {
   const { language, locale, t } = useI18n();
   const years = EVENTS.map((event) => event.year).filter(
     (year): year is number => year !== null

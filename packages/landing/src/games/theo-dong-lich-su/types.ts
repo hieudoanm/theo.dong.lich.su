@@ -30,26 +30,13 @@ export type EventType =
   | 'other';
 
 export type HistoricalStatus =
-  | 'established'
-  | 'disputed'
-  | 'traditional'
-  | 'uncertain';
+  'established' | 'disputed' | 'traditional' | 'uncertain';
 
 export type DateCertainty =
-  | 'established'
-  | 'approximate'
-  | 'disputed'
-  | 'traditional'
-  | 'uncertain';
+  'established' | 'approximate' | 'disputed' | 'traditional' | 'uncertain';
 
 export type DatePrecision =
-  | 'day'
-  | 'month'
-  | 'year'
-  | 'decade'
-  | 'century'
-  | 'range'
-  | 'unknown';
+  'day' | 'month' | 'year' | 'decade' | 'century' | 'range' | 'unknown';
 
 export interface DatePoint {
   year: number | null;
@@ -73,12 +60,7 @@ export interface EventContext {
 }
 
 export type SourceType =
-  | 'primary'
-  | 'secondary'
-  | 'reference'
-  | 'archival'
-  | 'academic'
-  | 'other';
+  'primary' | 'secondary' | 'reference' | 'archival' | 'academic' | 'other';
 
 export type SourceVerification = 'pending' | 'partial' | 'verified';
 

@@ -1,5 +1,6 @@
 import { FC } from 'react';
 import { BrandMark } from '@/components/BrandMark';
+import { LanguageToggle } from '@/components/LanguageToggle';
 import { Modal } from '@/components/Modal';
 import { useI18n } from '@/i18n';
 import { ERAS, VIETNAM_EVENTS } from '../../data/constants';
@@ -29,6 +30,7 @@ export const SetupModal: FC<SetupModalProps> = ({
       size="lg"
       onClose={onClose}
       bodyClassName="overflow-y-auto"
+      headerActions={<LanguageToggle />}
     >
       <div className="flex flex-col gap-6 p-5 sm:p-6">
         <div className="flex items-start gap-4">

@@ -38,9 +38,7 @@ describe('EraPage', () => {
     const element = await renderEraPage({
       params: Promise.resolve({ slug: 'tien-su' }),
     });
-    render(
-      <AppProviders>{element as React.ReactElement}</AppProviders>
-    );
+    render(<AppProviders>{element as React.ReactElement}</AppProviders>);
     const era = getEra('tien-su');
     expect(
       screen.getByRole('heading', { name: era!.title })

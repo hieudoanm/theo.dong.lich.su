@@ -1,5 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { AppProviders } from '@/components/AppProviders';
 import { TheoDongLichSu } from '../index';
 import { useGameStore } from '../store';
 import { VIETNAM_EVENTS } from '../data/constants';
@@ -7,6 +8,7 @@ import { checkPlacement, sortByYear } from '../engine';
 
 describe('TheoDongLichSu', () => {
   beforeEach(() => {
+    window.localStorage.clear();
     useGameStore.getState().reset();
   });
 
@@ -23,6 +25,23 @@ describe('TheoDongLichSu', () => {
     const playScreen = container.querySelector('main');
     expect(playScreen).toHaveAttribute('aria-hidden', 'true');
     expect(playScreen).toHaveTextContent('Sẵn sàng chưa?');
+  });
+
+  it('renders game chrome in English when that language is stored', () => {
+    window.localStorage.setItem('theo-dong-lich-su:language', 'en');
+    render(
+      <AppProviders>
+        <TheoDongLichSu />
+      </AppProviders>
+    );
+
+    expect(
+      screen.getByRole('heading', { name: 'Through the Years' })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('button', { name: 'Start playing' })
+    ).toBeInTheDocument();
+    expect(screen.getByText('How to play')).toBeInTheDocument();
   });
 
   it('starts a game when the primary action is clicked', () => {

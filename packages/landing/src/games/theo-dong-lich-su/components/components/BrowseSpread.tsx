@@ -67,7 +67,9 @@ export const BrowseSpread: FC<BrowseSpreadProps> = ({
               <span className="font-mono text-[10px] font-semibold tabular-nums">
                 {formatYear(event.year, language)}
               </span>
-              <span className="truncate text-xs font-medium">{event.title}</span>
+              <span className="truncate text-xs font-medium">
+                {event.title}
+              </span>
             </motion.button>
           </div>
         );

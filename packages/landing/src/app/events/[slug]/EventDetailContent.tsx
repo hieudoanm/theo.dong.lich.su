@@ -31,7 +31,10 @@ export const EventDetailContent: FC<EventDetailContentProps> = ({
 
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-12">
-      <nav className="breadcrumbs mb-6 text-xs" aria-label={t('common.breadcrumb')}>
+      <nav
+        className="breadcrumbs mb-6 text-xs"
+        aria-label={t('common.breadcrumb')}
+      >
         <ul>
           <li>
             <Link href="/eras">{t('common.eras')}</Link>

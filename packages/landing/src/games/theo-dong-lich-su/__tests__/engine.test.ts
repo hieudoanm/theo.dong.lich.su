@@ -150,7 +150,11 @@ describe('engine', () => {
   });
 
   it('checks placement boundaries', () => {
-    const timeline = [makeEvent('a', 100), makeEvent('b', 200), makeEvent('c', 300)];
+    const timeline = [
+      makeEvent('a', 100),
+      makeEvent('b', 200),
+      makeEvent('c', 300),
+    ];
     const event = makeEvent('x', 250);
     const result = checkPlacement(timeline, event, 2);
     expect(result.correct).toBe(true);
@@ -212,7 +216,12 @@ describe('engine', () => {
 
   it('groups events by century in order', () => {
     const groups = groupByCentury(
-      [makeEvent('b', 200), makeEvent('a', 100), makeEvent('c', 250), makeEvent('n', null as unknown as number)],
+      [
+        makeEvent('b', 200),
+        makeEvent('a', 100),
+        makeEvent('c', 250),
+        makeEvent('n', null as unknown as number),
+      ],
       'en'
     );
     expect(groups.map((g) => g.key)).toEqual([1, 2, 3]);
@@ -222,4 +231,3 @@ describe('engine', () => {
     expect(groups[0].label).toContain('1st');
   });
 });
-

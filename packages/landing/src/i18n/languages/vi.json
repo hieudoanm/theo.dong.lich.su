@@ -1,11 +1,12 @@
 {
   "metadata": {
-    "description": "Trò chơi dòng thời gian lịch sử Việt Nam: sắp xếp các sự kiện từ thời tiền sử đến Việt Nam hiện đại.",
+    "description": "Trò chơi dòng thời gian lịch sử Việt Nam — sắp xếp các sự kiện lịch sử vào đúng vị trí trên dòng thời gian. Miễn phí, chạy hoàn toàn trên trình duyệt.",
     "shortDescription": "Đặt các sự kiện lịch sử Việt Nam vào đúng vị trí trên dòng thời gian.",
     "ogAlt": "Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam",
     "playTitle": "Chơi",
     "erasTitle": "Các thời đại",
-    "erasDescription": "Khám phá lịch sử Việt Nam qua các thời đại lớn."
+    "erasDescription": "Khám phá lịch sử Việt Nam qua các thời đại lớn.",
+    "keywords": "lịch sử Việt Nam, trò chơi lịch sử, dòng thời gian, sự kiện lịch sử, trò chơi giáo dục"
   },
   "common": {
     "appName": "Theo Dòng Lịch Sử",

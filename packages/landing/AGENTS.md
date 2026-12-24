@@ -8,6 +8,7 @@ Vietnamese-history timeline game → GitHub Pages.
 - **Framework**: Next.js 16.5.3 (App Router, Turbopack)
 - **React**: 19.3.1 · **TypeScript**: 6.0.3 (strict) · **State**: zustand
 - **Styling**: Tailwind CSS 4.3.5 + daisyUI 5.8.3
+- **Animation**: motion 15.0.3 (`MotionConfig reducedMotion="user"`)
 - **Testing**: Vitest 5.1.2 + Testing Library
 - **Content**: generated JSON in `src/data/` from `packages/data` (uv)
 
@@ -29,6 +30,10 @@ pnpm e2e:play       # gameplay GIFs -> e2e/videos/play-{light,dark}.gif
 - `src/data/` is generated and gitignored — edit
   `packages/data/events/*.yaml` instead.
 - Server components by default; `"use client"` + zustand for game state.
+- UI copy is centralized in `src/i18n/languages/vi.json` and
+  `src/i18n/languages/en.json`; use `useI18n()`/`translate` and keep the
+  dictionaries key-for-key identical.
+- Use `motion` for purposeful transitions; respect reduced-motion.
 - `@/*` → `src/*`.
 
 ## Validation

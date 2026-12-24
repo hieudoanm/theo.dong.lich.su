@@ -190,23 +190,23 @@ async function playOnce(
     colorScheme: theme as 'light' | 'dark',
     recordVideo: { dir: videoDir, size: VIEWPORT },
   });
-  await context.addInitScript((storedTheme) => {
-    try {
-      window.localStorage.setItem('theo-dong-lich-su:theme', storedTheme);
-    } catch {
-      // ignore — prefers-color-scheme fallback applies
-    }
-  }, theme === 'dark' ? 'theo-dark' : 'theo-light');
+  await context.addInitScript(
+    (storedTheme) => {
+      try {
+        window.localStorage.setItem('theo-dong-lich-su:theme', storedTheme);
+      } catch {
+        // ignore — prefers-color-scheme fallback applies
+      }
+    },
+    theme === 'dark' ? 'theo-dark' : 'theo-light'
+  );
   const page: Page = await context.newPage();
   const video = page.video();
 
   try {
     await page.goto(base + '/play/', { waitUntil: 'networkidle' });
     // Setup modal opens over the menu — its button is the last match in DOM.
-    await page
-      .getByRole('button', { name: 'Bắt đầu chơi' })
-      .last()
-      .click();
+    await page.getByRole('button', { name: 'Bắt đầu chơi' }).last().click();
     await page.waitForSelector('article h3', { timeout: 10_000 });
 
     for (let round = 1; round <= correctRounds + 1; round++) {

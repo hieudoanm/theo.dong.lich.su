@@ -16,7 +16,10 @@
   placement slots, and a green animated marker for the canonical position
   after a round-ending mistake.
 - Numbers that represent years, scores, counts, or positions use tabular
-  figures. Vietnamese body copy stays in the normal text face.
+  figures. Body copy stays in the normal text face.
+- The interface is bilingual. Vietnamese is the default; the header language
+  toggle switches all chrome, gameplay instructions, category labels, units,
+  and ordinal formatting between `vi.json` and `en.json` without a reload.
 
 ## Layout
 
@@ -53,8 +56,11 @@
   open the round-ending result modal, which names the event and explains both
   the chosen and correct positions; after closing it, the underlying timeline
   keeps the wrong-slot and correct-position markers visible.
-- The correct-row and incorrect-position states use a short, purposeful
-  entrance animation and respect `prefers-reduced-motion`.
+- Animation uses the `motion` package and stays purposeful: question cards
+  cross-fade/slide between turns, timeline rows animate layout changes and
+  correct-answer emphasis, placement slots have hover/tap feedback, and result
+  details/modals enter with short spring or easing transitions. `MotionConfig`
+  respects the user's `prefers-reduced-motion` setting.
 
 ## Accessibility
 

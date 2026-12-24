@@ -10,7 +10,8 @@ describe('robots', () => {
     const wildcard = rules.find((rule) => rule.userAgent === '*');
     expect(wildcard?.allow).toBe('/');
     const aiRule = rules.find(
-      (rule) => Array.isArray(rule.userAgent) && rule.userAgent.includes('GPTBot')
+      (rule) =>
+        Array.isArray(rule.userAgent) && rule.userAgent.includes('GPTBot')
     );
     expect(aiRule).toBeDefined();
     for (const bot of AI_CRAWLERS) {

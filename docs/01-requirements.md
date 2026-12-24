@@ -11,7 +11,8 @@
 - FR-4: Browsing surfaces: era/event listings and detail views from the
   same dataset.
 - FR-5: Light/dark themes persisted in `localStorage`.
-- FR-6: SEO metadata, `sitemap.xml`, `robots.txt`, OG tags per route.
+- FR-6: Vietnamese/English interface copy persisted in `localStorage`; all UI strings live in `src/i18n/languages/vi.json` and `src/i18n/languages/en.json`.
+- FR-7: SEO metadata, `sitemap.xml`, `robots.txt`, OG tags per route.
 
 ## Non-functional
 
@@ -24,4 +25,4 @@
 ## Constraints
 
 - Node 26.15.1, pnpm 12.30.1, Python via uv; pinned versions only.
-- Vietnamese-first copy; English fallback acceptable for chrome/UI.
+- Vietnamese-first historical content with a fully bilingual Vietnamese/English interface.

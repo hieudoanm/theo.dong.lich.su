@@ -20,8 +20,8 @@ describe('content', () => {
   });
 
   it('getEvent finds an event by slug', () => {
-    const event = getEvent('vn-dinh-bo-linh-968');
-    expect(event?.title).toContain('Đinh Bộ Lĩnh');
+    const expected = EVENTS[1];
+    expect(getEvent(expected.slug)).toEqual(expected);
     expect(getEvent('vn-khong-co')).toBeUndefined();
   });
 
@@ -33,8 +33,8 @@ describe('content', () => {
   });
 
   it('getAdjacentEvents returns neighbours in dataset order', () => {
-    const index = EVENTS.findIndex((e) => e.slug === 'vn-dinh-bo-linh-968');
-    const { previous, next } = getAdjacentEvents('vn-dinh-bo-linh-968');
+    const index = 1;
+    const { previous, next } = getAdjacentEvents(EVENTS[index].slug);
     expect(previous?.slug).toBe(EVENTS[index - 1].slug);
     expect(next?.slug).toBe(EVENTS[index + 1].slug);
   });

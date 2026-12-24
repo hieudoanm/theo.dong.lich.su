@@ -61,13 +61,16 @@ async function captureTheme(
     deviceScaleFactor: DEVICE_SCALE,
     colorScheme: theme as 'light' | 'dark',
   });
-  await context.addInitScript((storedTheme) => {
-    try {
-      window.localStorage.setItem('theo-dong-lich-su:theme', storedTheme);
-    } catch {
-      // storage unavailable — theme init falls back to prefers-color-scheme
-    }
-  }, theme === 'dark' ? 'theo-dark' : 'theo-light');
+  await context.addInitScript(
+    (storedTheme) => {
+      try {
+        window.localStorage.setItem('theo-dong-lich-su:theme', storedTheme);
+      } catch {
+        // storage unavailable — theme init falls back to prefers-color-scheme
+      }
+    },
+    theme === 'dark' ? 'theo-dark' : 'theo-light'
+  );
   const page: Page = await context.newPage();
 
   let captured = 0;

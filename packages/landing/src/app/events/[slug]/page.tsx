@@ -1,4 +1,4 @@
-import type { Metadata, NextPage } from 'next';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { EVENTS, getAdjacentEvents, getEra, getEvent } from '@/lib/content';
 import { EventDetailContent } from './EventDetailContent';
@@ -22,9 +22,7 @@ export const generateMetadata = async ({
   };
 };
 
-const EventPage: NextPage<{
-  params: Promise<{ slug: string }>;
-}> = async ({ params }) => {
+const EventPage = async ({ params }: { params: Promise<{ slug: string }> }) => {
   const { slug } = await params;
   const event = getEvent(slug);
   if (!event) notFound();

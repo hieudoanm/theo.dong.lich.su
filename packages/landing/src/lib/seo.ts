@@ -1,34 +1,31 @@
-export const SITE_NAME = 'Theo Dòng Lịch Sử';
-export const SITE_NAME_EN = 'Through the Years';
-export const SITE_TITLE = `${SITE_NAME} — trò chơi dòng thời gian lịch sử Việt Nam`;
+import enMessages from '@/i18n/languages/en.json';
+import viMessages from '@/i18n/languages/vi.json';
+
+export const SITE_NAME = viMessages.common.appName;
+export const SITE_NAME_EN = enMessages.common.appName;
+export const SITE_TITLE = viMessages.metadata.ogAlt;
 export const SITE_URL = 'https://hieudoanm.github.io/theo.dong.lich.su/';
 export const BASE_PATH =
   process.env.NODE_ENV === 'production' ? '/theo.dong.lich.su' : '';
 export const GITHUB_URL = 'https://github.com/hieudoanm/theo.dong.lich.su';
 
-export const SITE_DESCRIPTION =
-  'Trò chơi dòng thời gian lịch sử Việt Nam — sắp xếp các sự kiện lịch sử vào đúng vị trí trên dòng thời gian. Miễn phí, chạy hoàn toàn trên trình duyệt.';
+export const SITE_DESCRIPTION = viMessages.metadata.description;
 
-export const SITE_DESCRIPTION_EN =
-  'A Vietnamese-history timeline game — place historical events in their correct positions on the timeline. Free, runs entirely in the browser.';
+export const SITE_DESCRIPTION_EN = enMessages.metadata.description;
+
+const splitKeywords = (keywords: string) =>
+  keywords.split(',').map((keyword) => keyword.trim());
 
 export const SITE_KEYWORDS = [
-  'lịch sử Việt Nam',
-  'Vietnamese history',
-  'trò chơi lịch sử',
-  'history game',
-  'timeline game',
-  'dòng thời gian',
-  'sự kiện lịch sử',
-  'educational game',
-  'trò chơi giáo dục',
+  ...splitKeywords(viMessages.metadata.keywords),
+  ...splitKeywords(enMessages.metadata.keywords),
 ];
 
 export const OG_IMAGE = {
   url: `${SITE_URL}og.png`,
   width: 1280,
   height: 640,
-  alt: `${SITE_NAME} — trò chơi dòng thời gian lịch sử Việt Nam`,
+  alt: viMessages.metadata.ogAlt,
 };
 
 export const AI_CRAWLERS = [

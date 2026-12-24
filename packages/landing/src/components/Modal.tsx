@@ -1,7 +1,14 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { FC, PropsWithChildren, useEffect, useId, useRef } from 'react';
+import {
+  FC,
+  PropsWithChildren,
+  ReactNode,
+  useEffect,
+  useId,
+  useRef,
+} from 'react';
 import { useI18n } from '@/i18n';
 
 interface ModalProps {
@@ -10,6 +17,7 @@ interface ModalProps {
   size?: 'md' | 'lg' | 'xl';
   className?: string;
   bodyClassName?: string;
+  headerActions?: ReactNode;
 }
 
 const sizeClasses = {
@@ -27,6 +35,7 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
   size = 'md',
   className = '',
   bodyClassName,
+  headerActions,
   children,
 }) => {
   const titleId = useId();
@@ -109,6 +118,7 @@ export const Modal: FC<PropsWithChildren<ModalProps>> = ({
           <h2 id={titleId} className="font-display text-xl font-bold">
             {title}
           </h2>
+          {headerActions}
           {onClose && (
             <button
               type="button"

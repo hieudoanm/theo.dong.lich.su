@@ -1,11 +1,12 @@
 {
   "metadata": {
-    "description": "A Vietnamese-history timeline game: arrange events from prehistory to modern Vietnam.",
+    "description": "A Vietnamese-history timeline game — place historical events in their correct positions on the timeline. Free, runs entirely in the browser.",
     "shortDescription": "Place Vietnamese historical events in their correct positions on the timeline.",
     "ogAlt": "Through the Years — a Vietnamese-history timeline game",
     "playTitle": "Play",
     "erasTitle": "Eras",
-    "erasDescription": "Explore Vietnamese history through its major eras."
+    "erasDescription": "Explore Vietnamese history through its major eras.",
+    "keywords": "Vietnamese history, history game, timeline game, educational game"
   },
   "common": {
     "appName": "Through the Years",

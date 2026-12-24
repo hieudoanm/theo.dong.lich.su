@@ -45,8 +45,9 @@ easy to start in seconds, difficult to master, and naturally shareable.
 - **Educational feedback:** wrong answers become teachable moments instead of
   dead ends.
 - **Shareable by design:** results are easy to compare and send to friends.
-- **Vietnamese-first:** the interface, copy, and historical framing are written
-  in Vietnamese rather than translated as an afterthought.
+- **Vietnamese-first, bilingual by design:** Vietnamese remains the default,
+  while the full interface can switch to English instantly; UI copy is
+  centralized in parallel `vi.json` and `en.json` dictionaries.
 - **Browsable knowledge base:** hundreds of curated events can be explored by
   era, with detail pages, context, and source links.
 - **Fast and private:** a fully static site with no accounts, backend,
@@ -60,18 +61,20 @@ easy to start in seconds, difficult to master, and naturally shareable.
 - Local best-score tracking and a generated image for sharing results.
 - Era index, event detail pages, previous/next navigation, and source links.
 - Responsive desktop-first interface with light and dark monochrome themes.
+- Purposeful motion for card transitions, timeline insertion, correct-answer
+  feedback, and result presentation, with reduced-motion support.
 - SEO, Open Graph, sitemap, and static GitHub Pages deployment built in.
 
 ## Architecture
 
 The project is deliberately small and static:
 
-| Layer      | Technology                                              | Purpose                                          |
-| ---------- | ------------------------------------------------------- | ------------------------------------------------ |
-| Game/UI    | Next.js 16, React 19, TypeScript, Tailwind CSS, daisyUI | Static game, browsing pages, themes, and sharing |
-| State      | zustand                                                 | Deterministic client-side game state             |
-| Data       | Python, uv, PyYAML, pytest                              | Validate curated YAML and compile it into JSON   |
-| Deployment | GitHub Actions + GitHub Pages                           | Reproducible static publishing                   |
+| Layer      | Technology                                                      | Purpose                                                    |
+| ---------- | --------------------------------------------------------------- | ---------------------------------------------------------- |
+| Game/UI    | Next.js 16, React 19, TypeScript, Tailwind CSS, daisyUI, motion | Static bilingual game, browsing pages, themes, and sharing |
+| State      | zustand                                                         | Deterministic client-side game state                       |
+| Data       | Python, uv, PyYAML, pytest                                      | Validate curated YAML and compile it into JSON             |
+| Deployment | GitHub Actions + GitHub Pages                                   | Reproducible static publishing                             |
 
 Content is data, not hardcoded page markup. Adding or correcting an event is a
 YAML edit plus a data build; malformed data fails validation before it can

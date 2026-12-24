@@ -1,4 +1,4 @@
-import type { Metadata, NextPage } from 'next';
+import type { Metadata } from 'next';
 import viMessages from '@/i18n/languages/vi.json';
 import { ErasPageContent } from './ErasPageContent';
 
@@ -7,6 +7,6 @@ export const metadata: Metadata = {
   description: viMessages.metadata.erasDescription,
 };
 
-const ErasPage: NextPage = () => <ErasPageContent />;
+const ErasPage = () => <ErasPageContent />;
 
 export default ErasPage;

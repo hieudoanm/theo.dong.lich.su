@@ -16,12 +16,10 @@ describe('HomePage', () => {
       '/play'
     );
     expect(
-      screen.getAllByRole('link').some((link) =>
-        link.getAttribute('href')?.startsWith('/events/')
-      )
+      screen
+        .getAllByRole('link')
+        .some((link) => link.getAttribute('href')?.startsWith('/events/'))
     ).toBe(true);
-    expect(
-      screen.getByRole('link', { name: /Ngô Quyền/ })
-    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Ngô Quyền/ })).toBeInTheDocument();
   });
 });

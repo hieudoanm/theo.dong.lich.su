@@ -1,4 +1,4 @@
-import type { Metadata, NextPage } from 'next';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ERAS, getEra, getEventsForEra } from '@/lib/content';
 import { EraDetailContent } from './EraDetailContent';
@@ -22,9 +22,7 @@ export const generateMetadata = async ({
   };
 };
 
-const EraPage: NextPage<{
-  params: Promise<{ slug: string }>;
-}> = async ({ params }) => {
+const EraPage = async ({ params }: { params: Promise<{ slug: string }> }) => {
   const { slug } = await params;
   const era = getEra(slug);
   if (!era) notFound();

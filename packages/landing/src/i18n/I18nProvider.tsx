@@ -45,6 +45,8 @@ export const I18nProvider: FC<PropsWithChildren> = ({ children }) => {
 
   useEffect(() => {
     const stored = window.localStorage.getItem(languageStorageKey);
+    // Hydrate the client-only persisted preference after the server render.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (stored === 'vi' || stored === 'en') setLanguageState(stored);
   }, []);
 
