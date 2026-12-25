@@ -3365,15 +3365,18 @@ reviews:
   questions:
   - summary is biography/geography/title-only; needs event-specific rewrite with sources
 - slug: vn-vi-du-nam-1572-sau-khi-nhieu-phen-bi-nan-binh-dao-thi-t-1572
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
-  reviewed_at: '2026-12-24'
+  reviewed_at: '2026-12-25'
   batch: 2
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: precision_reduced
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: '2026-12-25: clarified the event as famine and epidemic; reduced unsupported month precision to year using the State Archives epidemic article'
   questions: []
 - slug: vn-mac-kinh-dien-mat-em-la-mac-don-nhuong-len-thay-lam-phu-1580
   status: content_reviewed

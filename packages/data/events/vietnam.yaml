@@ -817,6 +817,14 @@ sources:
   source_type: primary
   language: en
   verification: content_accessed
+- id: src-archives-org-vn-102
+  url: https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/nhung-dai-dich-benh-trong-lich-su-viet-nam.htm
+  title: Những đại dịch bệnh trong lịch sử Việt Nam
+  publisher: Cục Văn thư và Lưu trữ nhà nước
+  year: 2020
+  source_type: archival
+  language: vi
+  verification: content_accessed
 eras:
 - slug: tien-su
   title: Thời tiền sử
@@ -8503,25 +8511,34 @@ events:
     previous: Thăng Long
     now: Hà Nội
 - slug: vn-vi-du-nam-1572-sau-khi-nhieu-phen-bi-nan-binh-dao-thi-t-1572
-  title: Dịch bệnh ở Nghệ An
+  title: Nạn đói và dịch bệnh ở Nghệ An
   era: phan-tranh
   type: disaster
   historical_status: established
   date:
     start:
       year: 1572
-      month: 2
     end: null
-    precision: month
-    certainty: approximate
+    precision: year
+    certainty: established
     calendar: gregorian
-    display: tháng 2 năm 1572
-  summary: Năm 1572, sau nhiều phen binh loạn, tại Nghệ An lại phát dịch.
+    display: năm 1572
+  summary: Năm 1572, các huyện ở Nghệ An bỏ hoang đồng ruộng và không thu được hạt thóc nào. Dân đói to, lại mắc bệnh dịch; sử cũ ghi người chết đến quá nửa, nhiều người xiêu giạt vào Nam hoặc ra Bắc.
   tags:
-  - culture
+  - medicine
   citations:
-  - source: src-vi-wikipedia-org-005
-  wiki: https://en.wikipedia.org/wiki/1572
+  - source: src-archives-org-vn-102
+    supports:
+    - date
+    - title
+    - summary
+    - location
+    locator: "Đoạn Hồng Phúc năm thứ 1 [1572] về các huyện ở Nghệ An"
+    note: Nguồn lưu trữ trích Đại Việt sử ký toàn thư về mất mùa, đói to và bệnh dịch ở Nghệ An; sử cũ không xác định tên bệnh cụ thể.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-25'
+  wiki: https://vi.wikipedia.org/wiki/Nh%C3%A0_M%E1%BA%A1c
   difficulty: 3
   location:
     previous: Nghệ An
