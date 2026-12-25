@@ -49,7 +49,7 @@
     "data:graph-build": "cd ../data && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json"
   },
   "dependencies": {
-    "html-to-image": "2.3.6",
+    "html-to-image": "2.3.7",
     "motion": "15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
