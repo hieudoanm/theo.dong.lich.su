@@ -5,6 +5,6 @@ minimumReleaseAge: 0
 
 overrides:
   browserslist: 4.30.0
-  node-releases: 2.0.69
+  node-releases: 2.0.71
   update-browserslist-db: 1.4.1
   vite: 8.4.6
