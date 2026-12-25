@@ -30,6 +30,9 @@ export const SiteHeader: FC = () => {
           <Link href="/eras" className="btn btn-ghost btn-sm">
             {t('common.eras')}
           </Link>
+          <Link href="/graph" className="btn btn-ghost btn-sm">
+            {t('common.graph')}
+          </Link>
           <Link href="/play" className="btn btn-primary btn-sm">
             {t('common.play')}
           </Link>

@@ -5,6 +5,9 @@ from pathlib import Path
 
 import yaml
 
+from .graph import load_graph, validate_graph
+from .graph_export import export_graph, build_graph_export
+from .graph_models import DEFAULT_GRAPH_PATH
 from .logger import get_logger
 from .migration import migrate_bundle
 from .review import build_ledger, review_report, write_ledger
@@ -73,6 +76,28 @@ def build_parser() -> argparse.ArgumentParser:
     )
     check.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
     check.add_argument("--reviews", type=Path, default=DEFAULT_REVIEWS_PATH)
+
+    graph_validate = subparsers.add_parser(
+        "graph-validate",
+        help="validate the knowledge graph against the canonical event bundle",
+    )
+    graph_validate.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    graph_validate.add_argument("--graph", type=Path, default=DEFAULT_GRAPH_PATH)
+
+    graph_build = subparsers.add_parser(
+        "graph-build",
+        help="validate and export deterministic frontend knowledge-graph JSON",
+    )
+    graph_build.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    graph_build.add_argument("--graph", type=Path, default=DEFAULT_GRAPH_PATH)
+    graph_build.add_argument("--output", type=Path, required=True)
+
+    graph_report = subparsers.add_parser(
+        "graph-report",
+        help="print knowledge-graph validation and coverage counts",
+    )
+    graph_report.add_argument("--input", type=Path, default=DEFAULT_EVENTS_PATH)
+    graph_report.add_argument("--graph", type=Path, default=DEFAULT_GRAPH_PATH)
     return parser
 
 
@@ -115,6 +140,60 @@ def main() -> int:
         for error in result.errors:
             logger.error("%s", error)
         return 1
+
+    if args.command in {"graph-validate", "graph-build", "graph-report"}:
+        graph = load_graph(args.graph)
+        graph_result = validate_graph(graph, bundle)
+        for warning in graph_result.warnings or []:
+            logger.warning("%s", warning)
+        if not graph_result.valid:
+            for error in graph_result.errors:
+                logger.error("%s", error)
+            return 1
+
+        if args.command == "graph-validate":
+            logger.info(
+                "validated knowledge graph: %s entities, %s relationships",
+                len(graph.get("entities") or []),
+                len(graph.get("relationships") or []),
+            )
+            return 0
+
+        if args.command == "graph-report":
+            payload = build_graph_export(graph, bundle)
+            stats = payload["stats"]
+            for key in (
+                "entities_by_type",
+                "relationships_by_type",
+                "relationships_by_status",
+                "evidence_by_status",
+            ):
+                logger.info("%s: %s", key, stats[key])
+            logger.info("represented_events: %s", stats["represented_events"])
+            logger.info("referenced_events: %s", stats["referenced_events"])
+            logger.info(
+                "entities_without_relationships: %s",
+                stats["entities_without_relationships"],
+            )
+            logger.info(
+                "relationships_with_claim_level_evidence: %s",
+                stats["relationships_with_claim_level_evidence"],
+            )
+            logger.info(
+                "relationships_without_supporting_evidence: %s",
+                stats["relationships_without_supporting_evidence"],
+            )
+            logger.info("temporal_coverage: %s", stats["temporal_coverage"])
+            return 0
+
+        export_graph(graph, bundle, args.output)
+        logger.info(
+            "exported knowledge graph: %s entities, %s relationships -> %s",
+            len(graph.get("entities") or []),
+            len(graph.get("relationships") or []),
+            args.output,
+        )
+        return 0
 
     if args.command == "validate":
         logger.info(

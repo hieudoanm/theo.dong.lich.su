@@ -28,7 +28,7 @@
     "node": "26.15.1"
   },
   "scripts": {
-    "data:build": "cd ../data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json",
+    "data:build": "cd ../data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "format": "prettier --cache --write .",
@@ -43,7 +43,10 @@
     "lint:check": "eslint .",
     "test:coverage": "vitest run --coverage",
     "e2e:capture": "node e2e/screenshots.e2e.ts",
-    "e2e:play": "node e2e/play.e2e.ts"
+    "e2e:play": "node e2e/play.e2e.ts",
+    "data:graph-validate": "cd ../data && uv run tdls-data graph-validate",
+    "data:graph-report": "cd ../data && uv run tdls-data graph-report",
+    "data:graph-build": "cd ../data && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json"
   },
   "dependencies": {
     "html-to-image": "2.3.6",

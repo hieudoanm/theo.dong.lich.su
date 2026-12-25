@@ -9,7 +9,8 @@ uv pipeline that turns YAML event sources into the JSON consumed by
 - `events/` — YAML event sources (the editable content), `schema_version: 3`.
 - `src/theo_dong_lich_su_data/`
   - `cli.py` — `tdls-data` commands: `validate`, `build`, `export`, `migrate`,
-    `review-ledger`, `review-report`.
+    `review-ledger`, `review-report`,
+    `graph-validate`, `graph-build`, `graph-report`.
   - `pipeline.py` — load → version dispatch → validate → emit JSON/CSV,
     including v2→v3 legacy field derivation for the frontend contract and
     Phase 6 structured factual-claim validation.
@@ -19,6 +20,8 @@ uv pipeline that turns YAML event sources into the JSON consumed by
   - `review.py` — review-ledger classification, evidence reporting,
     conservative structured-claim rollups, and per-research-batch evidence
     statistics.
+- `knowledge-graph/` — Phase 8 canonical evidence-linked graph YAML. This is
+  an additional layer, not a replacement for canonical event YAML.
 - `tests/` — pytest coverage; no network access required.
 
 ## Commands
@@ -29,6 +32,9 @@ uv sync
 uv run tdls-data validate
 uv run tdls-data review-check
 uv run tdls-data build --output ../landing/src/data/vietnam-events.json
+uv run tdls-data graph-validate
+uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json
+uv run tdls-data graph-report
 uv run tdls-data export            # writes events/vietnam.{json,csv}
 uv run tdls-data migrate --input events/vietnam.yaml --output out.yaml
 uv run tdls-data review-ledger     # writes docs/data-quality/phase-4-review-ledger.csv
@@ -37,7 +43,7 @@ uv run pytest
 ```
 
 Workspace wrappers (repo root): `pnpm data:build`, `pnpm data:test`,
-`pnpm data:validate`, `pnpm data:review-check`, `pnpm data:review-ledger`, `pnpm data:review-report`.
+`pnpm data:validate`, `pnpm data:review-check`, `pnpm data:review-ledger`, `pnpm data:review-report`, `pnpm data:graph-validate`, `pnpm data:graph-build`, `pnpm data:graph-report`.
 
 ## Conventions
 
@@ -68,7 +74,7 @@ See `docs/05-data-model.md` for the schema,
 source-verification lifecycle, `docs/data-quality/phase-5-design.md` for
 claim-level evidence verification and the first modern-history batch,
 `docs/data-quality/phase-6-design.md` for structured factual claims and
-Batch 2, and `docs/data-quality/source-verification-guidelines.md` for
-review rules.
+Batch 2, `docs/knowledge-graph/phase-8-design.md` for the graph layer, and
+`docs/data-quality/source-verification-guidelines.md` for review rules.
 Review statuses in the ledger describe editorial progress, never
 historical truth.

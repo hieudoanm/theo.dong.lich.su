@@ -33,7 +33,9 @@ pnpm lint           # eslint (landing)
 pnpm test           # vitest (landing)
 pnpm build          # next build -> packages/landing/out
 pnpm format         # prettier --write (recursive, where defined)
-pnpm data:build     # uv run tdls-data build -> landing/src/data/*.json
+pnpm data:build     # uv run tdls-data build + graph-build -> landing/src/data/*.json
+pnpm data:graph-validate  # validate knowledge graph evidence/reference integrity
+pnpm data:graph-report    # knowledge graph counts/coverage report
 pnpm data:test      # uv run pytest (packages/data)
 ```
 
@@ -50,6 +52,9 @@ the generated JSON is always fresh.
 - **Content pipeline**: edit YAML under `packages/data/events/`; the
   generated `packages/landing/src/data/` JSON is gitignored — never edit
   or commit it. Validation lives in `pipeline.py`.
+- `packages/data/knowledge-graph/vietnam.yaml` is the Phase 8 canonical
+  evidence-linked graph layer; validate/build it with `tdls-data graph-*`.
+  It does not replace `packages/data/events/vietnam.yaml`.
 - `packages/data` is a uv project — do not add Node dependencies to it,
   and do not add a pnpm `package.json` there unless integrating with the
   workspace deliberately.
@@ -62,5 +67,8 @@ the generated JSON is always fresh.
 ## Validation
 
 `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm build` for the
-landing, `pnpm data:test` for the pipeline, `pnpm data:build` produces
-`packages/landing/src/data/vietnam-events.json`.
+landing, `pnpm data:test` for the pipeline. `pnpm data:validate`,
+`pnpm data:review-check`, and `pnpm data:graph-validate` validate the
+canonical datasets; `pnpm data:build` produces
+`packages/landing/src/data/vietnam-events.json` and
+`packages/landing/src/data/vietnam-knowledge-graph.json`.

@@ -17,6 +17,10 @@ describe('SiteHeader', () => {
       'href',
       '/eras'
     );
+    expect(screen.getByRole('link', { name: 'Đồ thị' })).toHaveAttribute(
+      'href',
+      '/graph'
+    );
     expect(screen.getByRole('link', { name: 'Chơi' })).toHaveAttribute(
       'href',
       '/play'

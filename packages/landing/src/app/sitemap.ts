@@ -10,6 +10,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     '',
     '/play',
     '/eras',
+    '/graph',
     ...ERAS.map((era) => `/eras/${era.slug}`),
     ...EVENTS.map((event) => `/events/${event.slug}`),
   ].map((path) => ({

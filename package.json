@@ -16,7 +16,7 @@
   "scripts": {
     "build": "pnpm --filter @theo-dong-lich-su/landing build",
     "clean": "rimraf packages/landing/.next packages/landing/out",
-    "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json",
+    "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json",
     "data:test": "cd packages/data && uv run pytest",
     "data:validate": "cd packages/data && uv run tdls-data validate",
     "data:review-ledger": "cd packages/data && uv run tdls-data review-ledger",
@@ -28,7 +28,10 @@
     "predev": "kill-port 3000 || true",
     "test": "pnpm --filter @theo-dong-lich-su/landing test",
     "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck",
-    "data:review-check": "cd packages/data && uv run tdls-data review-check"
+    "data:review-check": "cd packages/data && uv run tdls-data review-check",
+    "data:graph-validate": "cd packages/data && uv run tdls-data graph-validate",
+    "data:graph-report": "cd packages/data && uv run tdls-data graph-report",
+    "data:graph-build": "cd packages/data && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",

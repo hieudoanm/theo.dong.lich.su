@@ -13,7 +13,10 @@ describe('sitemap', () => {
     expect(urls).toContain(
       'https://hieudoanm.github.io/theo.dong.lich.su/eras'
     );
-    expect(urls).toHaveLength(3 + ERAS.length + EVENTS.length);
+    expect(urls).toContain(
+      'https://hieudoanm.github.io/theo.dong.lich.su/graph'
+    );
+    expect(urls).toHaveLength(4 + ERAS.length + EVENTS.length);
     expect(entries[0].lastModified).toBeInstanceOf(Date);
   });
 });

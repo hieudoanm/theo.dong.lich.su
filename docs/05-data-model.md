@@ -154,6 +154,37 @@ evidence gaps, reviewer provenance, and per-research-batch statistics; see
 `docs/data-quality/phase-5-design.md` and
 `docs/data-quality/phase-6-design.md`.
 
+
+## Knowledge graph layer (Phase 8)
+
+`packages/data/knowledge-graph/vietnam.yaml` is an additional, separately
+versioned graph layer (`schema_version: knowledge-graph/v1`). It does **not**
+replace the canonical event records above. Graph event entities point to
+existing canonical event slugs; they are reference nodes for exploration and
+evidence inspection.
+
+Graph entities have controlled types (`person`, `polity`, `dynasty`, `place`,
+`organization`, `event`, `institution`, `concept`), stable lowercase
+kebab-case IDs, display names, name variants, descriptions, and identity
+statuses (`approved`, `provisional`, `ambiguous`, `rejected`). Name variants
+are used for transliterations, regnal names, personal names, historical place
+names, and writing-system variants. Uncertain identities must not be merged
+merely because names are similar.
+
+Graph relationships are directional historical claims. They use the controlled
+relationship taxonomy in `docs/knowledge-graph/relationship-taxonomy.md` and
+carry explicit statuses: `supported`, `partial`, `disputed`, `traditional`,
+or `unresolved`. A relationship's `valid_time` describes when the relationship
+was historically true; it is distinct from the evidence publication date and
+from the date of the supporting event.
+
+Every relationship must reference existing evidence through canonical event
+slugs and source-registry IDs, with structured claim IDs where available.
+Positive support requires a `content_accessed` source. Structural validation
+and deterministic export are implemented by the `graph*.py` modules and the
+`tdls-data graph-*` commands. See `docs/knowledge-graph/phase-8-design.md` for
+the full architecture.
+
 ## Generated JSON contract
 
 `vietnam-events.json` keeps **all v2 fields** (`year`, `month?`,
@@ -161,6 +192,12 @@ evidence gaps, reviewer provenance, and per-research-batch statistics; see
 fields (`date`, `type`, `historical_status`, `context`, `citations`, optional
 `claims`) and a top-level `sources` registry + `schema_version`. Landing treats the new
 fields as optional — the game UI is unchanged.
+
+`vietnam-knowledge-graph.json` is generated separately by `tdls-data
+graph-build`. It contains the graph schema version, sorted entities and
+relationships, evidence references, temporal qualifiers, canonical-event and
+source indexes, and graph statistics. It is derived output and is not manually
+edited.
 
 CSV export keeps the v2 columns and appends `type`,
 `historical_status`, `date_precision`, `date_certainty`, `citations`.

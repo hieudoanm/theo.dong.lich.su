@@ -53,9 +53,11 @@ jobs:
         run: pnpm data:validate
       - name: Review-record validation
         run: pnpm data:review-check
+      - name: Graph validation
+        run: pnpm data:graph-validate
       - name: Data pipeline tests
         run: pnpm data:test
-      - name: Build event data
+      - name: Build event and graph data
         run: pnpm data:build
       - name: Typecheck
         run: pnpm typecheck
