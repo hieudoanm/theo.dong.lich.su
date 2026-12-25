@@ -92,7 +92,7 @@ export const Timeline: FC<TimelineProps> = ({
           onClick={() => onPlace(index)}
           onMouseEnter={() => setSelectedIndex(index)}
           aria-current={selected || undefined}
-          className={`group border-primary/30 my-1 flex w-full cursor-pointer flex-col items-center justify-center rounded-full border-2 border-dashed px-3 py-2 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-primary ${
+          className={`group border-primary/30 focus-visible:outline-primary my-1 flex w-full cursor-pointer flex-col items-center justify-center rounded-full border-2 border-dashed px-3 py-2 text-xs font-semibold transition-colors focus-visible:outline-2 ${
             selected
               ? 'border-primary bg-primary/10 text-primary'
               : 'text-primary hover:border-primary hover:bg-primary/5'

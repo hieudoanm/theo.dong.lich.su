@@ -157,8 +157,7 @@ export const ResultModal: FC<ResultModalProps> = ({
                       key={neighbor.slug}
                       className="bg-base-200 rounded px-1.5 py-0.5 font-mono text-[10px] tabular-nums"
                     >
-                      {formatYear(neighbor.year, language)} ·{' '}
-                      {neighbor.title}
+                      {formatYear(neighbor.year, language)} · {neighbor.title}
                     </span>
                   ))}
                 </dd>
@@ -178,8 +177,7 @@ export const ResultModal: FC<ResultModalProps> = ({
                       key={neighbor.slug}
                       className="bg-base-200 rounded px-1.5 py-0.5 font-mono text-[10px] tabular-nums"
                     >
-                      {formatYear(neighbor.year, language)} ·{' '}
-                      {neighbor.title}
+                      {formatYear(neighbor.year, language)} · {neighbor.title}
                     </span>
                   ))}
                 </dd>
@@ -204,7 +202,11 @@ export const ResultModal: FC<ResultModalProps> = ({
             </p>
           )}
           <div className="grid grid-cols-2 gap-2">
-            <button type="button" onClick={onRestart} className="btn btn-outline">
+            <button
+              type="button"
+              onClick={onRestart}
+              className="btn btn-outline"
+            >
               {t('game.playAgain')}
             </button>
             <button

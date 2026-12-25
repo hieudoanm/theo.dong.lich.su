@@ -59,10 +59,10 @@ describe('ResultModal', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Chia sẻ kết quả' }));
     fireEvent.click(screen.getAllByRole('button', { name: 'Chơi lại' })[0]);
+    fireEvent.click(screen.getByRole('button', { name: 'Xem dòng đã xếp' }));
     fireEvent.click(
-      screen.getByRole('button', { name: 'Xem dòng đã xếp' })
+      screen.getByRole('button', { name: 'Tra cứu toàn bộ dữ liệu' })
     );
-    fireEvent.click(screen.getByRole('button', { name: 'Tra cứu toàn bộ dữ liệu' }));
     fireEvent.click(screen.getByRole('button', { name: 'Về màn bắt đầu' }));
     fireEvent.click(screen.getByRole('button', { name: 'Đóng' }));
 

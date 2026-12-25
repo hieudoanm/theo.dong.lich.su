@@ -54,11 +54,7 @@ export const GameOverCard: FC<GameOverCardProps> = ({
           >
             {t('game.result')}
           </button>
-          <button
-            type="button"
-            onClick={onRestart}
-            className="btn btn-outline"
-          >
+          <button type="button" onClick={onRestart} className="btn btn-outline">
             {t('game.playAgain')}
           </button>
         </div>

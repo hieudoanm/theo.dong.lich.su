@@ -250,10 +250,7 @@ export const GameScreen: FC = () => {
                   </span>
                   {stats.currentStreak > 1 && (
                     <>
-                      <span
-                        aria-hidden="true"
-                        className="text-base-content/30"
-                      >
+                      <span aria-hidden="true" className="text-base-content/30">
                         ·
                       </span>
                       <motion.span

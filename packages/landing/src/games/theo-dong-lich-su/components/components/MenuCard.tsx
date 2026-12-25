@@ -44,11 +44,7 @@ export const MenuCard: FC<MenuCardProps> = ({
           >
             {t('game.startGame')}
           </motion.button>
-          <button
-            type="button"
-            onClick={onBrowse}
-            className="btn btn-outline"
-          >
+          <button type="button" onClick={onBrowse} className="btn btn-outline">
             {t('game.viewTimeline')}
           </button>
           <button

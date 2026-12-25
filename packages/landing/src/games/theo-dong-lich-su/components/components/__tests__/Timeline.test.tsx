@@ -39,7 +39,9 @@ const renderTimeline = (onPlace = vi.fn()) => {
 describe('Timeline', () => {
   it('renders a placement slot for every gap including the ends', () => {
     renderTimeline();
-    expect(screen.getAllByRole('button', { name: /Đặt ở đây/ })).toHaveLength(3);
+    expect(screen.getAllByRole('button', { name: /Đặt ở đây/ })).toHaveLength(
+      3
+    );
   });
 
   it('moves the selection with arrow keys and places with space', () => {

@@ -26,7 +26,9 @@ export const HomeGamePreview: FC = () => {
     >
       <div className="card border-base-300 bg-base-100 overflow-hidden border">
         <div className="border-base-300 flex items-center justify-between border-b px-4 py-3">
-          <span className="text-sm font-semibold">{t('home.previewRound')}</span>
+          <span className="text-sm font-semibold">
+            {t('home.previewRound')}
+          </span>
           <span className="font-mono text-sm font-semibold tabular-nums">
             {t('home.previewScore')}
           </span>
@@ -70,7 +72,9 @@ export const HomeGamePreview: FC = () => {
               <span className="text-primary w-20 shrink-0 font-mono text-xs font-semibold tabular-nums">
                 {formatYear(previewAfter.year, language)}
               </span>
-              <span className="text-sm font-semibold">{previewAfter.title}</span>
+              <span className="text-sm font-semibold">
+                {previewAfter.title}
+              </span>
             </div>
           </div>
         </div>

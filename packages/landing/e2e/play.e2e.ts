@@ -227,10 +227,7 @@ async function playOnce(
         `[${theme}] round ${round}: year=${plan.event.year} slots=${plan.slotCount} pick=${index} (${round <= correctRounds ? 'correct' : 'wrong'})`
       );
 
-      await page
-        .getByRole('button', { name: 'Đặt ở đây' })
-        .nth(index)
-        .click();
+      await page.getByRole('button', { name: 'Đặt ở đây' }).nth(index).click();
       await page.waitForTimeout(DWELL_MS);
 
       if (round <= correctRounds) {
