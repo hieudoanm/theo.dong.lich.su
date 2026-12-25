@@ -27,7 +27,7 @@ describe('GameOverCard', () => {
     );
     expect(screen.getByText('7 điểm')).toBeInTheDocument();
     expect(
-      screen.getByText('Một sai lầm đã kết thúc chuỗi sự kiện của bạn.')
+      screen.getByText('Vị trí vừa chọn không đúng, nên ván chơi đã kết thúc.')
     ).toBeInTheDocument();
   });
 
@@ -44,7 +44,7 @@ describe('GameOverCard', () => {
     );
     expect(screen.getByText('10 điểm')).toBeInTheDocument();
     expect(
-      screen.getByText('Bạn đã hoàn thành toàn bộ dòng lịch sử.')
+      screen.getByText('Bạn đã xếp đúng toàn bộ dòng thời gian.')
     ).toBeInTheDocument();
   });
 

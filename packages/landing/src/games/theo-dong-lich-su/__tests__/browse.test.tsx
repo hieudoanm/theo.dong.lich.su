@@ -95,19 +95,19 @@ describe('BrowseModal', () => {
     renderWithProviders(<BrowseModal onClose={() => undefined} />);
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByText('Gọn')).toBeInTheDocument();
-    expect(screen.getByText('Trải theo thời gian')).toBeInTheDocument();
+    expect(screen.getByText('Dòng thời gian')).toBeInTheDocument();
   });
 
   it('switches to spread view', () => {
     renderWithProviders(<BrowseModal onClose={() => undefined} />);
-    fireEvent.click(screen.getByText('Trải theo thời gian'));
+    fireEvent.click(screen.getByText('Dòng thời gian'));
     const events = sortByYear(VIETNAM_EVENTS);
     expect(screen.getByText(events[0].title)).toBeInTheDocument();
   });
 
   it('selects an event and shows its detail card', () => {
     renderWithProviders(<BrowseModal onClose={() => undefined} />);
-    fireEvent.click(screen.getByText('Trải theo thời gian'));
+    fireEvent.click(screen.getByText('Dòng thời gian'));
     const events = sortByYear(VIETNAM_EVENTS);
     fireEvent.click(screen.getByText(events[0].title));
     // selected detail card shows title + link to event page

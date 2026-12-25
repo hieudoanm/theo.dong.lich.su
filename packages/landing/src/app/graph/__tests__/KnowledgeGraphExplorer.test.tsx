@@ -50,7 +50,9 @@ describe('KnowledgeGraphExplorer', () => {
     selectEntity('Trưng Trắc');
 
     expect(
-      screen.getByRole('heading', { name: 'Vùng lân cận của Trưng Trắc' })
+      screen.getByRole('heading', {
+        name: 'Vùng lân cận trực tiếp của Trưng Trắc',
+      })
     ).toBeInTheDocument();
     expect(
       screen.getByRole('group', {
@@ -64,7 +66,7 @@ describe('KnowledgeGraphExplorer', () => {
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     ).toBeInTheDocument();
     expect(
-      screen.getByRole('button', { name: /Giao chiến chống: Trưng Trắc/ })
+      screen.getByRole('button', { name: /Giao chiến với: Trưng Trắc/ })
     ).toBeInTheDocument();
   });
 
@@ -75,7 +77,7 @@ describe('KnowledgeGraphExplorer', () => {
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     );
 
-    expect(screen.getByText('Bằng chứng truy xuất')).toBeInTheDocument();
+    expect(screen.getByText('Bằng chứng có thể truy xuất')).toBeInTheDocument();
     expect(screen.getByText('Hậu Hán thư')).toBeInTheDocument();
     expect(screen.getByText('uprising-leadership')).toBeInTheDocument();
     expect(
@@ -136,15 +138,15 @@ describe('KnowledgeGraphExplorer', () => {
     ).not.toBeInTheDocument();
   });
 
-  it('filters neighborhood relationships by evidence status', () => {
+  it('filters neighborhood relationships by relationship status', () => {
     renderExplorer();
-    fireEvent.change(screen.getByLabelText('Trạng thái bằng chứng'), {
+    fireEvent.change(screen.getByLabelText('Trạng thái quan hệ'), {
       target: { value: 'disputed' },
     });
     selectEntity('Trưng Trắc');
 
     expect(
-      screen.getByRole('button', { name: /Giao chiến chống: Trưng Trắc/ })
+      screen.getByRole('button', { name: /Giao chiến với: Trưng Trắc/ })
     ).toBeInTheDocument();
     expect(
       screen.queryByRole('button', { name: /Tham gia: Trưng Trắc/ })
@@ -171,16 +173,14 @@ describe('KnowledgeGraphExplorer', () => {
     const { container } = renderExplorer();
     selectEntity('Khởi nghĩa Hai Bà Trưng');
 
-    expect(
-      screen.getAllByText('Truyền thống/truyền thuyết').length
-    ).toBeGreaterThan(0);
+    expect(screen.getAllByText('Theo truyền thuyết').length).toBeGreaterThan(0);
     expect(screen.getAllByText('✦').length).toBeGreaterThan(0);
     expect(
       container.querySelector('path[stroke-dasharray="11 4 2 4"]')
     ).not.toBeNull();
 
     selectEntity('Trưng Trắc');
-    expect(screen.getAllByText('Còn tranh cãi').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Còn tranh luận').length).toBeGreaterThan(0);
     expect(screen.getAllByText('!').length).toBeGreaterThan(0);
     expect(
       container.querySelector('path[stroke-dasharray="3 5"]')
@@ -190,8 +190,10 @@ describe('KnowledgeGraphExplorer', () => {
   it('does not present partial or unresolved evidence as verified', () => {
     renderExplorer();
 
-    expect(screen.getAllByText('Hỗ trợ một phần').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('Chưa giải quyết').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Được hỗ trợ một phần').length).toBeGreaterThan(
+      0
+    );
+    expect(screen.getAllByText('Chưa có kết luận').length).toBeGreaterThan(0);
     expect(screen.queryByText(/đã xác minh/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/verified/i)).not.toBeInTheDocument();
   });
@@ -203,13 +205,19 @@ describe('KnowledgeGraphExplorer', () => {
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     );
 
-    expect(screen.getByText('Thời gian hiệu lực')).toBeInTheDocument();
-    expect(screen.getByText('Thời gian sự kiện liên quan')).toBeInTheDocument();
     expect(
-      screen.getByText(/khác với thời gian hiệu lực của chính quan hệ/)
+      screen.getByText('Khoảng thời gian của quan hệ')
     ).toBeInTheDocument();
-    expect(screen.getByText(/độ chính xác: năm/)).toBeInTheDocument();
-    expect(screen.getByText(/độ chắc chắn: đã xác lập/)).toBeInTheDocument();
+    expect(
+      screen.getByText('Niên đại của sự kiện liên quan')
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/không phải khoảng thời gian riêng của quan hệ/)
+    ).toBeInTheDocument();
+    expect(screen.getByText(/độ chi tiết niên đại: năm/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/độ chắc chắn niên đại: đã xác lập/)
+    ).toBeInTheDocument();
   });
 
   it('marks inherited temporal approximations when valid time is not recorded', () => {
@@ -220,10 +228,10 @@ describe('KnowledgeGraphExplorer', () => {
     );
 
     expect(
-      screen.getByText(/Không ghi riêng; thời gian được thừa hưởng/)
+      screen.getByText(/Chưa có khoảng thời gian riêng được ghi lại/)
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/xấp xỉ theo sự kiện liên quan \(năm 40\)/)
+      screen.getByText(/ước tính theo sự kiện liên quan \(năm 40\)/)
     ).toBeInTheDocument();
   });
 
@@ -233,13 +241,15 @@ describe('KnowledgeGraphExplorer', () => {
     fireEvent.click(
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     );
-    expect(screen.getByText('liên kết luận điểm')).toBeInTheDocument();
+    expect(screen.getByText('liên kết với mệnh đề')).toBeInTheDocument();
 
     selectEntity('Khởi nghĩa Hai Bà Trưng');
     fireEvent.click(
       screen.getByRole('button', { name: /Diễn ra tại: Khởi nghĩa/ })
     );
-    expect(screen.getByText('nguồn trực tiếp')).toBeInTheDocument();
+    expect(
+      screen.getByText('liên kết trực tiếp với nguồn')
+    ).toBeInTheDocument();
   });
 
   it('visually distinguishes automated from human assessment provenance', () => {
@@ -250,16 +260,20 @@ describe('KnowledgeGraphExplorer', () => {
     );
 
     expect(screen.getByText('đánh giá tự động')).toBeInTheDocument();
-    expect(screen.getByText(/do quy trình tự động tạo ra/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Quy trình tự động đã tạo đánh giá này/)
+    ).toBeInTheDocument();
     expect(screen.getAllByText('chưa rà soát').length).toBeGreaterThan(0);
 
     fireEvent.click(
-      screen.getByRole('button', { name: /Giao chiến chống: Trưng Trắc/ })
+      screen.getByRole('button', { name: /Giao chiến với: Trưng Trắc/ })
     );
-    expect(screen.getByText('đánh giá thủ công')).toBeInTheDocument();
-    expect(screen.getAllByText('đồng ý đánh giá').length).toBeGreaterThan(0);
+    expect(screen.getByText('đánh giá bởi con người')).toBeInTheDocument();
+    expect(screen.getAllByText('đồng ý với đánh giá').length).toBeGreaterThan(
+      0
+    );
     expect(
-      screen.queryByText(/do quy trình tự động tạo ra/)
+      screen.queryByText(/Quy trình tự động đã tạo đánh giá này/)
     ).not.toBeInTheDocument();
   });
 
@@ -270,16 +284,14 @@ describe('KnowledgeGraphExplorer', () => {
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     );
 
-    expect(
-      screen.getByText('Trạng thái kiểm chứng nguồn:')
-    ).toBeInTheDocument();
+    expect(screen.getByText('Trạng thái kiểm tra nguồn:')).toBeInTheDocument();
     expect(screen.getByText('đã truy cập nội dung')).toBeInTheDocument();
 
     selectEntity('Khởi nghĩa Hai Bà Trưng');
     fireEvent.click(
       screen.getByRole('button', { name: /Diễn ra tại: Khởi nghĩa/ })
     );
-    expect(screen.getByText('đang chờ')).toBeInTheDocument();
+    expect(screen.getByText('đang chờ kiểm tra')).toBeInTheDocument();
   });
 
   it('uses overlap semantics so spanning relationships survive narrow windows', () => {
@@ -295,7 +307,7 @@ describe('KnowledgeGraphExplorer', () => {
     expect(
       screen.getByRole('button', { name: /Tham gia: Trưng Trắc/ })
     ).toBeInTheDocument();
-    expect(screen.getByText(/Lọc theo khoảng chồng lấn/)).toBeInTheDocument();
+    expect(screen.getByText(/Bộ lọc giữ lại các quan hệ/)).toBeInTheDocument();
 
     fireEvent.change(screen.getByLabelText('Từ năm'), {
       target: { value: '44' },
@@ -339,7 +351,9 @@ describe('KnowledgeGraphExplorer', () => {
     expect(svgEntity).not.toBeNull();
     fireEvent.keyDown(svgEntity as Element, { key: 'Enter' });
     expect(
-      screen.getByRole('heading', { name: 'Vùng lân cận của Mê Linh' })
+      screen.getByRole('heading', {
+        name: 'Vùng lân cận trực tiếp của Mê Linh',
+      })
     ).toBeInTheDocument();
   });
 });

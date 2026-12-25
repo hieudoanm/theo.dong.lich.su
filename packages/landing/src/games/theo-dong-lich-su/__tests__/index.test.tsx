@@ -39,7 +39,7 @@ describe('TheoDongLichSu', () => {
       screen.getByRole('heading', { name: 'Through the Years' })
     ).toBeInTheDocument();
     expect(
-      screen.getByRole('button', { name: 'Start playing' })
+      screen.getByRole('button', { name: 'Start game' })
     ).toBeInTheDocument();
     expect(screen.getByText('How to play')).toBeInTheDocument();
   });
@@ -48,7 +48,7 @@ describe('TheoDongLichSu', () => {
     render(<TheoDongLichSu />);
     fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu chơi' }));
     expect(
-      screen.getByRole('heading', { name: 'Đặt sự kiện' })
+      screen.getByRole('heading', { name: 'Đặt sự kiện vào dòng thời gian' })
     ).toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: 'Đặt ở đây' })).toHaveLength(
       2
@@ -110,10 +110,12 @@ describe('TheoDongLichSu', () => {
     expect(useGameStore.getState().phase).toBe('gameover');
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByText('Sự kiện vừa đặt sai')).toBeInTheDocument();
-    expect(screen.getByText(/Bạn chọn vị trí/)).toBeInTheDocument();
+    expect(screen.getByText(/Bạn đã chọn:/)).toBeInTheDocument();
     expect(screen.getAllByText(/Vị trí đúng/).length).toBeGreaterThan(0);
 
-    fireEvent.click(screen.getByRole('button', { name: 'Xem dòng đã xếp' }));
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Xem lại dòng thời gian' })
+    );
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(screen.getByText('Bạn đã chọn vị trí này')).toBeInTheDocument();
     expect(screen.getByText('Vị trí đúng')).toBeInTheDocument();
@@ -146,7 +148,7 @@ describe('TheoDongLichSu', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu chơi' }));
     expect(
-      screen.getByRole('heading', { name: 'Đặt sự kiện' })
+      screen.getByRole('heading', { name: 'Đặt sự kiện vào dòng thời gian' })
     ).toBeInTheDocument();
   });
 
@@ -188,7 +190,9 @@ describe('TheoDongLichSu', () => {
     });
 
     render(<TheoDongLichSu />);
-    fireEvent.click(screen.getByRole('button', { name: 'Xem dòng đã xếp' }));
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Xem lại dòng thời gian' })
+    );
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(
       screen.getByRole('heading', { name: 'Dòng thời gian cuối cùng' })

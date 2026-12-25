@@ -59,11 +59,15 @@ describe('ResultModal', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Chia sẻ kết quả' }));
     fireEvent.click(screen.getAllByRole('button', { name: 'Chơi lại' })[0]);
-    fireEvent.click(screen.getByRole('button', { name: 'Xem dòng đã xếp' }));
     fireEvent.click(
-      screen.getByRole('button', { name: 'Tra cứu toàn bộ dữ liệu' })
+      screen.getByRole('button', { name: 'Xem lại dòng thời gian' })
     );
-    fireEvent.click(screen.getByRole('button', { name: 'Về màn bắt đầu' }));
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Tra cứu toàn bộ sự kiện' })
+    );
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Về màn hình bắt đầu' })
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Đóng' }));
 
     expect(handlers.onShare).toHaveBeenCalledOnce();
@@ -100,7 +104,7 @@ describe('ResultModal', () => {
 
     expect(screen.getByText('Sự kiện vừa đặt sai')).toBeInTheDocument();
     expect(screen.getByText('Sự kiện x')).toBeInTheDocument();
-    expect(screen.getByText(/Bạn chọn vị trí/)).toBeInTheDocument();
+    expect(screen.getByText(/Bạn đã chọn:/)).toBeInTheDocument();
     expect(screen.getByText(/Vị trí đúng/)).toBeInTheDocument();
   });
 });
