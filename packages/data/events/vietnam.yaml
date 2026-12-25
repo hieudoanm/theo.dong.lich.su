@@ -243,7 +243,9 @@ sources:
 - id: src-cmcb-chinhbien4-037
   url: https://lib.dangnho.com/sach/kham-dinh-viet-su-thong-giam-cuong-muc/chuong/chinh-bien-4
   title: "Khâm định Việt sử Thông giám cương mục — Chính Biên quyển IV"
+  author: "Quốc sử quán (triều Nguyễn)"
   publisher: "Nhà xuất bản Giáo dục"
+  year: 1821
   source_type: primary
   language: vi
   verification: content_accessed
@@ -267,6 +269,262 @@ sources:
   publisher: "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
   source_type: secondary
   language: vi
+  verification: content_accessed
+- id: src-baochinhphu-vn-034
+  url: https://baochinhphu.vn/ngoai-giao-va-nhiem-vu-bao-ve-chinh-quyen-cach-mang-non-tre-1945-12-1946-102261125093601519.htm
+  title: Ngoại giao và nhiệm vụ bảo vệ chính quyền cách mạng non trẻ (1945-12/1946)
+  publisher: Báo Điện tử Chính phủ
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-qdnd-vn-035
+  url: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/phan-tan-binh-luc-danh-dich-rong-khap-sang-tao-439991
+  title: Phân tán binh lực, đánh địch rộng khắp, sáng tạo
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-036
+  url: https://history.state.gov/historicaldocuments/frus1948v06/d10
+  title: Documentation on the Baie d’Along negotiations, Foreign Relations of the United States, 1948, Volume
+    VI
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1948
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-037
+  url: https://history.state.gov/historicaldocuments/frus1949v07p1/d40
+  title: The Consul General at Saigon to the Secretary of State, June 14, 1949
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1949
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-qdnd-vn-038
+  url: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/buoc-truong-thanh-vuot-bac-cua-quan-doi-nhan-dan-viet-nam-636630
+  title: Bước trưởng thành vượt bậc của Quân đội nhân dân Việt Nam
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-qdnd-vn-039
+  url: https://sknc.qdnd.vn/theo-dong-su-kien/chu-tich-ho-chi-minh-voi-chien-dich-dien-bien-phu-503350
+  title: Chủ tịch Hồ Chí Minh với Chiến dịch Điện Biên Phủ
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-luutru-gov-vn-040
+  url: https://luutru.gov.vn/tai-lieu-luu-tru-ve-anh-hung-nguyen-quoc-tri.htm
+  title: Tài liệu lưu trữ về anh hùng Nguyễn Quốc Trị
+  publisher: Cục Văn thư và Lưu trữ nhà nước
+  year: 2022
+  source_type: archival
+  language: vi
+  verification: content_accessed
+- id: src-history-navy-mil-041
+  url: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/b/by-sea-air-land-marolda/chapter-1-the-early-years-1950-1959.html
+  title: 'By Sea, Air, and Land: Chapter 1, The Early Years, 1950–1959'
+  author: Edward J. Marolda
+  publisher: Naval History and Heritage Command
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-042
+  url: https://history.state.gov/historicaldocuments/frus1955-57v01/d278
+  title: 'Despatch From the Ambassador in Vietnam: The Diem–Bao Dai Referendum'
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1955
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-baochinhphu-vn-043
+  url: https://baochinhphu.vn/phong-trao-dong-khoi-60-nam-nhin-lai-102266952.htm
+  title: Phong trào Đồng khởi - 60 năm nhìn lại
+  publisher: Báo Điện tử Chính phủ
+  year: 2020
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-044
+  url: https://history.state.gov/historicaldocuments/frus1961-63v04/d253
+  title: Telegram From the Embassy in Vietnam to the Department of State, November 1, 1963
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1963
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-045
+  url: https://history.state.gov/historicaldocuments/frus1961-63v03/d112
+  title: Telegram From the Consulate at Hue to the Department of State, May 9, 1963
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1963
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-qdnd-vn-046
+  url: https://www.qdnd.vn/chinh-tri/tin-tuc/tien-giang-hop-bao-thong-tin-cac-hoat-dong-ky-niem-60-nam-ngay-chien-thang-ap-bac-713933
+  title: Tiền Giang họp báo thông tin các hoạt động kỷ niệm 60 năm Ngày Chiến thắng Ấp Bắc
+  publisher: Báo Quân đội nhân dân
+  year: 2022
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-047
+  url: https://history.state.gov/historicaldocuments/frus1964-68v01/d308
+  title: Editorial Note on Joint Resolution 1145 and Public Law 88–408
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1964
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-usmcu-edu-048
+  url: https://www.usmcu.edu/Portals/218/The_First_Fight_Starlite.pdf
+  title: 'The First Fight: U.S. Marines in Operation Starlite, August 1965'
+  author: Rod Andrew Jr.
+  publisher: Marine Corps University
+  year: 2015
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-049
+  url: https://history.state.gov/historicaldocuments/frus1964-68v04/d95
+  title: Editorial Note on the March 1966 crisis in I Corps
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1966
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-usmcu-edu-050
+  url: https://www.usmcu.edu/Portals/218/KheSahn_RingedByFire_Web.pdf
+  title: 'Ringed by Fire: U.S. Marines and the Siege of Khe Sanh, 21 January to 9 July 1968'
+  author: Richard D. Camp and Leonard A. Blasiol
+  publisher: Marine Corps University
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-baochinhphu-vn-051
+  url: https://baochinhphu.vn/nha-67-di-tich-lich-su-dac-biet-102223300.htm
+  title: Nhà 67 - Di tích lịch sử đặc biệt
+  publisher: Báo Điện tử Chính phủ
+  year: 2017
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-qdnd-vn-052
+  url: https://sknc.qdnd.vn/thu-nhat-ki-chien-tranh/chien-dich-duong-9-nam-lao-tu-30-1-den-23-3-1971-498418
+  title: Chiến dịch Đường 9 - Nam Lào (Từ 30-1 đến 23-3-1971)
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-afhistory-af-mil-053
+  url: https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458991/1972-operation-linebacker-ii/
+  title: 1972 - Operation Linebacker II
+  publisher: Air Force Historical Support Division
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-qdnd-vn-054
+  url: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/cach-danh-trong-chien-dich-dien-bien-phu-tren-khong-18-12-29-12-1972-438432
+  title: Cách đánh trong chiến dịch “Điện Biên phủ trên không” (18/12-29/12/1972)
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-qdnd-vn-055
+  url: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/nghe-thuat-tao-va-nam-thoi-co-438749
+  title: Nghệ thuật tạo và nắm thời cơ
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-afhistory-af-mil-056
+  url: https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458998/1962-operation-ranch-hand/
+  title: 1962 - Operation Ranch Hand
+  publisher: Air Force Historical Support Division
+  source_type: secondary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-057
+  url: https://history.state.gov/historicaldocuments/frus1964-68v01/d272
+  title: Editorial Note on events of August 4–5, 1964 in the Gulf of Tonkin
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1964
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-058
+  url: https://history.state.gov/historicaldocuments/frus1964-68v01/d255
+  title: Editorial Note on the August 2, 1964 Gulf of Tonkin engagement
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1964
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-qdnd-vn-060
+  url: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/buoc-phat-trien-moi-ve-nghe-thuat-quan-su-438293
+  title: Bước phát triển mới về nghệ thuật quân sự
+  publisher: Báo Quân đội nhân dân
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-059
+  url: https://history.state.gov/historicaldocuments/frus1949v07p1/d53
+  title: The Consul at Hanoi to the Secretary of State, June 23, 1949
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1949
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-060
+  url: https://history.state.gov/historicaldocuments/frus1949v07p1/d9
+  title: The Ambassador in France (Caffery) to the Secretary of State, March 8, 1949
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1949
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-061
+  url: https://history.state.gov/historicaldocuments/frus1949v07p1/d14
+  title: The Ambassador in France (Caffery) to the Secretary of State, March 18, 1949
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1949
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-baochinhphu-vn-062
+  url: https://baochinhphu.vn/nho-ngay-ve-lich-su-nam-1954-102150746.htm
+  title: Nhớ Ngày về lịch sử năm 1954
+  publisher: Báo Điện tử Chính phủ
+  year: 2013
+  source_type: secondary
+  language: vi
+  verification: content_accessed
+- id: src-history-state-gov-063
+  url: https://history.state.gov/historicaldocuments/frus1961-63v04/d290
+  title: Telegram From the Embassy in Vietnam to the Department of State, November 4, 1963
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1963
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-064
+  url: https://history.state.gov/historicaldocuments/frus1964-68v04/d160
+  title: Telegram From the Embassy in Vietnam to the Department of State, June 22, 1966
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1966
+  source_type: primary
+  language: en
+  verification: content_accessed
+- id: src-history-state-gov-065
+  url: https://history.state.gov/historicaldocuments/frus1961-63v03/d118
+  title: Manifesto of Vietnamese Buddhist Clergy and Faithful, May 10, 1963
+  publisher: Office of the Historian, U.S. Department of State
+  year: 1963
+  source_type: primary
+  language: en
   verification: content_accessed
 eras:
 - slug: tien-su
@@ -1773,7 +2031,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/1954_Geneva_Conference
   difficulty: 3
 - slug: vn-hanoi-liberated-1954
-  title: Giải phóng Hà Nội
+  title: Tiếp quản thủ đô Hà Nội
   era: khang-chien
   type: political_change
   historical_status: established
@@ -1781,18 +2039,87 @@ events:
     start:
       year: 1954
       month: 10
+      day: 10
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 10 năm 1954
-  summary: Tiếp quản Thủ đô Hà Nội, hoặc Giải phóng thủ đô theo cách gọi trên các văn kiện chính trị Việt Nam, là sự kiện diễn ra từ lúc 08 giờ ngày 10 tháng 10 năm 1954, khi các đơn vị Quân đội Nhân dân Việt Nam tiến vào 2 cửa ô Hà Nội, tiếp nhận bàn giao chính quyền từ Quốc gia Việt Nam và một số cơ sở quân sự Pháp.
+    display: 10 tháng 10 năm 1954
+  summary: Ngày 10 tháng 10 năm 1954, đại quân Quân đội nhân dân Việt Nam tiến vào Hà Nội sau khi các đơn
+    vị tiên phong và cán bộ dân chính đã bắt đầu tiếp quản từ đầu tháng và quân Pháp rút khỏi thành phố
+    theo các thỏa thuận Genève. Sự kiện thường được gọi trong văn kiện Việt Nam là “Giải phóng thủ đô”.
   tags:
   - politics
   citations:
   - source: src-britannica-com-001
+  - source: src-luutru-gov-vn-040
+    supports:
+    - date
+    - title
+    - type
+    - historical_status
+    locator: Hồ sơ 467 về Trung đoàn Thủ Đô tiếp quản Hà Nội ngày 10/10/1954
+    note: Nâng mốc tháng thành 10/10/1954; dùng thuật ngữ trung lập “tiếp quản” trong tiêu đề.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-baochinhphu-vn-062
+    supports:
+    - date
+    - title
+    - summary
+    locator: Các đoạn về tiếp quản từ 2/10–9/10 và đại quân vào Hà Nội ngày 10/10/1954
+    note: Làm rõ ngày 10/10 là ngày đại quân tiến vào, trong khi quá trình tiếp quản bắt đầu trước đó.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/First_Indochina_War
   difficulty: 4
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là việc chuyển giao kiểm soát hành chính và quân sự thủ đô Hà Nội năm 1954.
+    assessments:
+    - source: src-baochinhphu-vn-062
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về tiếp quản từ 2/10–9/10 và đại quân vào Hà Nội ngày 10/10/1954
+  - id: chronology
+    category: date
+    text: Ngày 10 tháng 10 năm 1954 là ngày đại quân tiến vào Hà Nội; quá trình tiếp quản bắt đầu trước
+      đó và quân Pháp rút hết qua cầu Long Biên chiều 9 tháng 10.
+    assessments:
+    - source: src-baochinhphu-vn-062
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về tiếp quản từ 2/10–9/10 và đại quân vào Hà Nội ngày 10/10/1954
+  - id: principal-actions
+    category: actions
+    text: Cán bộ dân chính và các đơn vị tiên phong tiếp nhận vị trí khi quân Pháp rút; đại quân sau đó
+      tiến vào thành phố trong ngày 10 tháng 10.
+    assessments:
+    - source: src-baochinhphu-vn-062
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về tiếp quản từ 2/10–9/10 và đại quân vào Hà Nội ngày 10/10/1954
+  - id: terminology
+    category: terminology
+    text: “Giải phóng thủ đô” là thuật ngữ chính trị Việt Nam; “tiếp quản thủ đô” mô tả quá trình chuyển
+      giao cụ thể.
+    assessments:
+    - source: src-baochinhphu-vn-062
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn dùng cả “Ngày Giải phóng Thủ đô” và “tiếp quản Thủ đô”
+  status_note: ''
 - slug: vn-vietnam-war-1955
   title: Chiến tranh Việt Nam leo thang
   era: khang-chien
@@ -1883,7 +2210,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Viet_Cong
   difficulty: 4
 - slug: vn-agent-orange-1961
-  title: Chất độc da cam được sử dụng
+  title: Hoa Kỳ chuẩn bị triển khai hoạt động diệt cỏ đầu tiên
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -1891,12 +2218,16 @@ events:
     start:
       year: 1961
       month: 12
+      day: 14
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1961
-  summary: "Tháng 12 năm 1961, Hoa Kỳ chuẩn bị cho giai đoạn đầu các hoạt động phun thuốc diệt cỏ tại Việt Nam; chương trình sau đó mở rộng thành chiến dịch Ranch Hand, trong đó có việc sử dụng chất độc da cam."
+    display: 14 tháng 12 năm 1961
+  summary: Ngày 14 tháng 12 năm 1961, Bộ Ngoại giao và Bộ Quốc phòng Hoa Kỳ thông báo sẵn sàng cho giai
+    đoạn đầu các hoạt động diệt cỏ dọc đường giao thông tại Việt Nam sau khi kế hoạch được phê duyệt. Đây
+    là bước chuẩn bị cho chương trình thuốc diệt cỏ; Operation Ranch Hand bắt đầu sau đó vào tháng 1 năm
+    1962 và không đồng nghĩa với lần đầu sử dụng riêng chất Agent Orange.
   tags:
   - war
   citations:
@@ -1908,18 +2239,76 @@ events:
     - summary
     - type
     - historical_status
-    locator: "Document 321, telegram dated December 14, 1961"
-    note: "FRUS xác nhận Washington chuẩn bị cho giai đoạn đầu của hoạt động diệt cỏ, nhưng không xác nhận đây là lần đầu chất độc da cam cụ thể được phun; ngày và tiêu đề chỉ được hỗ trợ một phần."
-    claim_status: partial
+    locator: Document 321, telegram dated December 14, 1961
+    note: Đổi danh tính sự kiện từ “Agent Orange được sử dụng” sang việc chuẩn bị triển khai hoạt động diệt
+      cỏ vì nguồn không xác lập lần đầu dùng Agent Orange.
+    claim_status: supports
     reviewer: devin-cli
     verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Agent_Orange
   difficulty: 4
-  status_note: "Nguồn đợt này xác nhận quyết định triển khai hoạt động diệt cỏ trong tháng 12/1961 nhưng chưa xác lập chính xác lần đầu chất độc da cam được sử dụng."
+  status_note: Nguồn đợt này xác nhận quyết định triển khai hoạt động diệt cỏ trong tháng 12/1961 nhưng
+    chưa xác lập chính xác lần đầu chất độc da cam được sử dụng.
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là quyết định/chuẩn bị triển khai giai đoạn đầu hoạt động diệt cỏ, không phải lần đầu
+      chứng minh được của Agent Orange.
+    assessments:
+    - source: src-history-state-gov-019
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 321, telegram dated December 14, 1961
+  - id: chronology
+    category: date
+    text: Điện Washington về việc chuẩn bị cho giai đoạn đầu hoạt động diệt cỏ được gửi ngày 14 tháng 12
+      năm 1961.
+    assessments:
+    - source: src-history-state-gov-019
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 321, telegram dated December 14, 1961
+  - id: principal-actions
+    category: actions
+    text: Các cơ quan Hoa Kỳ chuẩn bị phun diệt cỏ dọc đường và đường mòn phục vụ hoạt động chiến thuật
+      của ARVN.
+    assessments:
+    - source: src-history-state-gov-019
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 321, telegram dated December 14, 1961
+  - id: outcome
+    category: outcome
+    text: Operation Ranch Hand sau đó bắt đầu vào tháng 1 năm 1962; thời điểm đầu tiên Agent Orange cụ thể
+      được phun vẫn không được xác lập bởi các nguồn đợt này.
+    assessments:
+    - source: src-history-state-gov-019
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 321, telegram dated December 14, 1961
+  - id: ranch-hand-distinction
+    category: terminology
+    text: Operation Ranch Hand bắt đầu tháng 1 năm 1962 và là chương trình rộng hơn lần sử dụng đầu tiên
+      của Agent Orange.
+    assessments:
+    - source: src-afhistory-af-mil-056
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 1962 - Operation Ranch Hand fact sheet
 - slug: vn-gulf-of-tonkin-1964
   title: Sự kiện Vịnh Bắc Bộ
   era: khang-chien
-  type: military_campaign
+  type: battle
   historical_status: disputed
   date:
     start:
@@ -1933,27 +2322,107 @@ events:
     precision: range
     certainty: disputed
     calendar: gregorian
-    display: 2–4 tháng 8 năm 1964
-  summary: "Ngày 2 tháng 8 năm 1964 xảy ra đụng độ giữa USS Maddox và tàu Bắc Việt Nam; báo cáo về vụ tấn công thứ hai ngày 4 tháng 8 sau đó bị nghi ngờ. Quốc hội Hoa Kỳ thông qua Nghị quyết Vịnh Bắc Bộ ngày 7 tháng 8."
+    display: 2 tháng 8 năm 1964 – 4 tháng 8 năm 1964
+  summary: Ngày 2 tháng 8 năm 1964 xảy ra đụng độ thực tế giữa USS Maddox và các tàu tuần tra Bắc Việt Nam.
+    Tối 4 tháng 8, Maddox và Turner Joy báo cáo một vụ tấn công thứ hai; bằng chứng về vụ thứ hai sau đó
+    bị nghi ngờ mạnh và không nên trình bày như sự kiện đã được xác lập tương đương vụ ngày 2 tháng 8.
   tags:
   - war
   citations:
   - source: src-britannica-com-001
-  - source: src-archives-gov-012
+  - source: src-history-state-gov-058
     supports:
     - date
     - title
     - summary
     - type
     - historical_status
-    locator: "Episode 4 narrative and key dates"
-    note: "NARA phân biệt vụ việc đầu tiên ngày 2/8 với “alleged second” ngày 4/8 và trích báo cáo nghi ngờ radar/sonar; bất đồng về vụ thứ hai được giữ lại thay vì xóa."
+    locator: Document 255 và Document 272, editorial notes
+    note: Phân biệt rõ đụng độ 2/8 đã xác lập với báo cáo 4/8 còn tranh luận; sự kiện tổng hợp vẫn ở trạng
+      thái disputed.
     claim_status: supports
     reviewer: devin-cli
     verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident
   difficulty: 3
-  status_note: "Vụ đụng độ ngày 2/8/1964 được xác nhận; vụ tấn công thứ hai được báo cáo ngày 4/8/1964 còn tranh luận và không được trình bày như một sự kiện đã xác lập."
+  status_note: Phân biệt rõ đụng độ 2/8 đã xác lập với báo cáo 4/8 còn tranh luận; sự kiện tổng hợp vẫn
+    ở trạng thái disputed.
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: “Sự kiện Vịnh Bắc Bộ” gồm một đụng độ đã xác lập ngày 2/8 và một báo cáo tấn công thứ hai ngày
+      4/8 có trạng thái chứng cứ khác hẳn.
+    assessments:
+    - source: src-history-state-gov-058
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 255 và Document 272, editorial notes
+  - id: chronology
+    category: date
+    text: Đụng độ đầu diễn ra ngày 2 tháng 8; báo cáo vụ thứ hai diễn ra tối ngày 4 tháng 8 năm 1964.
+    assessments:
+    - source: src-history-state-gov-058
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 255 và Document 272, editorial notes
+  - id: principal-actions
+    category: actions
+    text: Maddox giao chiến với các tàu Bắc Việt Nam ngày 2/8; tối 4/8 các tàu Hoa Kỳ báo cáo radar và tiếp
+      xúc bị nghi là một cuộc tấn công mới.
+    assessments:
+    - source: src-history-state-gov-058
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 255 và Document 272, editorial notes
+  - id: outcome
+    category: outcome
+    text: Báo cáo ngày 4/8 được dùng trong quyết định không kích trả đũa và đề xuất nghị quyết, dù sau đó
+      xuất hiện nghi ngờ lớn về việc vụ tấn công thực sự xảy ra.
+    assessments:
+    - source: src-history-state-gov-058
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 255 và Document 272, editorial notes
+  - id: august-second-engagement
+    category: actions
+    text: Ngày 2 tháng 8 năm 1964 USS Maddox giao chiến thực tế với ba tàu tuần tra Bắc Việt Nam.
+    assessments:
+    - source: src-history-state-gov-058
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 255
+  - id: august-fourth-report
+    category: actions
+    text: Tối 4 tháng 8 năm 1964 USS Maddox và USS Turner Joy báo cáo một vụ tấn công thứ hai.
+    assessments:
+    - source: src-history-state-gov-057
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 272
+  - id: august-fourth-occurrence
+    category: historical_interpretation
+    text: Một vụ tấn công thứ hai thực sự xảy ra ngày 4 tháng 8 năm 1964.
+    assessments:
+    - source: src-archives-gov-012
+      status: cannot_assess
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Episode 4 narrative and key dates
+      note: NARA mô tả đây là “alleged second attack” và nêu nghi ngờ radar/sonar; không đủ cơ sở để khẳng
+        định hoặc phủ định tuyệt đối trong mô hình này.
 - slug: vn-rolling-thunder-1965
   title: Chiến dịch Sấm Rền
   era: khang-chien
@@ -2030,19 +2499,97 @@ events:
   date:
     start:
       year: 1968
-      month: 2
-    end: null
-    precision: month
-    certainty: approximate
+      month: 1
+      day: 21
+    end:
+      year: 1968
+      month: 4
+      day: 8
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: tháng 2 năm 1968
-  summary: Lực lượng thủy quân lục chiến Hoa Kỳ chịu đựng một cuộc vây hãm kéo dài ở Khe Sanh.
+    display: 21 tháng 1 năm 1968 – 8 tháng 4 năm 1968
+  summary: Từ ngày 21 tháng 1 đến ngày 8 tháng 4 năm 1968, căn cứ Khe Sanh của thủy quân lục chiến Hoa Kỳ
+    bị lực lượng Quân đội nhân dân Việt Nam bao vây và pháo kích. Chiến dịch Pegasus nối lại đường tiếp
+    viện và chính thức giải tỏa căn cứ ngày 8 tháng 4; phạm vi “chiến dịch Đường 9–Khe Sanh” của phía Việt
+    Nam kéo dài hơn.
   tags:
   - war
   citations:
   - source: src-britannica-com-001
+  - source: src-usmcu-edu-050
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+    note: Phân biệt cuộc vây hãm căn cứ 21/1–8/4 với chiến dịch Đường 9–Khe Sanh rộng hơn của phía Việt
+      Nam.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Siege_of_Khe_Sanh
   difficulty: 4
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Cuộc vây hãm Khe Sanh là trận bao vây căn cứ thủy quân lục chiến Hoa Kỳ năm 1968.
+    assessments:
+    - source: src-usmcu-edu-050
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+  - id: chronology
+    category: date
+    text: Cuộc vây hãm căn cứ bắt đầu 21 tháng 1 và được giải tỏa chính thức ngày 8 tháng 4 năm 1968.
+    assessments:
+    - source: src-usmcu-edu-050
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+  - id: principal-actions
+    category: actions
+    text: Lực lượng Quân đội nhân dân Việt Nam pháo kích, vây lấn các vị trí quanh Khe Sanh; lực lượng Hoa
+      Kỳ phòng thủ và mở chiến dịch giải tỏa.
+    assessments:
+    - source: src-usmcu-edu-050
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+  - id: outcome
+    category: outcome
+    text: Căn cứ không bị chiếm, nhưng chiến dịch kéo giãn lực lượng Hoa Kỳ trong bối cảnh Tổng tiến công
+      Tết Mậu Thân.
+    assessments:
+    - source: src-usmcu-edu-050
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Ringed by Fire, phần mở màn 21 January và Operation Pegasus
+  - id: vietnamese-campaign-scope
+    category: terminology
+    text: Phía Việt Nam gọi chiến dịch rộng hơn là Chiến dịch Đường 9–Khe Sanh, mở màn 20/1 và kết thúc
+      15/7/1968.
+    assessments:
+    - source: src-qdnd-vn-060
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần mở đầu về chiến dịch 20/1–15/7/1968
+      note: Phạm vi chiến dịch Việt Nam khác với cuộc vây hãm căn cứ trong lịch sử thủy quân lục chiến Hoa
+        Kỳ.
+  status_note: Phân biệt cuộc vây hãm căn cứ 21/1–8/4 với chiến dịch Đường 9–Khe Sanh rộng hơn của phía
+    Việt Nam.
 - slug: vn-my-lai-1968
   title: Thảm sát Mỹ Lai
   era: khang-chien
@@ -8360,24 +8907,82 @@ events:
 - slug: vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
   title: Hồ Chí Minh kêu gọi Toàn quốc kháng chiến
   era: khang-chien
-  type: military_campaign
+  type: political_change
   historical_status: established
   date:
     start:
       year: 1946
-      month: 2
+      month: 12
+      day: 19
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 2 năm 1946
-  summary: Ngày 19–20 tháng 2 năm 1946, Chủ tịch Hồ Chí Minh ra 'Lời kêu gọi toàn quốc kháng chiến', kêu gọi nhân dân Việt Nam đứng lên chống thực dân Pháp xâm lược.
+    display: 19 tháng 12 năm 1946
+  summary: Ngày 19 tháng 12 năm 1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến sau khi
+    xung đột Việt–Pháp bùng thành chiến tranh toàn quốc. Lời kêu gọi trở thành dấu mốc mở đầu cuộc kháng
+    chiến trường kỳ chống Pháp.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-luutru-gov-vn-024
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+    note: Sửa ngày tháng 2/1946 thành 19/12/1946; đây là lời kêu gọi chính trị, không phải một chiến dịch
+      quân sự.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ho_Chi_Minh
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Lời kêu gọi Toàn quốc kháng chiến là văn kiện chính trị của Chủ tịch Hồ Chí Minh.
+    assessments:
+    - source: src-luutru-gov-vn-024
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+  - id: chronology
+    category: date
+    text: Lời kêu gọi được phát ra ngày 19 tháng 12 năm 1946.
+    assessments:
+    - source: src-luutru-gov-vn-024
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+  - id: principal-actions
+    category: actions
+    text: Hồ Chí Minh kêu gọi quân và dân Việt Nam đứng lên kháng chiến bảo vệ nền độc lập.
+    assessments:
+    - source: src-luutru-gov-vn-024
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+  - id: outcome
+    category: outcome
+    text: Lời kêu gọi đánh dấu mở đầu cuộc kháng chiến toàn quốc chống Pháp.
+    assessments:
+    - source: src-luutru-gov-vn-024
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Hồ sơ 16, tờ 01–02; phần giới thiệu ngày 19/12/1946
+  status_note: ''
 - slug: vn-phap-lap-nen-cong-hoa-tu-tri-nam-ky-thuoc-lien-hiep-pha-1946
   title: Pháp lập nên Cộng hòa Tự trị Nam Kỳ thuộc Liên hiệp Pháp, thủ đô Sài Gòn
   era: khang-chien
@@ -8441,47 +9046,168 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
-  title: "Hiệp định sơ bộ 1946: 15.000 quân Pháp ra Bắc thay Tưởng Giới Thạch"
+  title: Hiệp định sơ bộ ngày 6 tháng 3 năm 1946
   era: khang-chien
   type: treaty
   historical_status: established
   date:
     start:
       year: 1946
-      month: 7
+      month: 3
+      day: 6
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 7 năm 1946
-  summary: Việt Nam Dân chủ Cộng hòa và Pháp ký Hiệp định sơ bộ cho 15.000 quân Pháp ra Bắc thay thế cho quân của Tưởng Giới Thạch. Việt Nam loại trừ được nguy cơ của 20 vạn quân Trung Hoa chiếm đóng.
+    display: 6 tháng 3 năm 1946
+  summary: Ngày 6 tháng 3 năm 1946, tại Hà Nội, Chủ tịch Hồ Chí Minh và đại diện Pháp Jean Sainteny ký Hiệp
+    định sơ bộ. Pháp công nhận Việt Nam Dân chủ Cộng hòa là một quốc gia tự do trong Liên bang Đông Dương
+    và Liên hiệp Pháp; hai bên tiếp tục đàm phán các vấn đề còn tranh chấp.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-baochinhphu-vn-034
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+    note: Sửa ngày từ tháng 7/1946 thành 6/3/1946 và tách nội dung hiệp định khỏi diễn giải hậu quả.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ho%E2%80%93Sainteny_Agreement
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Hiệp định sơ bộ là văn kiện do Việt Nam Dân chủ Cộng hòa và Pháp ký tại Hà Nội.
+    assessments:
+    - source: src-baochinhphu-vn-034
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+  - id: chronology
+    category: date
+    text: Hiệp định sơ bộ được ký ngày 6 tháng 3 năm 1946.
+    assessments:
+    - source: src-baochinhphu-vn-034
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+  - id: principal-actions
+    category: actions
+    text: Hồ Chí Minh và Jean Sainteny ký văn kiện công nhận Việt Nam Dân chủ Cộng hòa là quốc gia tự do
+      trong Liên bang Đông Dương và Liên hiệp Pháp.
+    assessments:
+    - source: src-baochinhphu-vn-034
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+  - id: outcome
+    category: outcome
+    text: Hiệp định mở đường cho các cuộc đàm phán tiếp theo nhưng không chấm dứt tranh chấp Việt–Pháp.
+    assessments:
+    - source: src-baochinhphu-vn-034
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hiệp định Sơ bộ ngày 6/3/1946
+  status_note: ''
 - slug: vn-chien-dich-viet-bac-thu-dong-1947-1947
-  title: Chiến dịch Việt Bắc Thu - Đông 1947
+  title: Chiến dịch Việt Bắc Thu–Đông 1947
   era: khang-chien
   type: military_campaign
   historical_status: established
   date:
     start:
       year: 1947
-      month: 1
-    end: null
-    precision: month
-    certainty: approximate
+      month: 10
+      day: 7
+    end:
+      year: 1947
+      month: 12
+      day: 20
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1947
-  summary: Chiến dịch Việt Bắc Thu - Đông 1947 là chiến dịch phản công của lực lượng vũ trang nước Việt Nam Dân chủ Cộng hòa trước Cuộc hành quân Léa do quân đội Pháp thực hiện tại phía Bắc Việt Nam trong Chiến tranh Đông Dương.
+    display: 7 tháng 10 năm 1947 – 20 tháng 12 năm 1947
+  summary: Từ ngày 7 tháng 10 đến ngày 20 tháng 12 năm 1947, lực lượng Việt Nam Dân chủ Cộng hòa tiến hành
+    chiến dịch Việt Bắc Thu–Đông nhằm đánh bại cuộc tiến công của quân Pháp lên căn cứ địa Việt Bắc. Cuộc
+    hành quân của Pháp không đạt được mục tiêu tiêu diệt cơ quan đầu não kháng chiến.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-qdnd-vn-035
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Đoạn mở đầu và phần hai đợt chiến đấu 7/10–20/12/1947
+    note: Sửa tháng 1/1947 thành khoảng chiến dịch 7/10–20/12/1947.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Operation_L%C3%A9a
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Chiến dịch Việt Bắc Thu–Đông là chiến dịch phản công của lực lượng Việt Nam Dân chủ Cộng hòa năm
+      1947.
+    assessments:
+    - source: src-qdnd-vn-035
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu và phần hai đợt chiến đấu 7/10–20/12/1947
+  - id: chronology
+    category: date
+    text: Chiến dịch diễn ra trong hai đợt chính từ 7 tháng 10 đến 20 tháng 12 năm 1947.
+    assessments:
+    - source: src-qdnd-vn-035
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu và phần hai đợt chiến đấu 7/10–20/12/1947
+  - id: principal-actions
+    category: actions
+    text: Lực lượng Việt Nam Dân chủ Cộng hòa chặn đánh quân Pháp trên các hướng sông Lô, đường 3 và đường
+      4 nhằm bảo vệ căn cứ địa Việt Bắc.
+    assessments:
+    - source: src-qdnd-vn-035
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu và phần hai đợt chiến đấu 7/10–20/12/1947
+  - id: outcome
+    category: outcome
+    text: Quân Pháp không tiêu diệt được cơ quan đầu não kháng chiến và phải rút khỏi các hướng tiến công
+      chính.
+    assessments:
+    - source: src-qdnd-vn-035
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu và phần hai đợt chiến đấu 7/10–20/12/1947
+  status_note: ''
 - slug: vn-cuoc-chien-dau-giua-viet-minh-va-quan-phap-da-ket-thuc-1947
   title: Quân Pháp rút khỏi Việt Bắc sau chiến dịch
   era: khang-chien
@@ -8504,46 +9230,225 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-hiep-dinh-vinh-ha-long-accords-de-la-baie-d-along-phap-1948
-  title: Hiệp định Vịnh Hạ Long (Accords de la baie d'Along), Pháp đồng ý thành lập Quốc gia Việt
+  title: Tuyên bố chung Vịnh Hạ Long
   era: khang-chien
-  type: treaty
+  type: diplomatic_event
   historical_status: established
   date:
     start:
       year: 1948
-      month: 12
+      month: 6
+      day: 5
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1948
-  summary: Tháng 12 năm 1948, tại hội nghị Vịnh Hạ Long (Accords de la baie d'Along), Pháp đồng ý thành lập một quốc gia Việt Nam thống nhất gồm cả ba miền Bắc, Trung, Nam thuộc Liên hiệp Pháp.
+    display: 5 tháng 6 năm 1948
+  summary: Ngày 5 tháng 6 năm 1948, một tuyên bố chung Việt–Pháp được ký tại Vịnh Hạ Long trong buổi lễ
+    có Cao ủy Pháp Émile Bollaert, Thủ tướng Chính phủ Trung ương lâm thời Nguyễn Văn Xuân và Bảo Đại.
+    Tuyên bố thể hiện các nguyên tắc về độc lập và thống nhất của Việt Nam trong Liên hiệp Pháp; các thỏa
+    thuận ngày 8 tháng 3 năm 1949 sau đó hoàn thiện và xác định tuyên bố này.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-036
+    supports:
+    - date
+    - title
+    - type
+    - historical_status
+    locator: Document 10 và các tài liệu về đàm phán Baie d’Along
+    note: Sửa ngày tháng 12/1948 thành 5/6/1948; xác nhận buổi ký và những người tham dự chính.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-060
+    supports:
+    - title
+    - summary
+    locator: Document 9, thông cáo chính thức về quan hệ giữa tuyên bố Vịnh Hạ Long và thỏa thuận 8/3/1949
+    note: Xác nhận thỏa thuận 8/3/1949 hoàn thiện và xác định tuyên bố chung ngày 5/6/1948.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-061
+    supports:
+    - summary
+    locator: Document 14, tóm tắt thư Auriol về các nguyên tắc của tuyên bố Baie d’Along
+    note: Xác nhận tuyên bố thể hiện các nguyên tắc thống nhất và độc lập trong Liên hiệp Pháp.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/State_of_Vietnam
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Tuyên bố chung Vịnh Hạ Long là văn kiện Việt–Pháp liên quan đến tiến trình “giải pháp Bảo Đại”.
+    assessments:
+    - source: src-history-state-gov-036
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 10 và các tài liệu về đàm phán Baie d’Along
+  - id: chronology
+    category: date
+    text: Tuyên bố chung được ký ngày 5 tháng 6 năm 1948.
+    assessments:
+    - source: src-history-state-gov-036
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 10 và các tài liệu về đàm phán Baie d’Along
+  - id: participants
+    category: participants
+    text: Buổi ký có Cao ủy Pháp Émile Bollaert, Thủ tướng Nguyễn Văn Xuân và Bảo Đại; báo cáo ngoại giao
+      đương thời ghi cả ba cùng ký nhưng không rõ tư cách ký của Bảo Đại.
+    assessments:
+    - source: src-history-state-gov-036
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 10, mô tả buổi ký và chú thích về ba người ký
+  - id: principles
+    category: actions
+    text: Tuyên bố thể hiện các nguyên tắc về độc lập và thống nhất của Việt Nam trong khuôn khổ Liên hiệp
+      Pháp.
+    assessments:
+    - source: src-history-state-gov-061
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 14, tóm tắt thư Auriol về các nguyên tắc Baie d’Along
+  - id: outcome
+    category: outcome
+    text: Văn kiện là bước chuẩn bị cho các thỏa thuận ngày 8 tháng 3 năm 1949.
+    assessments:
+    - source: src-history-state-gov-060
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 9, thông cáo chính thức về thỏa thuận ngày 8/3/1949
+      note: Thông cáo nêu thỏa thuận 8/3/1949 “hoàn thiện và xác định” tuyên bố chung ký tại Vịnh Hạ Long ngày 5/6/1948.
+  status_note: ''
 - slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
-  title: Pháp lập nên Quốc gia Việt Nam, quốc trưởng Bảo Đại, thủ đô Sài Gòn
+  title: Quốc gia Việt Nam được thành lập dưới quốc trưởng Bảo Đại
   era: khang-chien
   type: political_change
   historical_status: established
   date:
     start:
       year: 1949
-    end: null
-    precision: year
-    certainty: approximate
+      month: 3
+      day: 8
+    end:
+      year: 1949
+      month: 7
+      day: 1
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: năm 1949
-  summary: Năm 1949, Quốc gia Việt Nam — chính quyền do Pháp chống lưng — được thành lập với Bảo Đại làm Quốc trưởng, thủ đô Sài Gòn, nhằm đối lập với Việt Nam Dân chủ Cộng hòa.
+    display: 8 tháng 3 năm 1949 – 1 tháng 7 năm 1949
+  summary: Từ các thỏa thuận ngày 8 tháng 3 năm 1949 giữa Tổng thống Pháp Vincent Auriol và Bảo Đại đến
+    việc trao đổi thư có hiệu lực ngày 14 tháng 6 và tuyên bố ngày 1 tháng 7, Quốc gia Việt Nam từng bước
+    hình thành như một quốc gia liên kết trong Liên hiệp Pháp. Chính quyền này do Pháp hậu thuẫn và đối
+    lập với Việt Nam Dân chủ Cộng hòa.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-history-state-gov-037
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+    note: Xác nhận các thỏa thuận 8/3 và lễ trao đổi thư đưa chúng có hiệu lực ngày 14/6/1949.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-059
+    supports:
+    - date
+    - summary
+    locator: Document 53, footnote 1 về tuyên bố ngày 1/7/1949
+    note: Xác nhận tuyên bố ngày 1/7/1949 của Bảo Đại và bối cảnh thành lập nội các mới.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/France
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Quốc gia Việt Nam là chính quyền do Pháp hậu thuẫn, đứng đầu là Bảo Đại.
+    assessments:
+    - source: src-history-state-gov-037
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+  - id: chronology
+    category: date
+    text: Tiến trình hình thành chạy từ các thỏa thuận 8 tháng 3, qua lễ trao đổi thư có hiệu lực ngày 14
+      tháng 6, đến tuyên bố ngày 1 tháng 7 năm 1949.
+    assessments:
+    - source: src-history-state-gov-037
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+    - source: src-history-state-gov-059
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 53, footnote 1 về tuyên bố ngày 1/7/1949
+      note: Xác nhận mốc tuyên bố ngày 1/7/1949; Document 40 xác nhận hiệu lực trao đổi thư ngày 14/6.
+  - id: principal-actions
+    category: actions
+    text: Ngày 14 tháng 6 năm 1949, Pignon và Bảo Đại trao đổi thư đưa các thỏa thuận ngày 8 tháng 3 có
+      hiệu lực.
+    assessments:
+    - source: src-history-state-gov-037
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+  - id: july-first-proclamation
+    category: actions
+    text: Ngày 1 tháng 7 năm 1949, Bảo Đại ra tuyên bố bổ nhiệm Xuân làm phó của mình kiêm Bộ trưởng Quốc
+      phòng trong tiến trình tổ chức nhà nước mới.
+    assessments:
+    - source: src-history-state-gov-059
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 53, footnote 1 về tuyên bố ngày 1/7/1949
+  - id: terminology
+    category: terminology
+    text: “Quốc gia liên kết” không đồng nghĩa với độc lập hoàn toàn; văn kiện đặt Việt Nam trong Liên hiệp
+      Pháp.
+    assessments:
+    - source: src-history-state-gov-037
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 40, báo cáo lễ trao đổi thư có hiệu lực ngày 14/6/1949
+  status_note: ''
 - slug: vn-hiep-uoc-elysee-phap-cong-nhan-chinh-phu-quoc-gia-viet-1949
   title: Hiệp ước Elysée, Pháp công nhận chính phủ Quốc gia Việt Nam
   era: khang-chien
@@ -8587,7 +9492,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-chien-dich-bien-gioi-1950
-  title: Chiến dịch Biên giới
+  title: Chiến dịch Biên giới Thu–Đông 1950
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -8595,18 +9500,82 @@ events:
     start:
       year: 1950
       month: 9
-    end: null
-    precision: month
-    certainty: approximate
+      day: 16
+    end:
+      year: 1950
+      month: 10
+      day: 14
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: tháng 9 năm 1950
-  summary: Chiến dịch Biên giới Thu đông 1950, còn gọi là Chiến dịch Lê Hồng Phong 2, là một chiến dịch trong Chiến tranh Đông Dương do Quân đội nhân dân Việt Nam (được phía Pháp gọi là Việt Minh) thực hiện từ ngày 16 tháng 9 đến 14 tháng 10 năm 1950 nhằm phá vòng vây mà quân viễn chinh của Đệ Tứ Cộng hòa Pháp bố trí nhằm cô lập các căn cứ địa Việt Bắc.
+    display: 16 tháng 9 năm 1950 – 14 tháng 10 năm 1950
+  summary: Từ ngày 16 tháng 9 đến ngày 14 tháng 10 năm 1950, Quân đội nhân dân Việt Nam tiến hành Chiến
+    dịch Biên giới nhằm phá vòng vây của quân Pháp dọc biên giới Việt–Trung. Thắng lợi của chiến dịch mở
+    ra bước ngoặt về thế chủ động chiến lược trong kháng chiến chống Pháp.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-qdnd-vn-038
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Đoạn mở đầu về chiến dịch 16/9–14/10/1950
+    note: Nâng mốc tháng thành khoảng chiến dịch chính xác; giữ ý nghĩa chiến lược nhưng không thêm số liệu
+      chưa kiểm chứng độc lập.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Battle_of_Route_Coloniale_4
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Chiến dịch Biên giới Thu–Đông là chiến dịch tiến công quy mô lớn của Quân đội nhân dân Việt Nam
+      năm 1950.
+    assessments:
+    - source: src-qdnd-vn-038
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu về chiến dịch 16/9–14/10/1950
+  - id: chronology
+    category: date
+    text: Chiến dịch diễn ra từ 16 tháng 9 đến 14 tháng 10 năm 1950.
+    assessments:
+    - source: src-qdnd-vn-038
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu về chiến dịch 16/9–14/10/1950
+  - id: principal-actions
+    category: actions
+    text: Quân Việt Nam tiến công các cứ điểm và binh đoàn Pháp dọc biên giới Việt–Trung, mở đầu bằng trận
+      Đông Khê.
+    assessments:
+    - source: src-qdnd-vn-038
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu về chiến dịch 16/9–14/10/1950
+  - id: outcome
+    category: outcome
+    text: Chiến dịch phá vỡ một phần hệ thống phong tỏa biên giới và chuyển thế chiến trường Bắc Bộ sang
+      chủ động hơn cho Việt Nam Dân chủ Cộng hòa.
+    assessments:
+    - source: src-qdnd-vn-038
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu về chiến dịch 16/9–14/10/1950
+  status_note: ''
 - slug: vn-my-bat-dau-can-thiep-quan-su-vao-viet-nam-1950
   title: Mỹ bắt đầu can thiệp quân sự vào Việt Nam
   era: khang-chien
@@ -8649,25 +9618,84 @@ events:
   wiki: https://en.wikipedia.org/wiki/China
   difficulty: 3
 - slug: vn-quan-phap-bat-dau-xay-dung-can-cu-tai-dien-bien-phu-1953
-  title: Quân Pháp bắt đầu xây dựng căn cứ tại Điện Biên Phủ
+  title: Quân Pháp nhảy dù chiếm Điện Biên Phủ và xây dựng tập đoàn cứ điểm
   era: khang-chien
   type: military_campaign
   historical_status: established
   date:
     start:
       year: 1953
+      month: 11
+      day: 20
     end: null
-    precision: year
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: năm 1953
-  summary: Năm 1953, quân đội Nhân dân Việt Nam bắt đầu xây dựng căn cứ địa kháng chiến và mở chiến dịch Tây Bắc chuẩn bị cho trận quyết chiến Điện Biên Phủ.
+    display: 20 tháng 11 năm 1953
+  summary: Ngày 20 tháng 11 năm 1953, quân Pháp nhảy dù xuống Điện Biên Phủ trong khuôn khổ kế hoạch Navarre
+    và bắt đầu xây dựng tập đoàn cứ điểm tại thung lũng Mường Thanh. Căn cứ này sau đó trở thành trung tâm
+    của chiến dịch Điện Biên Phủ.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-qdnd-vn-039
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần về ngày 20/11/1953 và việc xây dựng tập đoàn cứ điểm
+    note: 'Sửa tác nhân sai trong tóm tắt cũ: quân Pháp xây dựng cứ điểm, không phải Quân đội nhân dân Việt
+      Nam.'
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7_%28city%29
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là đợt đổ bộ đường không của quân Pháp xuống Điện Biên Phủ.
+    assessments:
+    - source: src-qdnd-vn-039
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về ngày 20/11/1953 và việc xây dựng tập đoàn cứ điểm
+  - id: chronology
+    category: date
+    text: Quân Pháp nhảy dù xuống Điện Biên Phủ ngày 20 tháng 11 năm 1953.
+    assessments:
+    - source: src-qdnd-vn-039
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về ngày 20/11/1953 và việc xây dựng tập đoàn cứ điểm
+  - id: principal-actions
+    category: actions
+    text: Quân Pháp chiếm thung lũng Mường Thanh và tổ chức các cụm cứ điểm phòng ngự.
+    assessments:
+    - source: src-qdnd-vn-039
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về ngày 20/11/1953 và việc xây dựng tập đoàn cứ điểm
+  - id: outcome
+    category: outcome
+    text: Tập đoàn cứ điểm Điện Biên Phủ trở thành mục tiêu trung tâm của chiến dịch Việt Nam năm 1954.
+    assessments:
+    - source: src-qdnd-vn-039
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về ngày 20/11/1953 và việc xây dựng tập đoàn cứ điểm
+  status_note: ''
 - slug: vn-luat-cai-cach-ruong-dat-duoc-ho-chu-tich-phe-chuan-va-c-1953
   title: Luật cải cách ruộng đất được ban hành
   era: khang-chien
@@ -8711,26 +9739,89 @@ events:
   wiki: https://en.wikipedia.org/wiki/State_of_Vietnam
   difficulty: 3
 - slug: vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954
-  title: Cuộc di cư Việt Nam 1954–1955
+  title: Cuộc di cư Bắc–Nam sau Hiệp định Genève
   era: khang-chien
-  type: political_change
+  type: social_movement
   historical_status: established
   date:
     start:
       year: 1954
       month: 8
-    end: null
-    precision: month
+    end:
+      year: 1955
+      month: 5
+    precision: range
     certainty: approximate
     calendar: gregorian
-    display: tháng 8 năm 1954
-  summary: 'Cuộc di cư năm 1954 (tiếng Anh: Operation Passage to Freedom, ''Chiến dịch Con đường đến Tự do'', hoặc Operation Exodus) là một cuộc di cư của gần một triệu người Việt Nam từ miền Bắc Việt Nam (vùng tập kết quân sự do Việt Nam Dân chủ Cộng hòa kiểm soát) đến miền Nam Việt Nam (vùng tập kết quân sự do Liên hiệp Pháp quản lý) trong những năm 1954–1955.'
+    display: khoảng tháng 8 năm 1954 – tháng 5 năm 1955
+  summary: Trong thời hạn chuyển đổi khu vực sau Hiệp định Genève, hàng trăm nghìn người Việt di chuyển
+    giữa hai miền, phần lớn từ Bắc vào Nam. Hải quân Hoa Kỳ phối hợp vận chuyển trong Chiến dịch Passage
+    to Freedom từ tháng 8 năm 1954 đến tháng 5 năm 1955.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-navy-mil-041
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Mục “Passage to Freedom”, Chapter 1
+    note: Xác nhận hoạt động chính từ tháng 8/1954 đến tháng 5/1955; không nâng các ngày đầu/cuối cụ thể
+      thành mốc đã kiểm chứng vì các mô tả hải quân không thống nhất.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Operation_Passage_to_Freedom
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Cuộc di cư là quá trình dân thường và quân nhân chuyển khu vực sau phân chia tạm thời ở vĩ tuyến
+      17.
+    assessments:
+    - source: src-history-navy-mil-041
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Mục “Passage to Freedom”, Chapter 1
+  - id: chronology
+    category: date
+    text: Hoạt động vận chuyển chính của Passage to Freedom kéo dài từ tháng 8 năm 1954 đến tháng 5 năm
+      1955.
+    assessments:
+    - source: src-history-navy-mil-041
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Mục “Passage to Freedom”, Chapter 1
+  - id: principal-actions
+    category: actions
+    text: Các tàu Pháp, Hoa Kỳ và phương tiện khác vận chuyển người, quân nhân và trang thiết bị giữa Hải
+      Phòng và miền Nam.
+    assessments:
+    - source: src-history-navy-mil-041
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Mục “Passage to Freedom”, Chapter 1
+  - id: outcome
+    category: outcome
+    text: Hàng trăm nghìn người di chuyển về phía nam; con số tổng di cư khác nhau tùy phạm vi và nguồn
+      thống kê.
+    assessments:
+    - source: src-history-navy-mil-041
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Mục “Passage to Freedom”, Chapter 1
+  status_note: ''
 - slug: vn-lien-minh-seato-duoc-lap-ra-nham-muc-dich-ngan-chan-su-1954
   title: Liên minh SEATO được thành lập
   era: khang-chien
@@ -8816,7 +9907,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
 - slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
-  title: Ngô Đình Diệm phế truất Bảo Đại, lên làm Tổng thống, lập nên Việt Nam Cộng hòa
+  title: Ngô Đình Diệm tuyên bố thành lập Việt Nam Cộng hòa
   era: khang-chien
   type: political_change
   historical_status: established
@@ -8824,18 +9915,75 @@ events:
     start:
       year: 1955
       month: 10
+      day: 26
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 10 năm 1955
-  summary: Ngày 23 tháng 10 năm 1955, cuộc trưng cầu dân ý do Ngô Đình Diệm tổ chức phế truất Bảo Đại; Diệm trở thành Tổng thống, lập Việt Nam Cộng hòa.
+    display: 26 tháng 10 năm 1955
+  summary: Ngày 26 tháng 10 năm 1955, sau khi công bố kết quả trưng cầu dân ý, Ngô Đình Diệm tuyên bố thành
+    lập Việt Nam Cộng hòa và nhận chức tổng thống. Sự kiện này khác với cuộc trưng cầu dân ý diễn ra ngày
+    23 tháng 10.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-history-state-gov-042
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+    note: Tách riêng trưng cầu dân ý 23/10 và tuyên bố thành lập cộng hòa 26/10.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ngo_Dinh_Diem
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là tuyên bố thành lập chế độ cộng hòa sau trưng cầu dân ý.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+  - id: chronology
+    category: date
+    text: Ngô Đình Diệm tuyên bố thành lập Việt Nam Cộng hòa ngày 26 tháng 10 năm 1955.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+  - id: principal-actions
+    category: actions
+    text: Sau khi kết quả được công bố, Diệm chấp nhận kết quả và tuyên bố chế độ cộng hòa ở miền Nam.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+  - id: outcome
+    category: outcome
+    text: Bảo Đại mất vai trò quốc trưởng trong thể chế miền Nam.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, phần công bố kết quả và bài phát biểu ngày 26/10/1955
+  status_note: ''
 - slug: vn-my-bat-dau-vien-tro-truc-tiep-cho-viet-nam-cong-hoa-1955
   title: Mỹ bắt đầu viện trợ trực tiếp cho Việt Nam Cộng hoà
   era: khang-chien
@@ -8879,26 +10027,99 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
-  title: Trưng cầu dân ý tại miền Nam Việt Nam, Ngô Đình Diệm vượt qua Bảo Đại và trở thành nguyên
+  title: Trưng cầu dân ý Bảo Đại–Diệm ngày 23 tháng 10 năm 1955
   era: khang-chien
   type: political_change
-  historical_status: established
+  historical_status: disputed
   date:
     start:
       year: 1955
       month: 10
+      day: 23
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 10 năm 1955
-  summary: Ngày 23 tháng 10 năm 1955, chính quyền Ngô Đình Diệm tổ chức trưng cầu dân ý tại miền Nam Việt Nam; kết quả tuyên bố Diệm thắng cử với đa số áp đảo và phế truất Bảo Đại.
+    display: 23 tháng 10 năm 1955
+  summary: Ngày 23 tháng 10 năm 1955, chính quyền Ngô Đình Diệm tổ chức trưng cầu dân ý tại miền Nam về
+    việc giữ Bảo Đại hay chọn Diệm làm nguyên thủ. Kết quả chính thức công bố Diệm thắng với khoảng 98%
+    phiếu; tính tự do và ý nghĩa đại diện của cuộc bỏ phiếu vẫn bị tranh luận.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-042
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 278, các phần “Conduct” và “Significance of the Result”
+    note: Ghi nhận ngày và kết quả chính thức nhưng đặt trạng thái tranh luận vì chiến dịch một chiều và
+      thiếu tự do vận động đối lập.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/1955_State_of_Vietnam_referendum
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Cuộc trưng cầu dân ý là một cuộc bỏ phiếu giữa Bảo Đại và Ngô Đình Diệm do chính quyền Diệm tổ
+      chức.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, các phần “Conduct” và “Significance of the Result”
+  - id: chronology
+    category: date
+    text: Cuộc bỏ phiếu diễn ra ngày 23 tháng 10 năm 1955.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, các phần “Conduct” và “Significance of the Result”
+  - id: principal-actions
+    category: actions
+    text: Cử tri miền Nam được yêu cầu lựa chọn giữa Bảo Đại và Diệm trong một cuộc bỏ phiếu không có vận
+      động đối lập tự do.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, các phần “Conduct” và “Significance of the Result”
+  - id: outcome
+    category: outcome
+    text: Kết quả chính thức công bố Diệm thắng áp đảo, nhưng con số này không chứng minh mức độ ủng hộ
+      xã hội thực tế.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, các phần “Conduct” và “Significance of the Result”
+  - id: terminology
+    category: terminology
+    text: “Thắng cử” cần được hiểu là kết quả chính thức trong điều kiện tranh luận, không phải bằng chứng
+      độc lập về tính dân chủ của cuộc bỏ phiếu.
+    assessments:
+    - source: src-history-state-gov-042
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 278, các phần “Conduct” và “Significance of the Result”
+  status_note: Ghi nhận ngày và kết quả chính thức nhưng đặt trạng thái tranh luận vì chiến dịch một chiều
+    và thiếu tự do vận động đối lập.
 - slug: vn-quoc-gia-viet-nam-chinh-thuc-rut-lui-khoi-khoi-lien-hie-1955
   title: Quốc gia Việt Nam chính thức rút lui khỏi Khối Liên hiệp Pháp
   era: khang-chien
@@ -9005,7 +10226,7 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-phong-trao-dong-khoi-1959
-  title: Phong trào Đồng khởi
+  title: Phong trào Đồng khởi miền Nam
   era: khang-chien
   type: social_movement
   historical_status: established
@@ -9017,15 +10238,75 @@ events:
     certainty: approximate
     calendar: gregorian
     display: năm 1959
-  summary: Đồng Khởi là phong trào do những thành viên Việt Minh ở lại miền Nam Việt Nam kêu gọi nhân dân nổi dậy đồng loạt chống lại Hoa Kỳ và chính phủ Việt Nam Cộng hòa. Trước hết là những vùng nông thôn rộng lớn ở Nam Bộ và cả vùng núi Nam Trung bộ Việt Nam.
+  summary: Từ năm 1959, sau Nghị quyết 15 và trong bối cảnh đàn áp chính trị ở miền Nam, phong trào Đồng
+    khởi dần phát triển thành các cuộc nổi dậy quần chúng chống chính quyền Ngô Đình Diệm. Đợt mở màn tiêu
+    biểu diễn ra tại Bến Tre vào tháng 1 năm 1960.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-luutru-gov-vn-018
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần về Hội nghị lần thứ 15 tháng 1/1959 và bối cảnh miền Nam
+    note: Giữ độ chính xác theo năm vì đây là quá trình phong trào, không phải một sự kiện một ngày.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/%C4%90%E1%BB%93ng_Kh%E1%BB%9Fi_Movement
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Đồng khởi là một quá trình phong trào nổi dậy chính trị–quân sự ở miền Nam, không phải một trận
+      đánh đơn lẻ.
+    assessments:
+    - source: src-luutru-gov-vn-018
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hội nghị lần thứ 15 tháng 1/1959 và bối cảnh miền Nam
+  - id: chronology
+    category: date
+    text: Bối cảnh chủ trương của phong trào bắt đầu từ năm 1959, còn các đợt nổi dậy cụ thể diễn ra chủ
+      yếu từ đầu năm 1960.
+    assessments:
+    - source: src-luutru-gov-vn-018
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hội nghị lần thứ 15 tháng 1/1959 và bối cảnh miền Nam
+  - id: principal-actions
+    category: actions
+    text: Các tổ chức cách mạng và quần chúng nông thôn nổi dậy phá thế kìm kẹp, giành quyền kiểm soát cục
+      bộ.
+    assessments:
+    - source: src-luutru-gov-vn-018
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hội nghị lần thứ 15 tháng 1/1959 và bối cảnh miền Nam
+  - id: outcome
+    category: outcome
+    text: Phong trào làm thay đổi cục diện đấu tranh miền Nam và đi trước sự hình thành Mặt trận Dân tộc
+      Giải phóng miền Nam.
+    assessments:
+    - source: src-luutru-gov-vn-018
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về Hội nghị lần thứ 15 tháng 1/1959 và bối cảnh miền Nam
+  status_note: ''
 - slug: vn-phong-trao-dong-khoi-o-ben-tre-1960
-  title: Phong trào Đồng Khởi ở Bến Tre
+  title: Đồng khởi Bến Tre ngày 17 tháng 1 năm 1960
   era: khang-chien
   type: social_movement
   historical_status: established
@@ -9033,18 +10314,75 @@ events:
     start:
       year: 1960
       month: 1
+      day: 17
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 1 năm 1960
-  summary: Ngày 17 tháng 1 năm 1960, nhân dân Bến Tre đồng loạt nổi dậy, đánh tan chính quyền địch ở nhiều xã — mở đầu làn sóng phong trào Đồng Khởi ở miền Nam.
+    display: 17 tháng 1 năm 1960
+  summary: Ngày 17 tháng 1 năm 1960, quần chúng tại các xã Định Thủy, Phước Hiệp và Bình Khánh thuộc huyện
+    Mỏ Cày, Bến Tre đồng loạt nổi dậy. Đợt nổi dậy này được xem là mở màn tiêu biểu của phong trào Đồng
+    khởi ở miền Nam.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-baochinhphu-vn-043
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Các đoạn về ngày 17/1/1960 và ba xã Định Thủy, Phước Hiệp, Bình Khánh
+    note: Nâng mốc tháng thành 17/1/1960 và xác định địa bàn mở màn.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Đồng khởi Bến Tre là đợt nổi dậy quần chúng mở đầu tiêu biểu của phong trào Đồng khởi.
+    assessments:
+    - source: src-baochinhphu-vn-043
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về ngày 17/1/1960 và ba xã Định Thủy, Phước Hiệp, Bình Khánh
+  - id: chronology
+    category: date
+    text: Đợt nổi dậy mở màn diễn ra ngày 17 tháng 1 năm 1960.
+    assessments:
+    - source: src-baochinhphu-vn-043
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về ngày 17/1/1960 và ba xã Định Thủy, Phước Hiệp, Bình Khánh
+  - id: principal-actions
+    category: actions
+    text: Quần chúng tại ba xã thuộc Mỏ Cày nổi dậy phá thế kiểm soát của chính quyền địa phương.
+    assessments:
+    - source: src-baochinhphu-vn-043
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về ngày 17/1/1960 và ba xã Định Thủy, Phước Hiệp, Bình Khánh
+  - id: outcome
+    category: outcome
+    text: Phong trào lan rộng trong Bến Tre và sang các khu vực khác của miền Nam.
+    assessments:
+    - source: src-baochinhphu-vn-043
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Các đoạn về ngày 17/1/1960 và ba xã Định Thủy, Phước Hiệp, Bình Khánh
+  status_note: ''
 - slug: vn-thang-9-dai-hoi-dai-bieu-toan-quoc-lan-3-cua-dang-1960
   title: Đại hội đại biểu toàn quốc lần 3 của Đảng
   era: khang-chien
@@ -9117,60 +10455,281 @@ events:
     start:
       year: 1963
       month: 11
+      day: 1
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 11 năm 1963
-  summary: Cuộc đảo chính lật đổ chính quyền Ngô Đình Diệm.
+    display: 1 tháng 11 năm 1963
+  summary: Ngày 1 tháng 11 năm 1963, nhóm tướng lĩnh Việt Nam Cộng hòa phát động đảo chính tại Sài Gòn chống
+    chính quyền Ngô Đình Diệm. Dinh Độc Lập bị tấn công trong ngày; Diệm và Ngô Đình Nhu trốn sang Chợ Lớn,
+    bị bắt sáng 2 tháng 11 và bị sát hại khi đang bị quân đảo chính giam giữ.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-history-state-gov-044
+    supports:
+    - date
+    - title
+    - type
+    - historical_status
+    locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+    note: Nâng mốc tháng thành 1/11/1963 và làm rõ quá trình đảo chính; tài liệu cùng giờ không thể chứng
+      minh cái chết của Diệm và Nhu sau đó.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-063
+    supports:
+    - summary
+    locator: Document 290, các đoạn về việc Diệm và Nhu rời dinh, bị bắt và bị bắn
+    note: Xác nhận hai ông trốn sang Chợ Lớn, bị bắt sáng 2/11 và bị sát hại; tài liệu bác giải thích tự sát.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ngo_Dinh_Diem
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là cuộc đảo chính quân sự lật đổ chính quyền Ngô Đình Diệm.
+    assessments:
+    - source: src-history-state-gov-044
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+  - id: chronology
+    category: date
+    text: Cuộc đảo chính bắt đầu khoảng 13h45 ngày 1 tháng 11 năm 1963.
+    assessments:
+    - source: src-history-state-gov-044
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+  - id: principal-actions
+    category: actions
+    text: Các lực lượng đảo chính chiếm cơ sở truyền thông, bao vây và tấn công Dinh Độc Lập trong khi yêu
+      cầu Diệm đầu hàng.
+    assessments:
+    - source: src-history-state-gov-044
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 253, điện Sài Gòn 15h ngày 1/11/1963
+  - id: outcome
+    category: outcome
+    text: Chính quyền Diệm sụp đổ; Diệm và Nhu trốn sang Chợ Lớn, bị bắt sáng 2 tháng 11 và bị sát hại
+      khi đang bị giam giữ.
+    assessments:
+    - source: src-history-state-gov-063
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 290, các đoạn về việc Diệm và Nhu rời dinh, bị bắt và bị bắn
+      note: Tài liệu ngày 4/11/1963 bác giải thích tự sát và mô tả thi thể bị bắn; chi tiết trách nhiệm cá nhân không được khẳng định ở đây.
+  status_note: ''
 - slug: vn-su-kien-phat-dan-tai-hue-1963
-  title: Sự kiện Phật Đản tại Huế
+  title: Vụ việc Phật đản tại Huế ngày 8 tháng 5 năm 1963
   era: khang-chien
-  type: political_change
-  historical_status: established
+  type: social_movement
+  historical_status: disputed
   date:
     start:
       year: 1963
       month: 5
+      day: 8
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 5 năm 1963
-  summary: Biến cố Phật giáo 1963, còn được gọi là sự kiện đàn áp Phật giáo 1963, pháp nạn Phật giáo Việt Nam 1963 hay gọi đơn giản là phong trào Phật giáo 1963 là một sự kiện đỉnh điểm trong cao trào đấu tranh đòi quyền tự do và bình đẳng tôn giáo của các tín đồ Phật giáo tại miền Nam Việt Nam vào năm 1963.
+    display: 8 tháng 5 năm 1963
+  summary: Tối ngày 8 tháng 5 năm 1963, đám đông Phật tử tụ họp trước đài phát thanh Huế sau khi chính quyền
+    từ chối cho phát biểu nhân lễ Phật đản. Lực lượng an ninh giải tán đám đông; báo cáo lãnh sự ban đầu ghi
+    8 người thiệt mạng, trong khi các tường thuật sau thường ghi 9 người chết và 14 người bị thương. Trách
+    nhiệm trực tiếp gây ra các vụ nổ và cái chết vẫn là vấn đề tranh luận.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-045
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 112, điện Lãnh sự Huế ngày 9/5/1963
+    note: Tách vụ Huế 8/5 khỏi tên gọi rộng “biến cố Phật giáo”; bảo lưu tranh luận về tác nhân gây thương
+      vong.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-065
+    supports:
+    - summary
+    locator: Document 118, Tuyên ngôn của tăng lữ và Phật tử ngày 10/5/1963
+    note: Xác nhận vụ việc 8/5 dẫn tới các yêu sách tôn giáo và phong trào đấu tranh ngay sau đó.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Buddhist_crisis
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là vụ đối đầu tại đài phát thanh Huế trong lễ Phật đản, mở đầu khủng hoảng Phật giáo 1963.
+    assessments:
+    - source: src-history-state-gov-045
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 112, điện Lãnh sự Huế ngày 9/5/1963
+  - id: chronology
+    category: date
+    text: Vụ việc diễn ra tối ngày 8 tháng 5 năm 1963.
+    assessments:
+    - source: src-history-state-gov-045
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 112, điện Lãnh sự Huế ngày 9/5/1963
+  - id: principal-actions
+    category: actions
+    text: Đám đông Phật tử tụ họp sau khi bị từ chối phát thanh; lực lượng chính quyền giải tán và xảy ra
+      nổ, súng nổ hoặc hoả lực gây thương vong.
+    assessments:
+    - source: src-history-state-gov-045
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 112, điện Lãnh sự Huế ngày 9/5/1963
+  - id: casualty-count
+    category: outcome
+    text: Báo cáo lãnh sự ban đầu ghi 8 người chết và 4 người bị thương trong buổi tối; chú thích FRUS nêu
+      các tường thuật sau thường ghi 9 người chết và 14 người bị thương, đồng thời cảnh báo số liệu chính
+      xác khó xác định.
+    assessments:
+    - source: src-history-state-gov-045
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 112 và footnote 2 về các số liệu thương vong khác nhau
+  - id: outcome
+    category: outcome
+    text: Vụ việc thúc đẩy phong trào đòi bình đẳng tôn giáo trên khắp miền Nam.
+    assessments:
+    - source: src-history-state-gov-065
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 118, Tuyên ngôn ngày 10/5/1963 với các yêu sách sau vụ việc 8/5
+  - id: terminology
+    category: terminology
+    text: Gọi đây là “pháp nạn” hay quy kết trực tiếp một bên gây nổ vượt quá mức chắc chắn của hồ sơ hiện
+      có.
+    assessments:
+    - source: src-history-state-gov-045
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 112, điện Lãnh sự Huế ngày 9/5/1963
+  status_note: Tách vụ Huế 8/5 khỏi tên gọi rộng “biến cố Phật giáo”; bảo lưu tranh luận về tác nhân gây
+    thương vong.
 - slug: vn-quan-giai-phong-chien-thang-trong-tran-ap-bac-lan-dau-t-1963
-  title: Quân Giải Phóng chiến thắng trong Trận Ấp Bắc, lần đầu thành công trong chiến thuật chống
+  title: Trận Ấp Bắc ngày 2 tháng 1 năm 1963
   era: khang-chien
   type: battle
   historical_status: established
   date:
     start:
       year: 1963
-      month: 3
+      month: 1
+      day: 2
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: tháng 3 năm 1963
-  summary: Trận Ấp Bắc là một trận đánh quy mô khá lớn diễn ra vào giai đoạn đầu của chiến tranh Việt Nam với kết quả là chiến thắng lớn đầu tiên của quân vũ trang Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (phía Hoa Kỳ và Việt Nam Cộng hòa gọi là Việt Cộng) trước đội quân chính quy của Quân lực Việt Nam Cộng hòa được cố vấn Mỹ chỉ huy.
+    display: 2 tháng 1 năm 1963
+  summary: Ngày 2 tháng 1 năm 1963, lực lượng vũ trang miền Nam chống lại cuộc càn quét của Quân lực Việt
+    Nam Cộng hòa có cố vấn Hoa Kỳ tại Ấp Bắc, xã Tân Phú. Kết quả chiến trường được phía cách mạng xem là
+    chiến thắng quan trọng trước chiến thuật trực thăng vận và thiết xa vận.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-qdnd-vn-046
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần giới thiệu kỷ niệm 60 năm Chiến thắng Ấp Bắc
+    note: Sửa ngày tháng 3/1963 thành 2/1/1963; cách diễn đạt tách kết quả chiến trường khỏi diễn giải chiến
+      lược.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Battle_of_Ap_Bac
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Trận Ấp Bắc là một trận đánh giữa lực lượng vũ trang miền Nam và Quân lực Việt Nam Cộng hòa có
+      cố vấn Hoa Kỳ.
+    assessments:
+    - source: src-qdnd-vn-046
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần giới thiệu kỷ niệm 60 năm Chiến thắng Ấp Bắc
+  - id: chronology
+    category: date
+    text: Trận đánh diễn ra ngày 2 tháng 1 năm 1963.
+    assessments:
+    - source: src-qdnd-vn-046
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần giới thiệu kỷ niệm 60 năm Chiến thắng Ấp Bắc
+  - id: principal-actions
+    category: actions
+    text: Lực lượng cách mạng bám trụ trận địa và chống lại các đợt càn quét bằng trực thăng, xe thiết giáp
+      và hỏa lực.
+    assessments:
+    - source: src-qdnd-vn-046
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần giới thiệu kỷ niệm 60 năm Chiến thắng Ấp Bắc
+  - id: outcome
+    category: outcome
+    text: Phía cách mạng coi trận đánh là chiến thắng biểu tượng trước chiến thuật “trực thăng vận” và “thiết
+      xa vận”.
+    assessments:
+    - source: src-qdnd-vn-046
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần giới thiệu kỷ niệm 60 năm Chiến thắng Ấp Bắc
+  status_note: ''
 - slug: vn-tran-binh-gia-1964
   title: Trận Bình Giã
   era: khang-chien
@@ -9214,26 +10773,85 @@ events:
   wiki: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Kh%C3%A1nh
   difficulty: 3
 - slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-vinh-bac-bo-cho-phep-t-1964
-  title: Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ
+  title: Quốc hội Hoa Kỳ thông qua Nghị quyết Vịnh Bắc Bộ
   era: khang-chien
-  type: military_campaign
+  type: law
   historical_status: established
   date:
     start:
       year: 1964
       month: 8
+      day: 7
     end: null
-    precision: month
+    precision: day
     certainty: established
     calendar: gregorian
-    display: tháng 8 năm 1964
-  summary: Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ, cho phép tổng thống sử dụng quân đội tại Đông Nam Á mà không cần được Quốc hội tuyên bố chiến tranh.
+    display: 7 tháng 8 năm 1964
+  summary: Ngày 7 tháng 8 năm 1964, Quốc hội Hoa Kỳ thông qua Nghị quyết Vịnh Bắc Bộ. Văn bản cho phép tổng
+    thống thực hiện các biện pháp cần thiết nhằm đẩy lùi tấn công vũ trang và duy trì an ninh ở Đông Nam
+    Á; nghị quyết sau đó trở thành cơ sở pháp lý quan trọng cho leo thang chiến tranh.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-047
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 308, editorial note
+    note: Sửa loại sự kiện từ chiến dịch quân sự thành văn bản pháp luật và nâng mốc thành 7/8/1964.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Nghị quyết Vịnh Bắc Bộ là một nghị quyết chung của Quốc hội Hoa Kỳ, không phải chiến dịch quân
+      sự.
+    assessments:
+    - source: src-history-state-gov-047
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 308, editorial note
+  - id: chronology
+    category: date
+    text: Nghị quyết được Thượng viện và Hạ viện thông qua ngày 7 tháng 8 năm 1964.
+    assessments:
+    - source: src-history-state-gov-047
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 308, editorial note
+  - id: principal-actions
+    category: actions
+    text: Quốc hội ủy quyền cho tổng thống thực hiện các biện pháp cần thiết để đẩy lùi tấn công và ngăn
+      ngừa xâm lược tiếp theo.
+    assessments:
+    - source: src-history-state-gov-047
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 308, editorial note
+  - id: outcome
+    category: outcome
+    text: Nghị quyết trở thành căn cứ pháp lý quan trọng cho việc mở rộng chiến tranh của Hoa Kỳ.
+    assessments:
+    - source: src-history-state-gov-047
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 308, editorial note
+  status_note: ''
 - slug: vn-loi-dung-su-kien-vinh-bac-bo-de-tra-dua-my-thuc-hien-ch-1964
   title: Lợi dụng sự kiện Vịnh Bắc Bộ, để trả đũa Mỹ thực hiện Chiến dịch Mũi Tên Xuyên, bắt đầu
   era: khang-chien
@@ -9256,26 +10874,99 @@ events:
   wiki: https://en.wikipedia.org/wiki/Operation_Pierce_Arrow
   difficulty: 3
 - slug: vn-va-4-thang-8-my-dung-nen-su-kien-vinh-bac-bo-cho-rang-t-1964
-  title: Sự kiện Vịnh Bắc Bộ lần hai (4/8/1964)
+  title: Báo cáo vụ tấn công thứ hai ngày 4 tháng 8 năm 1964
   era: khang-chien
-  type: military_campaign
+  type: battle
   historical_status: disputed
   date:
     start:
       year: 1964
       month: 8
+      day: 4
     end: null
-    precision: month
-    certainty: approximate
+    precision: day
+    certainty: disputed
     calendar: gregorian
-    display: tháng 8 năm 1964
-  summary: Ngày 4 tháng 8 năm 1964, phía Mỹ tuyên bố tàu khu trục USS Maddox bị tàu miền Bắc tấn công — 'sự kiện' Vịnh Bắc Bộ lần hai được dùng để biện minh leo thang; đến nay nhiều sử gia cho rằng sự kiện này không xảy ra.
+    display: 4 tháng 8 năm 1964
+  summary: Tối ngày 4 tháng 8 năm 1964, USS Maddox và USS Turner Joy báo cáo bị tấn công trong Vịnh Bắc
+    Bộ. Báo cáo này được Hoa Kỳ sử dụng để biện minh không kích trả đũa và đề xuất Nghị quyết Vịnh Bắc Bộ,
+    nhưng sau đó bị đặt nghi vấn nghiêm trọng; nó không nên được trình bày như một vụ tấn công đã được xác
+    lập.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-057
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 272, editorial note
+    note: Tách bản ghi này thành “báo cáo” lịch sử thay vì khẳng định vụ tấn công xảy ra; phạm vi chồng
+      lấn với sự kiện tổng hợp được ghi chú rõ.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/August_4
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Bản ghi này biểu diễn báo cáo về vụ tấn công thứ hai, không phải một vụ tấn công đã được xác lập.
+    assessments:
+    - source: src-history-state-gov-057
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 272, editorial note
+  - id: chronology
+    category: date
+    text: Báo cáo được đưa ra trong tối ngày 4 tháng 8 năm 1964.
+    assessments:
+    - source: src-history-state-gov-057
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 272, editorial note
+  - id: principal-actions
+    category: actions
+    text: Các tàu Hoa Kỳ báo cáo tiếp xúc radar, tàu không xác định và khả năng bị tấn công; báo cáo nhanh
+      chóng được chuyển tới Washington.
+    assessments:
+    - source: src-history-state-gov-057
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 272, editorial note
+  - id: outcome
+    category: outcome
+    text: Báo cáo góp phần dẫn đến không kích Pierce Arrow và Nghị quyết Vịnh Bắc Bộ.
+    assessments:
+    - source: src-history-state-gov-057
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 272, editorial note
+  - id: occurrence-cannot-assess
+    category: historical_interpretation
+    text: Vụ tấn công thứ hai thực sự xảy ra như báo cáo ban đầu.
+    assessments:
+    - source: src-archives-gov-012
+      status: cannot_assess
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Episode 4 narrative and key dates
+      note: NARA dùng “alleged second attack” và trích nghi ngờ về radar/sonar; trạng thái không thể khẳng
+        định được giữ nguyên.
+  status_note: Tách bản ghi này thành “báo cáo” lịch sử thay vì khẳng định vụ tấn công xảy ra; phạm vi chồng
+    lấn với sự kiện tổng hợp được ghi chú rõ.
 - slug: vn-ke-hoach-chien-tranh-cuc-bo-cua-my-1965
   title: Kế hoạch Chiến tranh cục bộ của Mỹ
   era: khang-chien
@@ -9348,18 +11039,81 @@ events:
     start:
       year: 1965
       month: 8
-    end: null
-    precision: month
-    certainty: approximate
+      day: 18
+    end:
+      year: 1965
+      month: 8
+      day: 24
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: tháng 8 năm 1965
-  summary: Tháng 8 năm 1965, chiến dịch Starlite bùng nổ — chiến dịch quân sự trên bộ lớn đầu tiên trong chiến lược "tìm và tiêu diệt" của Mỹ tại miền Nam Việt Nam.
+    display: 18 tháng 8 năm 1965 – 24 tháng 8 năm 1965
+  summary: Từ ngày 18 đến 24 tháng 8 năm 1965, lực lượng thủy quân lục chiến Hoa Kỳ tiến hành Chiến dịch
+    Starlite trên bán đảo Vân Tường, nam Chu Lai, nhằm vào Trung đoàn 1 của lực lượng cách mạng. Đây là
+    trận đánh cấp trung đoàn đầu tiên giữa thủy quân lục chiến Hoa Kỳ và lực lượng cách mạng.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-usmcu-edu-048
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: The First Fight, phần mở đầu và chronology 18–24 August 1965
+    note: Nâng mốc tháng thành khoảng 18–24/8/1965; tránh gọi đây đơn giản là toàn bộ chiến lược “tìm và
+      tiêu diệt”.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Operation_Starlite
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Starlite là chiến dịch tác chiến của thủy quân lục chiến Hoa Kỳ trên bán đảo Vân Tường.
+    assessments:
+    - source: src-usmcu-edu-048
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: The First Fight, phần mở đầu và chronology 18–24 August 1965
+  - id: chronology
+    category: date
+    text: Chiến dịch diễn ra từ 18 đến 24 tháng 8 năm 1965.
+    assessments:
+    - source: src-usmcu-edu-048
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: The First Fight, phần mở đầu và chronology 18–24 August 1965
+  - id: principal-actions
+    category: actions
+    text: Các tiểu đoàn thủy quân lục chiến đổ bộ đường biển và đường không nhằm bao vây Trung đoàn 1 của
+      lực lượng cách mạng.
+    assessments:
+    - source: src-usmcu-edu-048
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: The First Fight, phần mở đầu và chronology 18–24 August 1965
+  - id: outcome
+    category: outcome
+    text: Chiến dịch là trận giao chiến cấp trung đoàn đầu tiên của thủy quân lục chiến Hoa Kỳ trong chiến
+      tranh Việt Nam.
+    assessments:
+    - source: src-usmcu-edu-048
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: The First Fight, phần mở đầu và chronology 18–24 August 1965
+  status_note: ''
 - slug: vn-thang-9-bau-cu-quoc-hoi-lap-hien-viet-nam-cong-hoa-1966
   title: Bầu cử Quốc hội Lập hiến Việt Nam Cộng hòa (1966)
   era: khang-chien
@@ -9382,26 +11136,110 @@ events:
   wiki: https://en.wikipedia.org/wiki/Vietnam_War
   difficulty: 3
 - slug: vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966
-  title: Khủng hoảng Phật giáo miền Nam 1966
+  title: Khủng hoảng Phật giáo và Phong trào đấu tranh miền Trung 1966
   era: khang-chien
-  type: political_change
+  type: social_movement
   historical_status: established
   date:
     start:
       year: 1966
+      month: 3
+      day: 10
+    end:
+      year: 1966
       month: 6
-    end: null
-    precision: month
+    precision: range
     certainty: approximate
     calendar: gregorian
-    display: tháng 6 năm 1966
-  summary: Trong năm 1966, cuộc khủng hoảng Phật giáo ở miền Nam Việt Nam leo thang với các cuộc biểu tình của tăng ni và Phật tử đòi tự do tôn giáo, chống chính quyền Ngô Đình Diệm–Nguyễn Văn Thiệu.
+    display: 10 tháng 3 năm 1966 – cuối tháng 6 năm 1966
+  summary: Từ tháng 3 đến tháng 6 năm 1966, việc cách chức tướng Nguyễn Chánh Thi khơi lại khủng hoảng chính
+    trị ở I Corps; các tổ chức Phật giáo, sinh viên và lực lượng đấu tranh biểu tình chống chính quyền Nguyễn
+    Cao Kỳ–Nguyễn Văn Thiệu và đòi chính quyền dân sự. Khủng hoảng chấm dứt dần khi chính quyền khôi phục
+    kiểm soát Đà Nẵng và Huế.
   tags:
   - culture
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-history-state-gov-049
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Document 95, editorial note về hậu quả quyết định 10/3/1966
+    note: Sửa nhân vật sai thời “Ngô Đình Diệm” và biểu diễn khủng hoảng như một quá trình tháng 3–6.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
+  - source: src-history-state-gov-064
+    supports:
+    - date
+    - summary
+    locator: Document 160, phần “Hue back under GVN” ngày 22/6/1966
+    note: Xác nhận Huế được đưa trở lại dưới kiểm soát của chính quyền trong tuần trước 22/6/1966.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Buddhist_crisis
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Khủng hoảng 1966 là phong trào chính trị–tôn giáo chống chính quyền quân sự, không phải tiếp nối
+      chính quyền Diệm đã bị lật đổ.
+    assessments:
+    - source: src-history-state-gov-049
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 95, editorial note về hậu quả quyết định 10/3/1966
+  - id: chronology-start
+    category: date
+    text: Khủng hoảng bùng lên sau quyết định cách chức tướng Thi ngày 10 tháng 3 năm 1966.
+    assessments:
+    - source: src-history-state-gov-049
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 95, editorial note về hậu quả quyết định 10/3/1966
+  - id: chronology-end
+    category: date
+    text: Đến cuối tháng 6 năm 1966, chính quyền đã khôi phục kiểm soát Huế; không có một ngày kết thúc
+      chính xác được chứng minh cho toàn bộ quá trình.
+    assessments:
+    - source: src-history-state-gov-064
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 160, phần “Hue back under GVN” ngày 22/6/1966
+      note: Tài liệu xác nhận Huế đã trở lại dưới kiểm soát chính quyền trong tuần trước 22/6; nó không khẳng định một ngày kết thúc chính xác cho toàn bộ khủng hoảng.
+  - id: principal-actions
+    category: actions
+    text: Phật giáo, sinh viên, quân nhân và dân thường biểu tình, đình công tại Đà Nẵng, Huế và các đô
+      thị khác.
+    assessments:
+    - source: src-history-state-gov-049
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 95, editorial note về hậu quả quyết định 10/3/1966
+  - id: outcome
+    category: outcome
+    text: Chính quyền Kỳ–Thiệu cuối cùng khôi phục kiểm soát các trung tâm miền Trung nhưng khủng hoảng
+      cho thấy chia rẽ chính trị sâu sắc.
+    assessments:
+    - source: src-history-state-gov-064
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Document 160, phần “Hue back under GVN” ngày 22/6/1966
+  status_note: ''
 - slug: vn-24-thang-11-chien-dich-attleboro-tai-phia-tay-bac-dau-t-1966
   title: Chiến dịch Attleboro
   era: khang-chien
@@ -9557,18 +11395,77 @@ events:
   date:
     start:
       year: 1969
+      month: 9
+      day: 2
     end: null
-    precision: year
-    certainty: approximate
+    precision: day
+    certainty: established
     calendar: gregorian
-    display: năm 1969
-  summary: 'Hồ Chí Minh (chữ Nho: 胡志明; 19 tháng 5 năm 1890 – 2 tháng 9 năm 1969), tên khai sinh là Nguyễn Sinh Cung, tên khi đi học là Nguyễn Tất Thành (chữ Nho: 阮生恭), còn được gọi phổ biến tại Việt Nam với tên gọi Bác Hồ hoặc Nguyễn Ái Quốc, là một nhà cách mạng và chính khách người Việt Nam.'
+    display: 2 tháng 9 năm 1969
+  summary: Chủ tịch Hồ Chí Minh qua đời lúc 9 giờ 47 phút ngày 2 tháng 9 năm 1969 tại Nhà 67 trong khuôn
+    viên Phủ Chủ tịch, Hà Nội, sau thời gian bệnh nặng. Cái chết của ông là sự kiện chính trị–xã hội trọng
+    đại trong chiến tranh Việt Nam.
   tags:
   - politics
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-baochinhphu-vn-051
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần về sức khỏe và thời điểm qua đời tại Nhà 67
+    note: Thay tóm tắt tiểu sử bằng tóm tắt sự kiện; nâng mốc năm thành ngày 2/9/1969.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Ho_Chi_Minh
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là cái chết của Chủ tịch Hồ Chí Minh, không phải bài tiểu sử tổng quát.
+    assessments:
+    - source: src-baochinhphu-vn-051
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về sức khỏe và thời điểm qua đời tại Nhà 67
+  - id: chronology
+    category: date
+    text: Hồ Chí Minh qua đời lúc 9 giờ 47 phút ngày 2 tháng 9 năm 1969.
+    assessments:
+    - source: src-baochinhphu-vn-051
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về sức khỏe và thời điểm qua đời tại Nhà 67
+  - id: principal-actions
+    category: actions
+    text: Ông qua đời tại Nhà 67 sau thời gian điều trị bệnh trong khuôn viên Phủ Chủ tịch.
+    assessments:
+    - source: src-baochinhphu-vn-051
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về sức khỏe và thời điểm qua đời tại Nhà 67
+  - id: outcome
+    category: outcome
+    text: Cái chết của Hồ Chí Minh gây xúc động chính trị và xã hội sâu rộng trong bối cảnh chiến tranh
+      đang tiếp diễn.
+    assessments:
+    - source: src-baochinhphu-vn-051
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về sức khỏe và thời điểm qua đời tại Nhà 67
+  status_note: ''
 - slug: vn-chinh-phu-cach-mang-lam-thoi-cong-hoa-mien-nam-viet-nam-1969
   title: Chính phủ Cách mạng Lâm thời Cộng hoà miền Nam Việt Nam ra đời, trong tháng này được 23
   era: khang-chien
@@ -9591,27 +11488,103 @@ events:
   wiki: https://en.wikipedia.org/wiki/Provisional_Revolutionary_Government_of_the_Republic_of_South_Vietnam
   difficulty: 3
 - slug: vn-24-thang-3-chien-dich-lam-son-719-tai-ha-lao-1971
-  title: Chiến dịch Lam Sơn 719 tại Hạ Lào
+  title: Hành quân Lam Sơn 719 và chiến dịch Đường 9–Nam Lào
   era: khang-chien
   type: military_campaign
   historical_status: established
   date:
     start:
       year: 1971
-    end: null
-    precision: year
-    certainty: approximate
+      month: 2
+      day: 8
+    end:
+      year: 1971
+      month: 3
+      day: 23
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: năm 1971
-  summary: Chiến dịch Lam Sơn 719 hay Cuộc Hành quân Hạ Lào (cách gọi của Việt Nam Cộng hòa) hay Chiến dịch đường 9 - Nam Lào (theo cách gọi của Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam) là một chiến dịch trong Chiến tranh Việt Nam, do Quân lực Việt Nam Cộng hòa (QLVNCH) thực hiện với sự yểm trợ của không quân và pháo binh Mỹ.
+    display: 8 tháng 2 năm 1971 – 23 tháng 3 năm 1971
+  summary: Từ ngày 8 tháng 2 đến ngày 23 tháng 3 năm 1971, Quân lực Việt Nam Cộng hòa tiến hành hành quân
+    Lam Sơn 719 vượt biên vào Nam Lào với hỏa lực Hoa Kỳ yểm trợ, nhằm cắt tuyến vận chuyển chiến lược.
+    Lực lượng Quân giải phóng và đồng minh Lào phản công trong chiến dịch Đường 9–Nam Lào; cuộc hành quân
+    kết thúc bằng rút lui lớn.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-007
+  - source: src-qdnd-vn-052
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+    note: Phân biệt tên hành quân của VNCH với tên chiến dịch phản công của phía cách mạng; nâng mốc năm
+      thành 8/2–23/3/1971.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/March_24
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Sự kiện là hành quân xuyên biên giới Lam Sơn 719 cùng chiến dịch phản công Đường 9–Nam Lào.
+    assessments:
+    - source: src-qdnd-vn-052
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+  - id: chronology
+    category: date
+    text: Giai đoạn hành quân chính kéo dài từ 8 tháng 2 đến 23 tháng 3 năm 1971.
+    assessments:
+    - source: src-qdnd-vn-052
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+  - id: principal-actions
+    category: actions
+    text: Quân lực Việt Nam Cộng hòa tiến theo Đường 9 vào Nam Lào, còn lực lượng Quân giải phóng phản công
+      trên các hướng bắc và nam tuyến đường.
+    assessments:
+    - source: src-qdnd-vn-052
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+  - id: outcome
+    category: outcome
+    text: Cuộc hành quân không cắt đứt được tuyến vận chuyển chiến lược và kết thúc bằng rút lui.
+    assessments:
+    - source: src-qdnd-vn-052
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+  - id: terminology
+    category: terminology
+    text: “Lam Sơn 719” là tên hành quân của VNCH; “Đường 9–Nam Lào” là tên chiến dịch phản công của phía
+      Quân giải phóng.
+    assessments:
+    - source: src-qdnd-vn-052
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần tóm tắt chiến dịch và ba đợt tác chiến
+  status_note: Phân biệt tên hành quân của VNCH với tên chiến dịch phản công của phía cách mạng; nâng mốc
+    năm thành 8/2–23/3/1971.
 - slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
-  title: Chiến dịch Điện Biên Phủ trên không
+  title: Chiến dịch Linebacker II trên miền Bắc Việt Nam
   era: khang-chien
   type: military_campaign
   historical_status: established
@@ -9619,18 +11592,109 @@ events:
     start:
       year: 1972
       month: 12
-    end: null
-    precision: month
-    certainty: approximate
+      day: 18
+    end:
+      year: 1972
+      month: 12
+      day: 29
+    precision: range
+    certainty: established
     calendar: gregorian
-    display: tháng 12 năm 1972
-  summary: Chiến dịch Linebacker II hay Chiến dịch Điện Biên Phủ trên không, còn gọi là Trận mưa bom Giáng sinh hay sự kiện Mười hai ngày đêm, là trận không chiến cuối cùng giữa Hoa Kỳ và Việt Nam Dân chủ Cộng hoà, diễn ra từ ngày 18 đến ngày 30 tháng 12 năm 1972 trên bầu trời miền Bắc Việt Nam trong bối cảnh các cuộc hòa đàm Paris hướng đến việc chấm dứt chiến tranh và lập lại hòa bình ở Việt Nam đi đến ngõ cụt.
+    display: 18 tháng 12 năm 1972 – 29 tháng 12 năm 1972
+  summary: Từ ngày 18 đến 29 tháng 12 năm 1972, Hoa Kỳ tiến hành Chiến dịch Linebacker II bằng B-52 và máy
+    bay chiến thuật nhằm vào Hà Nội, Hải Phòng và các khu vực khác của miền Bắc Việt Nam. Trong lịch sử
+    Việt Nam, cuộc phòng không chống lại chiến dịch thường được gọi là “Hà Nội–Điện Biên Phủ trên không”.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-afhistory-af-mil-053
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: 1972 - Operation Linebacker II fact sheet
+    note: Sửa ngày kết thúc thành 29/12; ngày 30/12 là lệnh ngừng ném bom, không phải ngày tác chiến cuối
+      cùng.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/Operation_Linebacker_II
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Linebacker II là chiến dịch không kích chiến lược của Hoa Kỳ trên miền Bắc Việt Nam.
+    assessments:
+    - source: src-afhistory-af-mil-053
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 1972 - Operation Linebacker II fact sheet
+  - id: chronology
+    category: date
+    text: Các hoạt động không kích chính diễn ra từ 18 đến 29 tháng 12 năm 1972.
+    assessments:
+    - source: src-afhistory-af-mil-053
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 1972 - Operation Linebacker II fact sheet
+  - id: principal-actions
+    category: actions
+    text: B-52 tấn công ban đêm còn máy bay chiến thuật Hoa Kỳ và hải quân tấn công các mục tiêu quanh Hà
+      Nội, Hải Phòng.
+    assessments:
+    - source: src-afhistory-af-mil-053
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 1972 - Operation Linebacker II fact sheet
+  - id: outcome
+    category: outcome
+    text: Hoa Kỳ ngừng chiến dịch sau khi phía Việt Nam đồng ý quay lại đàm phán; thương vong và số máy
+      bay bị bắn rơi vẫn khác nhau giữa các nguồn.
+    assessments:
+    - source: src-afhistory-af-mil-053
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 1972 - Operation Linebacker II fact sheet
+  - id: vietnamese-terminology
+    category: terminology
+    text: “Hà Nội–Điện Biên Phủ trên không” là cách gọi Việt Nam về thắng lợi phòng không chống Linebacker
+      II.
+    assessments:
+    - source: src-qdnd-vn-054
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Tựa đề và đoạn mở đầu 18/12–29/12/1972
+  - id: b52-losses
+    category: outcome
+    text: Số B-52 bị bắn rơi khác nhau giữa nguồn Hoa Kỳ và nguồn Việt Nam.
+    assessments:
+    - source: src-afhistory-af-mil-053
+      status: partial
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: 'Fact sheet: 15 B-52s lost'
+    - source: src-qdnd-vn-054
+      status: contradicts
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Đoạn mở đầu về chiến dịch
+      note: Nguồn Việt Nam ghi nhận số B-52 bị bắn rơi cao hơn; bất đồng được bảo lưu.
+  status_note: ''
 - slug: vn-27-thang-6-chien-dich-tri-thien-1972
   title: Chiến dịch Trị Thiên
   era: khang-chien
@@ -9745,18 +11809,80 @@ events:
     start:
       year: 1975
       month: 4
-    end: null
-    precision: month
+      day: 26
+    end:
+      year: 1975
+      month: 4
+      day: 30
+    precision: range
     certainty: established
     calendar: gregorian
-    display: tháng 4 năm 1975
-  summary: Chiến dịch Hồ Chí Minh, tên ban đầu là Chiến dịch Giải phóng Sài Gòn – Gia Định, là chiến dịch cuối cùng của Quân Giải phóng miền Nam Việt Nam trong Cuộc Tổng tấn công và nổi dậy mùa Xuân năm 1975 và Chiến tranh Việt Nam.
+    display: 26 tháng 4 năm 1975 – 30 tháng 4 năm 1975
+  summary: Từ 17 giờ ngày 26 đến trưa ngày 30 tháng 4 năm 1975, lực lượng Quân Giải phóng tiến hành Chiến
+    dịch Hồ Chí Minh nhằm giải phóng Sài Gòn–Gia Định. Chiến dịch kết thúc khi quân ta kiểm soát các mục
+    tiêu trung tâm và chính quyền Dương Văn Minh đầu hàng.
   tags:
   - war
   citations:
   - source: src-vi-wikipedia-org-004
+  - source: src-qdnd-vn-055
+    supports:
+    - date
+    - title
+    - summary
+    - type
+    - historical_status
+    locator: Phần về 17 giờ ngày 26/4 và 11h30 ngày 30/4/1975
+    note: Nâng mốc tháng thành khoảng chiến dịch 26–30/4/1975.
+    claim_status: supports
+    reviewer: devin-cli
+    verified_at: '2026-12-24'
   wiki: https://en.wikipedia.org/wiki/History_of_Vietnam
   difficulty: 3
+  claims:
+  - id: event-identity
+    category: event_identity
+    text: Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng của Tổng tiến công mùa Xuân 1975 nhằm vào Sài Gòn–Gia
+      Định.
+    assessments:
+    - source: src-qdnd-vn-055
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về 17 giờ ngày 26/4 và 11h30 ngày 30/4/1975
+  - id: chronology
+    category: date
+    text: Chiến dịch diễn ra từ 17 giờ ngày 26 đến 11 giờ 30 phút ngày 30 tháng 4 năm 1975.
+    assessments:
+    - source: src-qdnd-vn-055
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về 17 giờ ngày 26/4 và 11h30 ngày 30/4/1975
+  - id: principal-actions
+    category: actions
+    text: Các cánh quân tiến công trên năm hướng, đánh chiếm các mục tiêu trung tâm gồm Tân Sơn Nhất, Bộ
+      Tổng tham mưu và Dinh Độc Lập.
+    assessments:
+    - source: src-qdnd-vn-055
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về 17 giờ ngày 26/4 và 11h30 ngày 30/4/1975
+  - id: outcome
+    category: outcome
+    text: Chính quyền Việt Nam Cộng hòa đầu hàng và chiến dịch kết thúc chiến tranh ở miền Nam.
+    assessments:
+    - source: src-qdnd-vn-055
+      status: supports
+      reviewer: devin-cli
+      reviewer_type: automated
+      assessed_at: '2026-12-24'
+      locator: Phần về 17 giờ ngày 26/4 và 11h30 ngày 30/4/1975
+  status_note: ''
 - slug: vn-qlvnch-bo-quang-duc-1975
   title: QLVNCH bỏ Quảng Đức
   era: thong-nhat-doi-moi

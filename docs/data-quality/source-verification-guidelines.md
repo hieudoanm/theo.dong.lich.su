@@ -1,10 +1,11 @@
 # Source Verification Guidelines
 
-How sources and citations are assessed across the Phase 3–5 review
+How sources and citations are assessed across the Phase 3–6 review
 work. These are guidelines for human and agent reviewers; they are not
 mechanically enforced beyond structural validation. Phase 4 defined the
-implemented model and Phase 5 began applying it to claim-level evidence —
-see `phase-4-design.md` and `phase-5-design.md` for the full design.
+implemented model, Phase 5 began applying it to claim-level evidence, and
+Phase 6 added structured factual claims — see `phase-4-design.md`,
+`phase-5-design.md`, and `phase-6-design.md` for the full design.
 
 ## 1. Source hierarchy
 
@@ -62,12 +63,16 @@ Assess one source and one claim at a time:
 3. **Open the content** and locate the relevant passage or record. Only then
    use `content_accessed`.
 4. **Assess claims individually** for the event date, title, summary,
-   context, type, and historical status.
+   context, type, and historical status. For newly researched events, prefer
+   structured factual claims when a summary contains several independently
+   assessable statements.
 5. **Record the outcome** on the citation with `claim_status`, a real
    `verified_at`, and a reviewer identity that accurately describes the
-   review operation.
+   review operation. For structured claims, record the exact source locator,
+   outcome, reviewer type, and assessment date on each assessment.
 6. **Preserve disagreements** and unresolved gaps instead of forcing a false
-   consensus.
+   consensus. Contradictory sources may remain attached to the same factual
+   claim.
 
 Research/network access is separate from deterministic validation. Tests and
 ordinary builds must not depend on external websites being reachable.
@@ -139,7 +144,53 @@ Rules:
   because one citation was assessed; states reflect the source check
   itself.
 
-## 6. Date verification rules
+## 6. Structured factual claims (Phase 6)
+
+Broad citation dimensions are retained for compatibility, but new research
+should use structured claims when precision matters. A structured claim is one
+factual statement that can be assessed independently:
+
+- `event_identity` — what the event is;
+- `date` — when it occurred or its justified range;
+- `location` — where it occurred;
+- `participants` — actors, institutions, forces, or groups;
+- `actions` — what the participants did;
+- `outcome` — immediate outcome;
+- `historical_interpretation` — contested meaning or causation;
+- `terminology` — what different parties or historiographies call it.
+
+Each assessment must name the exact source, outcome (`supports`, `partial`,
+`contradicts`, `cannot_assess`), reviewer, reviewer type (`automated` or
+`human`), assessment date, and locator where known. Do not fabricate locators.
+A source used in a structured assessment must be `content_accessed`.
+
+Conservative interpretation rules:
+
+- partial support is not positive support;
+- contradiction is not hidden by a favourable citation;
+- `cannot_assess` is a documented assessment outcome, not a failure to fill a
+  field;
+- multiple sources may assess the same claim;
+- overlapping events may share sources but must retain distinct claim texts.
+
+Temporal fit matters:
+
+- a contemporary report may support what had happened up to its publication
+  date, but cannot by itself support a later outcome;
+- a source written before an event ends may support the opening chronology
+  while requiring a later source for the terminal chronology;
+- an outcome claim should use evidence contemporary with or after that
+  outcome, not merely evidence contemporary with the event's beginning;
+- retrospective official histories can support outcomes, but their institutional
+  perspective must be recorded rather than treated as neutral by default;
+- if exact endpoint evidence differs by only a few days or is absent, prefer
+  lower precision over false day-level certainty.
+
+Automated research identities such as `devin-cli` are automated provenance,
+not human historians. A `human` reviewer type requires an actual human
+reviewer and must never be inferred.
+
+## 7. Date verification rules
 
 For each event under date review:
 

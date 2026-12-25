@@ -77,9 +77,11 @@ REVIEW_FIELDS = {
     "assessments",
     "notes",
     "questions",
+    "research_batch",
 }
 ASSESSMENT_FIELDS = set(ASSESSMENT_VOCABULARY)
 REVIEW_BATCHES = {1, 2, 3, 4}
+RESEARCH_BATCHES = {1, 2}
 REVIEW_DOCUMENT_FIELDS = {"schema_version", "reviews"}
 
 DEFAULT_REVIEWS_PATH = (
@@ -155,6 +157,12 @@ def validate_reviews(
         batch = record.get("batch")
         if batch is not None and batch not in REVIEW_BATCHES:
             errors.append(f"{label}: batch must be one of {sorted(REVIEW_BATCHES)}")
+
+        research_batch = record.get("research_batch")
+        if research_batch is not None and research_batch not in RESEARCH_BATCHES:
+            errors.append(
+                f"{label}: research_batch must be one of {sorted(RESEARCH_BATCHES)}"
+            )
 
         assessments = record.get("assessments")
         if assessments is not None:

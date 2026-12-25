@@ -98,3 +98,17 @@ def test_committed_review_records_are_valid():
     assert validate_reviews(document, _slugs(document)) == []
     events_path = Path(__file__).resolve().parents[1] / "events/vietnam.yaml"
     assert len(document["reviews"]) == len(yaml.safe_load(events_path.read_text())["events"])
+
+
+def test_research_batch_must_use_controlled_vocabulary():
+    document = _document()
+    document["reviews"][0]["research_batch"] = 99
+    errors = validate_reviews(document, _slugs(document))
+    assert any("research_batch must be one of" in error for error in errors)
+
+
+def test_valid_research_batch_accepted():
+    document = _document()
+    document["reviews"][0]["research_batch"] = 2
+    errors = validate_reviews(document, _slugs(document))
+    assert not any("research_batch" in error for error in errors)

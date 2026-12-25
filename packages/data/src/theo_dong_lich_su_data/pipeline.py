@@ -56,7 +56,7 @@ V3_EVENT_REQUIRED = {
     "wiki",
     "difficulty",
 }
-V3_EVENT_OPTIONAL = {"status_note", "context", "citations"}
+V3_EVENT_OPTIONAL = {"status_note", "context", "citations", "claims"}
 V3_DATE_FIELDS = {"start", "end", "precision", "certainty", "calendar", "display"}
 V3_DATE_POINT_FIELDS = {"year", "month", "day"}
 V3_PRECISIONS = {"day", "month", "year", "decade", "century", "range", "unknown"}
@@ -127,6 +127,33 @@ V3_CITATION_FIELDS = {
     "reviewer",
     "verified_at",
 }
+
+# Structured claim-level evidence (Phase 6). A claim is an independently
+# assessable factual statement about the event; a citation remains a link from
+# the event to a source. Multiple assessments may support or contradict the
+# same claim without hiding the disagreement.
+V3_CLAIM_CATEGORIES = {
+    "event_identity",
+    "date",
+    "location",
+    "participants",
+    "actions",
+    "outcome",
+    "historical_interpretation",
+    "terminology",
+}
+V3_CLAIM_FIELDS = {"id", "category", "text", "assessments"}
+V3_CLAIM_ASSESSMENT_FIELDS = {
+    "source",
+    "locator",
+    "status",
+    "reviewer",
+    "reviewer_type",
+    "assessed_at",
+    "note",
+}
+V3_CLAIM_ASSESSMENT_STATUSES = {"supports", "partial", "contradicts", "cannot_assess"}
+V3_REVIEWER_TYPES = {"automated", "human"}
 V3_CONTEXT_FIELDS = {"background", "outcome", "significance"}
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -533,6 +560,106 @@ def _validate_v3_sources(sources: Any) -> tuple[list[str], set[str]]:
     return errors, source_ids
 
 
+def _validate_iso_datetime_date(
+    value: Any, label: str, errors: list[str]
+) -> bool:
+    """Validate YYYY-MM-DD as a real calendar date."""
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        errors.append(f"{label} must be an ISO date (YYYY-MM-DD)")
+        return False
+    try:
+        iso_date.fromisoformat(value)
+    except ValueError:
+        errors.append(f"{label} is not a valid calendar date")
+        return False
+    return True
+
+
+def _validate_v3_claims(
+    event: dict[str, Any],
+    label: str,
+    source_ids: set[str],
+    source_registry: dict[str, dict[str, Any]],
+    errors: list[str],
+) -> None:
+    claims = event.get("claims")
+    if claims is None:
+        return
+    if not isinstance(claims, list):
+        errors.append(f"{label}: claims must be a list")
+        return
+    seen_claim_ids: set[str] = set()
+    for claim_index, claim in enumerate(claims, start=1):
+        claim_label = f"{label}.claims[{claim_index}]"
+        if not isinstance(claim, dict):
+            errors.append(f"{claim_label}: claim must be a mapping")
+            continue
+        missing = {"id", "category", "text"} - set(claim)
+        extra = set(claim) - V3_CLAIM_FIELDS
+        if missing:
+            errors.append(f"{claim_label}: missing fields {sorted(missing)}")
+        if extra:
+            errors.append(f"{claim_label}: unknown fields {sorted(extra)}")
+        claim_id = claim.get("id")
+        if not isinstance(claim_id, str) or not SLUG_PATTERN.fullmatch(claim_id):
+            errors.append(f"{claim_label}: id must be lowercase kebab-case")
+        elif claim_id in seen_claim_ids:
+            errors.append(f"{claim_label}: duplicate claim id {claim_id!r}")
+        else:
+            seen_claim_ids.add(claim_id)
+            claim_label = f"{label}.claim {claim_id!r}"
+        if claim.get("category") not in V3_CLAIM_CATEGORIES:
+            errors.append(f"{claim_label}: unsupported category {claim.get('category')!r}")
+        if not isinstance(claim.get("text"), str) or not claim["text"].strip():
+            errors.append(f"{claim_label}: text must be a non-empty string")
+
+        assessments = claim.get("assessments")
+        if assessments is None:
+            continue
+        if not isinstance(assessments, list):
+            errors.append(f"{claim_label}: assessments must be a list")
+            continue
+        for assessment_index, assessment in enumerate(assessments, start=1):
+            a_label = f"{claim_label}.assessments[{assessment_index}]"
+            if not isinstance(assessment, dict):
+                errors.append(f"{a_label}: assessment must be a mapping")
+                continue
+            missing_a = {"source", "status", "reviewer", "reviewer_type", "assessed_at"} - set(assessment)
+            extra_a = set(assessment) - V3_CLAIM_ASSESSMENT_FIELDS
+            if missing_a:
+                errors.append(f"{a_label}: missing fields {sorted(missing_a)}")
+            if extra_a:
+                errors.append(f"{a_label}: unknown fields {sorted(extra_a)}")
+            source = assessment.get("source")
+            if source not in source_ids:
+                errors.append(f"{a_label}: references unknown source {source!r}")
+            else:
+                source_record = source_registry.get(source) or {}
+                if source_record.get("verification", "pending") != "content_accessed":
+                    errors.append(
+                        f"{a_label}: requires source verification 'content_accessed'"
+                    )
+            status = assessment.get("status")
+            if status not in V3_CLAIM_ASSESSMENT_STATUSES:
+                errors.append(f"{a_label}: unsupported status {status!r}")
+            reviewer_type = assessment.get("reviewer_type")
+            if reviewer_type not in V3_REVIEWER_TYPES:
+                errors.append(f"{a_label}: unsupported reviewer_type {reviewer_type!r}")
+            reviewer = assessment.get("reviewer")
+            if not isinstance(reviewer, str) or not reviewer.strip():
+                errors.append(f"{a_label}: reviewer must be a non-empty string")
+            elif reviewer != reviewer.strip():
+                errors.append(f"{a_label}: reviewer must not have surrounding whitespace")
+            elif reviewer_type == "human" and re.search(r"devin|automated|bot", reviewer, re.I):
+                errors.append(f"{a_label}: automated-looking reviewer cannot be marked human")
+            for field in ("locator", "note"):
+                if field in assessment and not isinstance(assessment[field], str):
+                    errors.append(f"{a_label}: {field} must be a string")
+            _validate_iso_datetime_date(
+                assessment.get("assessed_at"), f"{a_label}: assessed_at", errors
+            )
+
+
 def _validate_v3_events(
     events: list[Any],
     era_slugs: set[str],
@@ -681,6 +808,10 @@ def _validate_v3_events(
                             errors.append(
                                 f"{label}: citation claim_status {claim_status!r} requires source verification 'content_accessed'"
                             )
+
+        _validate_v3_claims(
+            event, label, source_ids, source_registry or {}, errors
+        )
 
     return errors
 
@@ -899,6 +1030,12 @@ def _content_warnings(
             for citation in event.get("citations") or []:
                 if isinstance(citation, dict) and isinstance(citation.get("source"), str):
                     cited_ids.add(citation["source"])
+            for claim in event.get("claims") or []:
+                if not isinstance(claim, dict):
+                    continue
+                for assessment in claim.get("assessments") or []:
+                    if isinstance(assessment, dict) and isinstance(assessment.get("source"), str):
+                        cited_ids.add(assessment["source"])
         urls_seen: dict[str, str] = {}
         for source in sources_registry:
             if not isinstance(source, dict):
@@ -962,10 +1099,18 @@ def _legacy_fields(event: dict[str, Any], registry_by_id: dict[str, dict[str, An
     if ordering_month is not None:
         fields["month"] = ordering_month
     urls: list[str] = []
+    evidence_sources: list[str] = []
     for citation in event.get("citations") or []:
-        if not isinstance(citation, dict):
+        if isinstance(citation, dict) and isinstance(citation.get("source"), str):
+            evidence_sources.append(citation["source"])
+    for claim in event.get("claims") or []:
+        if not isinstance(claim, dict):
             continue
-        source = registry_by_id.get(citation.get("source"))
+        for assessment in claim.get("assessments") or []:
+            if isinstance(assessment, dict) and isinstance(assessment.get("source"), str):
+                evidence_sources.append(assessment["source"])
+    for source_id in evidence_sources:
+        source = registry_by_id.get(source_id)
         url = source.get("url") if isinstance(source, dict) else None
         if isinstance(url, str) and url not in urls:
             urls.append(url)

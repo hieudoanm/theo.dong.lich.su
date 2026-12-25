@@ -96,3 +96,104 @@ def test_context_is_required_in_evidence_coverage_when_present():
     citation["supports"].append("context")
     report = evidence_report([event], [SOURCE])
     assert report["events_important_claims_assessed"] == ["vn-test-event"]
+
+
+def _structured_claim(**overrides):
+    claim = {
+        "id": "date-of-event",
+        "category": "date",
+        "text": "Sự kiện xảy ra trong năm 1900.",
+        "assessments": [
+            {
+                "source": "src-test-001",
+                "locator": "phần đầu",
+                "status": "supports",
+                "reviewer": "automated-test",
+                "reviewer_type": "automated",
+                "assessed_at": "2026-12-24",
+                "note": "Nguồn thử nghiệm xác nhận niên đại.",
+            }
+        ],
+    }
+    claim.update(overrides)
+    return claim
+
+
+def test_valid_structured_claim_evidence():
+    event = _event(claims=[_structured_claim()])
+    result = validate_bundle(_bundle([event, _event(slug="vn-b")]))
+    assert result.errors == []
+
+
+def test_structured_claim_requires_real_calendar_assessment_date():
+    claim = _structured_claim()
+    claim["assessments"][0]["assessed_at"] = "2026-02-31"
+    event = _event(claims=[claim])
+    result = validate_bundle(_bundle([event, _event(slug="vn-b")]))
+    assert any("assessed_at is not a valid calendar date" in e for e in result.errors)
+
+
+def test_structured_claim_assessment_requires_content_accessed_source():
+    pending_source = {**SOURCE, "verification": "metadata_verified"}
+    event = _event(claims=[_structured_claim()])
+    result = validate_bundle(
+        _bundle([event, _event(slug="vn-b")], sources=[pending_source])
+    )
+    assert any("requires source verification 'content_accessed'" in e for e in result.errors)
+
+
+def test_structured_claim_human_provenance_rejects_automated_identity():
+    claim = _structured_claim()
+    claim["assessments"][0].update(
+        {"reviewer": "devin-research", "reviewer_type": "human"}
+    )
+    event = _event(claims=[claim])
+    result = validate_bundle(_bundle([event, _event(slug="vn-b")]))
+    assert any("cannot be marked human" in e for e in result.errors)
+
+
+def test_structured_claim_report_distinguishes_conflicting_and_missing_locator():
+    source_two = {**SOURCE, "id": "src-test-002", "url": "https://example.com/other"}
+    claim = _structured_claim()
+    assessment = dict(claim["assessments"][0])
+    assessment["source"] = "src-test-002"
+    assessment["status"] = "contradicts"
+    del assessment["locator"]
+    claim["assessments"].append(assessment)
+    event = _event(claims=[claim])
+    report = evidence_report([event], [SOURCE, source_two])
+    assert report["structured_claims_conflicting"] == 1
+    assert report["structured_claims_unresolved"] == 1
+    assert report["structured_claim_assessments_supported"] == 1
+    assert report["structured_claim_assessments_contradicted"] == 1
+    assert report["structured_claim_assessments_missing_locator"] == 1
+    assert report["events_unresolved_structured_claims"]["vn-test-event"] == [
+        "date-of-event: conflicting"
+    ]
+
+
+def test_structured_claim_report_counts_partial_as_not_positively_supported():
+    claim = _structured_claim()
+    claim["assessments"][0]["status"] = "partial"
+    event = _event(claims=[claim])
+    report = evidence_report([event], [SOURCE])
+    assert report["structured_claims_supported"] == 0
+    assert report["structured_claims_partially_supported"] == 1
+    assert report["structured_claims_unresolved"] == 1
+    assert report["structured_claim_assessments_automated"] == 1
+    assert report["structured_claim_assessments_human"] == 0
+
+
+def test_multiple_structured_claims_can_use_different_sources():
+    source_two = {**SOURCE, "id": "src-test-002", "url": "https://example.com/other"}
+    first = _structured_claim()
+    second = _structured_claim(id="event-outcome", category="outcome")
+    second["assessments"][0]["source"] = "src-test-002"
+    event = _event(claims=[first, second])
+    result = validate_bundle(
+        _bundle([event, _event(slug="vn-b")], sources=[SOURCE, source_two])
+    )
+    assert result.errors == []
+    report = evidence_report([event], [SOURCE, source_two])
+    assert report["structured_claims_supported"] == 2
+    assert report["structured_claim_assessments_supported"] == 2

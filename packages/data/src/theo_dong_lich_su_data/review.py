@@ -229,19 +229,152 @@ def _claim_assessment_counts(events: list[dict[str, Any]]) -> Counter:
     return counts
 
 
+def _structured_claim_rollup(claim: dict[str, Any]) -> str:
+    """Roll up independent assessments for one structured claim.
+
+    A claim is conservative: partial support or contradiction is never hidden
+    by a positive assessment from another source. ``cannot_assess`` documents
+    an attempted assessment, so it counts as coverage but remains unresolved.
+    """
+    assessments = claim.get("assessments") or []
+    if not assessments:
+        return "unassessed"
+    statuses = {
+        assessment.get("status")
+        for assessment in assessments
+        if isinstance(assessment, dict)
+    }
+    if "supports" in statuses and "contradicts" in statuses:
+        return "conflicting"
+    if "contradicts" in statuses:
+        return "contradicted"
+    if "partial" in statuses:
+        return "partially_supported"
+    if "supports" in statuses:
+        return "supported"
+    return "cannot_assess"
+
+
+def _structured_claim_metrics(
+    events: list[dict[str, Any]],
+) -> dict[str, Any]:
+    claims_total = 0
+    assessments_total = 0
+    events_with_claims: list[str] = []
+    events_all_claims_assessed: list[str] = []
+    unresolved_claims: dict[str, list[str]] = {}
+    claim_rollups: Counter = Counter()
+    assessments_by_status: Counter = Counter()
+    assessments_by_reviewer_type: Counter = Counter()
+    assessments_missing_locator = 0
+    category_rollups: dict[str, Counter] = {}
+
+    for event in events:
+        slug = str(event.get("slug", "?"))
+        claims = event.get("claims") or []
+        if not claims:
+            continue
+        events_with_claims.append(slug)
+        event_unresolved: list[str] = []
+        all_covered = True
+        for claim in claims:
+            if not isinstance(claim, dict):
+                continue
+            claims_total += 1
+            claim_id = str(claim.get("id", "?"))
+            assessments = [
+                assessment
+                for assessment in (claim.get("assessments") or [])
+                if isinstance(assessment, dict)
+            ]
+            if not assessments:
+                all_covered = False
+            assessments_total += len(assessments)
+            for assessment in assessments:
+                assessments_by_status[assessment.get("status") or "unset"] += 1
+                assessments_by_reviewer_type[assessment.get("reviewer_type") or "unset"] += 1
+                if not assessment.get("locator"):
+                    assessments_missing_locator += 1
+            rollup = _structured_claim_rollup(claim)
+            claim_rollups[rollup] += 1
+            category = str(claim.get("category", "uncategorised"))
+            category_rollups.setdefault(category, Counter())[rollup] += 1
+            if rollup != "supported":
+                event_unresolved.append(f"{claim_id}: {rollup}")
+        if all_covered:
+            events_all_claims_assessed.append(slug)
+        if event_unresolved:
+            unresolved_claims[slug] = event_unresolved
+
+    return {
+        "events_with_structured_claims": sorted(events_with_claims),
+        "events_with_structured_claims_count": len(events_with_claims),
+        "structured_claims_total": claims_total,
+        "structured_claim_assessments_total": assessments_total,
+        "structured_claims_assessed": sum(
+            count
+            for status, count in claim_rollups.items()
+            if status != "unassessed"
+        ),
+        "structured_claims_supported": claim_rollups.get("supported", 0),
+        "structured_claims_partially_supported": claim_rollups.get(
+            "partially_supported", 0
+        ),
+        "structured_claims_contradicted": claim_rollups.get("contradicted", 0),
+        "structured_claims_conflicting": claim_rollups.get("conflicting", 0),
+        "structured_claims_cannot_assess": claim_rollups.get("cannot_assess", 0),
+        "structured_claims_unassessed": claim_rollups.get("unassessed", 0),
+        # Conservative unresolved definition: anything not cleanly supported.
+        "structured_claims_unresolved": claims_total
+        - claim_rollups.get("supported", 0),
+        "structured_claim_assessments_supported": assessments_by_status.get(
+            "supports", 0
+        ),
+        "structured_claim_assessments_partial": assessments_by_status.get(
+            "partial", 0
+        ),
+        "structured_claim_assessments_contradicted": assessments_by_status.get(
+            "contradicts", 0
+        ),
+        "structured_claim_assessments_cannot_assess": assessments_by_status.get(
+            "cannot_assess", 0
+        ),
+        "structured_claim_assessments_human": assessments_by_reviewer_type.get(
+            "human", 0
+        ),
+        "structured_claim_assessments_automated": assessments_by_reviewer_type.get(
+            "automated", 0
+        ),
+        "structured_claim_assessments_missing_locator": assessments_missing_locator,
+        "events_all_structured_claims_assessed": sorted(events_all_claims_assessed),
+        "events_all_structured_claims_assessed_count": len(
+            events_all_claims_assessed
+        ),
+        "events_unresolved_structured_claims": dict(sorted(unresolved_claims.items())),
+        "events_unresolved_structured_claims_count": len(unresolved_claims),
+        "structured_claim_rollup_by_category": {
+            category: dict(counter)
+            for category, counter in sorted(category_rollups.items())
+        },
+    }
+
+
 def evidence_report(
     events: list[dict[str, Any]],
     sources: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
-    """Claim-level evidence metrics for Phase 5.
+    """Research-coverage and evidentiary-confidence metrics.
 
-    ``important_claims_assessed`` means every core claim has at least one
-    assessed citation outcome (support, partial support, contradiction, or a
-    documented inability to assess). It is an evidence-coverage metric, not a
-    statement that every claim is true or fully reviewed.
+    The legacy citation metrics below preserve the broad Phase 5 citation
+    model. Structured-claim metrics are the primary Phase 6 evidence trail:
+    they distinguish coverage (an assessment exists) from confidence (the
+    claim is cleanly supported). ``events_important_claims_assessed`` is an
+    evidence-coverage metric, not proof of historical truth or full review.
     """
     citations_total = 0
     citations_assessed = 0
+    events_with_citations: list[str] = []
+    events_with_assessed_citations: list[str] = []
     unresolved: dict[str, list[str]] = {}
     fully_covered: list[str] = []
     outcomes_by_claim: dict[str, Counter] = {
@@ -254,18 +387,26 @@ def evidence_report(
         if event.get("context"):
             required.append("context")
         assessed_claims: set[str] = set()
+        has_citation = False
+        has_assessed_citation = False
         for citation in event.get("citations") or []:
             if not isinstance(citation, dict):
                 continue
+            has_citation = True
             citations_total += 1
             status = citation.get("claim_status") or "unset"
             if status in ASSESSED_CLAIM_STATUSES:
+                has_assessed_citation = True
                 citations_assessed += 1
             for claim in _citation_claim_scope(citation):
                 if claim in outcomes_by_claim:
                     outcomes_by_claim[claim][status] += 1
                 if status in ASSESSED_CLAIM_STATUSES:
                     assessed_claims.add(claim)
+        if has_citation:
+            events_with_citations.append(slug)
+        if has_assessed_citation:
+            events_with_assessed_citations.append(slug)
         missing = [claim for claim in required if claim not in assessed_claims]
         if missing:
             unresolved[slug] = missing
@@ -278,13 +419,27 @@ def evidence_report(
         if isinstance(source, dict)
     )
     claim_counts = _claim_assessment_counts(events)
-    return {
+    report = {
         "sources_discovered": source_counts.get("discovered", 0),
         "sources_metadata_verified": source_counts.get("metadata_verified", 0),
         "sources_content_accessed": source_counts.get("content_accessed", 0),
         "sources_unverifiable": source_counts.get("unverifiable", 0),
         "citations_total": citations_total,
         "citations_assessed": citations_assessed,
+        "events_with_evidence_records": sorted(events_with_citations),
+        "events_with_evidence_records_count": len(events_with_citations),
+        "events_with_assessed_citations": sorted(events_with_assessed_citations),
+        "events_with_assessed_citations_count": len(events_with_assessed_citations),
+        # Legacy broad-citation outcomes. These count claim/category instances
+        # and must not be compared directly with structured factual claims.
+        "legacy_claim_instances_referenced": claim_counts.get("referenced", 0),
+        "legacy_claim_instances_accessed": claim_counts.get("accessed", 0),
+        "legacy_claim_instances_supported": claim_counts.get("supports", 0),
+        "legacy_claim_instances_partial": claim_counts.get("partial", 0),
+        "legacy_claim_instances_contradicted": claim_counts.get("contradicts", 0),
+        "legacy_claim_instances_cannot_assess": claim_counts.get("cannot_assess", 0),
+        "legacy_claim_instances_unset": claim_counts.get("unset", 0),
+        # Backward-compatible aliases retained for existing consumers.
         "claims_referenced": claim_counts.get("referenced", 0),
         "claims_accessed": claim_counts.get("accessed", 0),
         "claims_supported": claim_counts.get("supports", 0),
@@ -300,12 +455,15 @@ def evidence_report(
         "events_unresolved_evidence_gaps": dict(sorted(unresolved.items())),
         "events_unresolved_evidence_gaps_count": len(unresolved),
     }
+    report.update(_structured_claim_metrics(events))
+    return report
 
 
 def review_report(
     events: list[dict[str, Any]],
     rows: list[dict[str, str]],
     sources: list[dict[str, Any]] | None = None,
+    records: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     report: dict[str, Any] = {
         "total_events": len(events),
@@ -332,11 +490,34 @@ def review_report(
             for citation in event.get("citations") or []:
                 if isinstance(citation, dict) and isinstance(citation.get("source"), str):
                     cited.add(citation["source"])
+            for claim in event.get("claims") or []:
+                if not isinstance(claim, dict):
+                    continue
+                for assessment in claim.get("assessments") or []:
+                    if isinstance(assessment, dict) and isinstance(assessment.get("source"), str):
+                        cited.add(assessment["source"])
         report["uncited_sources"] = sorted(
             s.get("id", "?") for s in sources if s.get("id") not in cited
         )
 
     report["evidence"] = evidence_report(events, sources)
+
+    if records is not None:
+        events_by_slug = {event.get("slug"): event for event in events}
+        research_batches: dict[str, Any] = {}
+        grouped: dict[int, list[str]] = {}
+        for slug, record in records.items():
+            research_batch = record.get("research_batch")
+            if isinstance(research_batch, int) and slug in events_by_slug:
+                grouped.setdefault(research_batch, []).append(slug)
+        for batch, slugs in sorted(grouped.items()):
+            batch_events = [events_by_slug[slug] for slug in sorted(slugs)]
+            research_batches[str(batch)] = {
+                "events": sorted(slugs),
+                "events_count": len(slugs),
+                "evidence": evidence_report(batch_events, sources),
+            }
+        report["research_batches"] = research_batches
 
     # Remaining work, grouped by problem type.
     remaining: dict[str, list[str]] = {}

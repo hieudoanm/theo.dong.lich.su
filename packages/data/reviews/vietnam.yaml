@@ -821,13 +821,21 @@ reviews:
   notes: "phase-5 batch 1: cessation-of-hostilities agreement dated 20 July; final declaration remains a separate 21 July instrument"
   questions: []
 - slug: vn-hanoi-liberated-1954
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-vietnam-war-1955
   status: date_reviewed
   reviewer: devin-cli
@@ -868,20 +876,22 @@ reviews:
   notes: "phase-5 batch 1: type corrected from battle to political_change and exact founding date established"
   questions: []
 - slug: vn-agent-orange-1961
-  status: partially_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    identity: questionable
-    date: consistent
+    identity: confirmed
+    date: corrected
     content: rewritten
     type: confirmed
-    sources: gaps_documented
+    sources: claim_assessed
     historical_status: consistent
-  notes: "phase-5 batch 1: FRUS confirms December 1961 authorization/preparation for defoliant operations but not that this was the first use of Agent Orange specifically"
+  notes: 'phase-6 correction: event retitled to defoliant-operation preparation; original “first Agent Orange
+    use” claim is rejected as unsupported by the assessed evidence'
   questions:
-  - "When was Agent Orange itself first sprayed in Vietnam, and should this event instead be retitled to the broader herbicide/Ranch Hand program?"
+  - When was Agent Orange itself first sprayed, and under which operation or mission?
+  research_batch: 1
 - slug: vn-gulf-of-tonkin-1964
   status: disputed
   reviewer: devin-cli
@@ -891,11 +901,15 @@ reviews:
     identity: confirmed
     date: disputed_documented
     content: rewritten
-    type: ambiguous
+    type: corrected
     sources: claim_assessed
-    historical_status: corrected
-  notes: "phase-5 batch 1: documented disagreement over the alleged 4 August second attack is preserved; type vocabulary lacks a precise military-incident category"
-  questions: []
+    historical_status: consistent
+  notes: 'phase-6 correction: documented 2 August engagement separated from disputed reported attack on
+    4 August'
+  questions:
+  - What exact radar, sonar, intercept, and post-action evidence can resolve whether any hostile craft attacked
+    on 4 August?
+  research_batch: 1
 - slug: vn-rolling-thunder-1965
   status: fully_reviewed
   reviewer: devin-cli
@@ -925,13 +939,21 @@ reviews:
   notes: "phase-5 batch 1: opening date corrected to 31 January 1968"
   questions: []
 - slug: vn-khe-sanh-1968
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-my-lai-1968
   status: fully_reviewed
   reviewer: devin-cli
@@ -4275,16 +4297,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-ho-chi-minh-keu-goi-toan-quoc-khang-chien-1946
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-phap-lap-nen-cong-hoa-tu-tri-nam-ky-thuoc-lien-hiep-pha-1946
   status: not_reviewed
   reviewer: ''
@@ -4317,24 +4344,37 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-viet-nam-dan-chu-cong-hoa-va-phap-ky-hiep-dinh-so-bo-ch-1946
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-chien-dich-viet-bac-thu-dong-1947-1947
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-cuoc-chien-dau-giua-viet-minh-va-quan-phap-da-ket-thuc-1947
   status: content_reviewed
   reviewer: devin-cli
@@ -4347,29 +4387,39 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-hiep-dinh-vinh-ha-long-accords-de-la-baie-d-along-phap-1948
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
+    identity: confirmed
     date: corrected
-    identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; title and type corrected from treaty/accord
+    framing to the documented joint declaration'
+  questions:
+  - Was Bảo Đại merely present at the signing, or did he sign only the appended declaration in a different
+    legal capacity?
+  research_batch: 2
 - slug: vn-phap-lap-nen-quoc-gia-viet-nam-quoc-truong-bao-dai-thu-1949
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
-    date: precision_reduced
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-hiep-uoc-elysee-phap-cong-nhan-chinh-phu-quoc-gia-viet-1949
   status: content_reviewed
   reviewer: devin-cli
@@ -4396,16 +4446,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-dich-bien-gioi-1950
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-my-bat-dau-can-thiep-quan-su-vao-viet-nam-1950
   status: date_reviewed
   reviewer: devin-cli
@@ -4430,16 +4485,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-quan-phap-bat-dau-xay-dung-can-cu-tai-dien-bien-phu-1953
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: precision_reduced
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-luat-cai-cach-ruong-dat-duoc-ho-chu-tich-phe-chuan-va-c-1953
   status: date_reviewed
   reviewer: devin-cli
@@ -4464,13 +4524,22 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
-  questions: []
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; range kept at month precision because
+    operational accounts do not establish one uncontested first/last day for the broader migration'
+  questions:
+  - exact first and last days differ across accounts of the migration and Operation Passage to Freedom; only the month-level range is presented as evidenced
+  research_batch: 2
 - slug: vn-lien-minh-seato-duoc-lap-ra-nham-muc-dich-ngan-chan-su-1954
   status: content_reviewed
   reviewer: devin-cli
@@ -4508,18 +4577,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-ngo-dinh-diem-phe-truat-bao-dai-len-lam-tong-thong-lap-1955
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
-    date: corrected
-    type: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-my-bat-dau-vien-tro-truc-tiep-cho-viet-nam-cong-hoa-1955
   status: content_reviewed
   reviewer: devin-cli
@@ -4543,17 +4615,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955
-  status: content_reviewed
+  status: disputed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: corrected
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-quoc-gia-viet-nam-chinh-thuc-rut-lui-khoi-khoi-lien-hie-1955
   status: content_reviewed
   reviewer: devin-cli
@@ -4614,29 +4690,37 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-phong-trao-dong-khoi-1959
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: precision_reduced
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions:
-  - movement usually dated to Jan 1960; kept 1959 for the buildup period
-- slug: vn-phong-trao-dong-khoi-o-ben-tre-1960
-  status: content_reviewed
-  reviewer: devin-cli
-  reviewed_at: '2026-12-24'
-  batch: 1
-  assessments:
+    date: consistent
     content: rewritten
-    date: corrected
-    identity: confirmed
-    sources: referenced
-  notes: ''
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
+- slug: vn-phong-trao-dong-khoi-o-ben-tre-1960
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
+  questions: []
+  research_batch: 2
 - slug: vn-thang-9-dai-hoi-dai-bieu-toan-quoc-lan-3-cua-dang-1960
   status: not_reviewed
   reviewer: ''
@@ -4662,36 +4746,58 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
+    identity: confirmed
+    date: corrected
     content: rewritten
-    date: corrected
-    identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
+  questions:
+  - Which participant or chain of command authorised the killing of Diệm and Nhu after their capture?
+  research_batch: 2
 - slug: vn-su-kien-phat-dan-tai-hue-1963
-  status: date_reviewed
+  status: disputed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: corrected
+  notes: 'phase-6 batch 2: the 8/5 date is established; casualty counts and direct responsibility remain documented
+    disagreements rather than date disputes'
+  questions:
+  - Which forensic or contemporary evidence can establish the direct cause of the fatal explosions at the
+    Hue radio station?
+  - Casualty counts differ between the initial consular accounting and later standard accounts; the exact
+    final count remains unresolved in the cited evidence.
+  research_batch: 2
 - slug: vn-quan-giai-phong-chien-thang-trong-tran-ap-bac-lan-dau-t-1963
-  status: not_reviewed
-  reviewer: ''
-  reviewed_at: ''
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
   batch: 1
-  assessments: {}
-  notes: ''
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-tran-binh-gia-1964
   status: date_reviewed
   reviewer: devin-cli
@@ -4716,17 +4822,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-quoc-hoi-my-thong-qua-nghi-quyet-vinh-bac-bo-cho-phep-t-1964
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-loi-dung-su-kien-vinh-bac-bo-de-tra-dua-my-thuc-hien-ch-1964
   status: not_reviewed
   reviewer: ''
@@ -4741,13 +4851,17 @@ reviews:
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: rewritten
-    date: corrected
-    historical_status: corrected
     identity: confirmed
-    sources: referenced
-  notes: title corrected
-  questions: []
+    date: disputed_documented
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 correction: record represents a reported attack, not an established second attack'
+  questions:
+  - What exact radar, sonar, intercept, and post-action evidence can resolve whether any hostile craft attacked
+    on 4 August?
+  research_batch: 1
 - slug: vn-ke-hoach-chien-tranh-cuc-bo-cua-my-1965
   status: not_reviewed
   reviewer: ''
@@ -4781,16 +4895,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-thang-8-chien-dich-starlite-chien-dich-quan-su-tren-bo-1965
-  status: content_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    content: confirmed
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-thang-9-bau-cu-quoc-hoi-lap-hien-viet-nam-cong-hoa-1966
   status: content_reviewed
   reviewer: devin-cli
@@ -4803,16 +4922,23 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966
-  status: partially_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    type: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions: []
+    date: corrected
+    content: rewritten
+    type: corrected
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
+  questions:
+  - The cited FRUS chronology establishes restoration of government control by late June but does not establish
+    one exact terminal day for the crisis.
+  research_batch: 2
 - slug: vn-24-thang-11-chien-dich-attleboro-tai-phia-tay-bac-dau-t-1966
   status: content_reviewed
   reviewer: devin-cli
@@ -4895,16 +5021,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chu-tich-ho-chi-minh-tu-tran-1969
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: precision_reduced
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-chinh-phu-cach-mang-lam-thoi-cong-hoa-mien-nam-viet-nam-1969
   status: content_reviewed
   reviewer: devin-cli
@@ -4918,28 +5049,38 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-24-thang-3-chien-dich-lam-son-719-tai-ha-lao-1971
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
-  questions:
-  - campaign ran Feb-Mar 1971; kept at year precision
-- slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
-  status: date_reviewed
-  reviewer: devin-cli
-  reviewed_at: '2026-12-24'
-  batch: 1
-  assessments:
     date: corrected
-    identity: confirmed
-    sources: referenced
-  notes: ''
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
+- slug: vn-chien-dich-dien-bien-phu-tren-khong-1972
+  status: fully_reviewed
+  reviewer: devin-cli
+  reviewed_at: '2026-12-24'
+  batch: 1
+  assessments:
+    identity: confirmed
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
+  questions:
+  - How should B-52 loss counts be reconciled across US operational records and Vietnamese victory accounts?
+  research_batch: 2
 - slug: vn-27-thang-6-chien-dich-tri-thien-1972
   status: not_reviewed
   reviewer: ''
@@ -4993,16 +5134,21 @@ reviews:
   notes: ''
   questions: []
 - slug: vn-chien-dich-ho-chi-minh-1975
-  status: date_reviewed
+  status: fully_reviewed
   reviewer: devin-cli
   reviewed_at: '2026-12-24'
   batch: 1
   assessments:
-    date: corrected
     identity: confirmed
-    sources: referenced
-  notes: ''
+    date: corrected
+    content: rewritten
+    type: confirmed
+    sources: claim_assessed
+    historical_status: consistent
+  notes: 'phase-6 batch 2: claim-level evidence assessment completed; corrections limited to evidence-supported
+    claims'
   questions: []
+  research_batch: 2
 - slug: vn-qlvnch-bo-quang-duc-1975
   status: content_reviewed
   reviewer: devin-cli

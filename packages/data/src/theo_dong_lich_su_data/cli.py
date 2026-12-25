@@ -155,7 +155,7 @@ def main() -> int:
         events = build_events(bundle["events"])
         records = review_map(load_reviews(args.reviews))
         rows = build_ledger(events, records)
-        report = review_report(events, rows, bundle.get("sources"))
+        report = review_report(events, rows, bundle.get("sources"), records)
         for section, counts in report.items():
             if section == "total_events":
                 continue

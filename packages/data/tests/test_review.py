@@ -195,3 +195,105 @@ def test_explicit_content_assessments_are_not_replaced_by_heuristics():
 def test_real_dataset_still_validates(bundle):
     result = validate_bundle(bundle)
     assert result.valid, result.errors
+
+
+def test_overlapping_tonkin_records_have_distinct_evidence_roles(bundle):
+    events = {e["slug"]: e for e in bundle["events"]}
+    parent = events["vn-gulf-of-tonkin-1964"]
+    second = events["vn-va-4-thang-8-my-dung-nen-su-kien-vinh-bac-bo-cho-rang-t-1964"]
+    assert parent["historical_status"] == "disputed"
+    assert second["historical_status"] == "disputed"
+    assert second["title"].startswith("Báo cáo vụ tấn công thứ hai")
+    parent_claims = {claim["id"]: claim for claim in parent.get("claims", [])}
+    second_claims = {claim["id"]: claim for claim in second.get("claims", [])}
+    assert parent_claims["august-second-engagement"]["assessments"][0]["status"] == "supports"
+    assert parent_claims["august-fourth-occurrence"]["assessments"][0]["status"] == "cannot_assess"
+    assert second_claims["occurrence-cannot-assess"]["assessments"][0]["status"] == "cannot_assess"
+
+
+def test_review_report_includes_batch_specific_structured_evidence(bundle, ledger_rows):
+    records = review_map(load_reviews())
+    report = review_report(bundle["events"], ledger_rows, bundle.get("sources"), records)
+    batch2 = report["research_batches"]["2"]
+    assert batch2["events_count"] == 24
+    evidence = batch2["evidence"]
+    assert evidence["events_with_structured_claims_count"] == 24
+    assert evidence["structured_claims_total"] > 0
+    assert evidence["structured_claim_assessments_human"] == 0
+    assert evidence["structured_claim_assessments_automated"] > 0
+
+
+def test_passage_to_freedom_migration_range_is_not_overprecise(bundle):
+    events = {e["slug"]: e for e in bundle["events"]}
+    event = events["vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954"]
+    date = event["date"]
+    assert date["certainty"] == "approximate"
+    assert "day" not in date["start"]
+    assert "day" not in date["end"]
+    assert date["display"].startswith("khoảng")
+
+
+def test_baie_dalong_is_joint_declaration_not_treaty(bundle):
+    events = {e["slug"]: e for e in bundle["events"]}
+    event = events["vn-hiep-dinh-vinh-ha-long-accords-de-la-baie-d-along-phap-1948"]
+    assert event["title"] == "Tuyên bố chung Vịnh Hạ Long"
+    assert event["type"] == "diplomatic_event"
+    claims = {claim["id"]: claim for claim in event.get("claims", [])}
+    assert "không rõ tư cách ký của Bảo Đại" in claims["participants"]["text"]
+    assert claims["principles"]["assessments"][0]["source"] == "src-history-state-gov-061"
+
+
+def test_batch2_temporal_outcomes_use_later_evidence(bundle):
+    events = {e["slug"]: e for e in bundle["events"]}
+
+    hanoi = events["vn-hanoi-liberated-1954"]
+    hanoi_claims = {claim["id"]: claim for claim in hanoi.get("claims", [])}
+    assert "quá trình tiếp quản bắt đầu trước" in hanoi_claims["chronology"]["text"]
+    assert hanoi_claims["chronology"]["assessments"][0]["source"] == "src-baochinhphu-vn-062"
+
+    coup = events["vn-dao-chinh-lat-do-chinh-quyen-ngo-dinh-diem-1963"]
+    assert "đêm 1–2" not in coup["summary"]
+    coup_claims = {claim["id"]: claim for claim in coup.get("claims", [])}
+    assert coup_claims["outcome"]["assessments"][0]["source"] == "src-history-state-gov-063"
+
+    crisis = events["vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966"]
+    assert "day" not in crisis["date"]["end"]
+    crisis_claims = {claim["id"]: claim for claim in crisis.get("claims", [])}
+    assert crisis_claims["chronology-end"]["assessments"][0]["source"] == "src-history-state-gov-064"
+
+
+def test_hue_1963_casualty_count_preserves_disagreement(bundle):
+    events = {e["slug"]: e for e in bundle["events"]}
+    event = events["vn-su-kien-phat-dan-tai-hue-1963"]
+    claims = {claim["id"]: claim for claim in event.get("claims", [])}
+    assert "9 người chết và 14 người bị thương" in claims["casualty-count"]["text"]
+    assert "9 người chết và 14 người bị thương" in event["summary"]
+
+
+def test_batch2_review_dimension_outcomes_match_actual_corrections():
+    records = review_map(load_reviews())
+    expectations = {
+        "vn-thang-8-1954-den-thang-5-1955-cuoc-di-cu-viet-nam-1954-1954": {
+            "date": "corrected",
+            "type": "corrected",
+        },
+        "vn-trung-cau-dan-y-tai-mien-nam-viet-nam-ngo-dinh-diem-vuo-1955": {
+            "date": "corrected",
+            "type": "confirmed",
+        },
+        "vn-phong-trao-dong-khoi-1959": {
+            "date": "consistent",
+            "type": "confirmed",
+        },
+        "vn-su-kien-phat-dan-tai-hue-1963": {
+            "date": "corrected",
+            "type": "corrected",
+        },
+        "vn-thang-3-thang-6-khung-hoang-phat-giao-nam-viet-nam-1966-1966": {
+            "date": "corrected",
+            "type": "corrected",
+        },
+    }
+    for slug, dimensions in expectations.items():
+        for dimension, expected in dimensions.items():
+            assert records[slug]["assessments"][dimension] == expected

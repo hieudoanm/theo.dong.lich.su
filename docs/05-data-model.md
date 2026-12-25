@@ -43,7 +43,8 @@ deterministically (see `docs/data-quality/phase-2-design.md`).
 | `summary`           | string     | describes the event itself                                                                                                                                                                                                                                       |
 | `context`           | object     | optional `{background, outcome, significance}`                                                                                                                                                                                                                   |
 | `tags`              | string[]   | topic labels, orthogonal to `type`                                                                                                                                                                                                                               |
-| `citations`         | Citation[] | optional provenance links                                                                                                                                                                                                                                        |
+| `citations`         | Citation[] | optional broad provenance links                                                                                                                                                                                                                            |
+| `claims`            | Claim[]    | optional structured factual-claim evidence (Phase 6)                                                                                                                                                                                                                                        |
 | `wiki`              | string     | Wikipedia discovery link (not a citation)                                                                                                                                                                                                                        |
 | `difficulty`        | int        | 1–5                                                                                                                                                                                                                                                              |
 
@@ -95,11 +96,44 @@ support unverified". `claim_status` records a per-claim assessment
 how far the _source itself_ was checked — never claim support; see
 `docs/data-quality/source-verification-guidelines.md`.
 
-## Review records (Phase 4–5)
+### `claims[]`
+
+Structured claims are the precise Phase 6 evidence layer. A claim is a single
+independently assessable factual statement, not a knowledge-graph node.
+
+```yaml
+claims:
+  - id: chronology
+    category: date
+    text: 'Chiến dịch diễn ra từ 16 tháng 9 đến 14 tháng 10 năm 1950.'
+    assessments:
+      - source: src-qdnd-vn-038
+        locator: 'đoạn mở đầu về chiến dịch'
+        status: supports # supports|partial|contradicts|cannot_assess
+        reviewer: devin-cli
+        reviewer_type: automated # automated|human
+        assessed_at: '2026-12-24'
+        note: 'Nguồn xác nhận khoảng thời gian chiến dịch.'
+```
+
+Claim categories are `event_identity`, `date`, `location`, `participants`,
+`actions`, `outcome`, `historical_interpretation`, and `terminology`. Claim
+ids are lowercase kebab-case and unique within the event. Every assessment
+must reference a `content_accessed` source and carry non-empty reviewer
+provenance. `reviewer_type: human` requires an actual human reviewer;
+automated identities such as `devin-cli` cannot be relabelled as human.
+
+A broad citation says how a source relates to the event as a whole. A
+structured claim says what exact factual statement that source supports,
+partially supports, contradicts, or cannot assess. Both may coexist; there is
+no mass migration requirement.
+
+## Review records (Phase 4–6)
 
 `packages/data/reviews/vietnam.yaml` holds one explicit editorial record
 per event (`slug`, `status`, per-dimension `assessments`, `notes`,
-`questions`, optional `reviewer`/`reviewed_at`). Review statuses:
+`questions`, optional `reviewer`/`reviewed_at`, and optional
+`research_batch`). Review statuses:
 `not_reviewed`, `needs_source`, `source_found`, `date_reviewed`,
 `content_reviewed`, `fully_reviewed`, `disputed`, `unverifiable`.
 Records are validated by `reviews.py` — every event must have exactly
@@ -114,16 +148,18 @@ with editorial workflow statuses (`review_status`, `content_status`,
 `date_status`, `type_status`, `source_status`, `batch`, …). Statuses
 describe review progress, **not** historical truth. Regenerate with
 `pnpm data:review-ledger` / `tdls-data review-ledger`; summarize with
-`pnpm data:review-report`. Phase 5 evidence reporting additionally counts
-claim-level outcomes and unresolved evidence gaps; see
-`docs/data-quality/phase-5-design.md`.
+`pnpm data:review-report`. Phase 5–6 evidence reporting additionally counts
+broad citation outcomes, structured factual-claim outcomes, unresolved
+evidence gaps, reviewer provenance, and per-research-batch statistics; see
+`docs/data-quality/phase-5-design.md` and
+`docs/data-quality/phase-6-design.md`.
 
 ## Generated JSON contract
 
 `vietnam-events.json` keeps **all v2 fields** (`year`, `month?`,
 `date_label`, `sources: string[]`) derived from the v3 model, plus the new
-fields (`date`, `type`, `historical_status`, `context`, `citations`) and a
-top-level `sources` registry + `schema_version`. Landing treats the new
+fields (`date`, `type`, `historical_status`, `context`, `citations`, optional
+`claims`) and a top-level `sources` registry + `schema_version`. Landing treats the new
 fields as optional — the game UI is unchanged.
 
 CSV export keeps the v2 columns and appends `type`,
@@ -136,7 +172,9 @@ CSV export keeps the v2 columns and appends `type`,
 - **Errors (fatal)**: bad YAML, unsupported version, duplicate
   slugs/source ids, missing fields, invalid enums, year 0, component/
   precision mismatches, `end < start`, citations to unknown sources,
-  invalid URLs, impossible Gregorian calendar dates, unresolved era refs, bad tags.
+  invalid URLs, impossible Gregorian calendar dates, unresolved era refs,
+  malformed structured claims or assessments, structured-assessment sources
+  not marked `content_accessed`, invalid reviewer provenance, bad tags.
 - **Warnings (non-fatal)**: citations without `supports`, `pending`
   or `discovered` sources, non-`established` certainty/status,
   `type: other`, `summary == title`, bio/geography-intro summaries,
