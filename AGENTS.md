@@ -18,7 +18,7 @@ docs/          # numbered product/engineering spec series
 
 ### Key files
 
-- `package.json` — root scripts delegate via `pnpm --filter` (no turbo)
+- `package.json` — root scripts delegate via Turborepo (`turbo run <task>`); per-package commands still use `pnpm --filter`
 - `pnpm-workspace.yaml` — workspace globs
 - `.husky/pre-commit` — lint-staged; `.husky/commit-msg` — commitlint
 - `.github/workflows/ci-landing.yaml` — landing checks + Pages deploy
