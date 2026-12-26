@@ -2,7 +2,7 @@
   "name": "@theo-dong-lich-su/workspace",
   "version": "0.0.1",
   "private": true,
-  "description": "Theo Dòng Lịch Sử — trò chơi dòng thời gian lịch sử Việt Nam",
+  "description": "Theo D\u00f2ng L\u1ecbch S\u1eed \u2014 tr\u00f2 ch\u01a1i d\u00f2ng th\u1eddi gian l\u1ecbch s\u1eed Vi\u1ec7t Nam",
   "license": "MIT",
   "author": {
     "name": "hieudoanm",
@@ -14,20 +14,20 @@
     "node": "26.15.1"
   },
   "scripts": {
-    "build": "pnpm --filter @theo-dong-lich-su/landing build",
+    "build": "turbo run build",
     "clean": "rimraf packages/landing/.next packages/landing/out",
     "data:build": "cd packages/data && uv run tdls-data build --output ../landing/src/data/vietnam-events.json && uv run tdls-data graph-build --output ../landing/src/data/vietnam-knowledge-graph.json",
     "data:test": "cd packages/data && uv run pytest",
     "data:validate": "cd packages/data && uv run tdls-data validate",
     "data:review-ledger": "cd packages/data && uv run tdls-data review-ledger",
     "data:review-report": "cd packages/data && uv run tdls-data review-report",
-    "dev": "pnpm --filter @theo-dong-lich-su/landing dev",
-    "format": "pnpm -r --if-present format",
-    "format:check": "pnpm -r --if-present format:check",
-    "lint": "pnpm --filter @theo-dong-lich-su/landing lint",
+    "dev": "turbo run dev",
+    "format": "turbo run format",
+    "format:check": "turbo run format:check",
+    "lint": "turbo run lint",
     "predev": "kill-port 3000 || true",
-    "test": "pnpm --filter @theo-dong-lich-su/landing test",
-    "typecheck": "pnpm --filter @theo-dong-lich-su/landing typecheck",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
     "data:review-check": "cd packages/data && uv run tdls-data review-check",
     "data:graph-validate": "cd packages/data && uv run tdls-data graph-validate",
     "data:graph-report": "cd packages/data && uv run tdls-data graph-report",
@@ -40,8 +40,9 @@
     "kill-port": "2.0.1",
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1",
     "rimraf": "6.1.6",
-    "prettier-plugin-tailwindcss": "0.8.1"
+    "turbo": "2.11.17"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,mdx,css,scss,html,yml,yaml}": "prettier --cache --write"
