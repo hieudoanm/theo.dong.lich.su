@@ -57,14 +57,14 @@ jobs:
         run: pnpm data:graph-validate
       - name: Data pipeline tests
         run: pnpm data:test
+      - name: Test landing with coverage
+        run: pnpm --filter @theo-dong-lich-su/landing test:coverage
       - name: Build event and graph data
         run: pnpm data:build
       - name: Typecheck
         run: pnpm typecheck
       - name: Lint
         run: pnpm lint
-      - name: Test
-        run: pnpm test
       - name: Build
         run: pnpm build
       - name: Upload Pages artifact
