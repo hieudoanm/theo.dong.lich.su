@@ -87,6 +87,36 @@ async function captureTheme(
       skipped.push(`${theme}${route}`);
       continue;
     }
+    if (route === '/graph/') {
+      const preferredEntity = page.getByRole('button', {
+        name: 'Chọn thực thể Hà Nội',
+      });
+      const preferredEntityVisible = await preferredEntity
+        .waitFor({ state: 'visible', timeout: 1000 })
+        .then(() => true)
+        .catch(() => false);
+      if (preferredEntityVisible) {
+        await preferredEntity.click();
+      } else {
+        await page
+          .getByRole('button', { name: /^Chọn thực thể / })
+          .first()
+          .click();
+      }
+      const firstRelationship = page
+        .getByRole('button', { name: /^Chọn quan hệ / })
+        .first();
+      const firstRelationshipVisible = await firstRelationship
+        .waitFor({ state: 'visible', timeout: 1000 })
+        .then(() => true)
+        .catch(() => false);
+      if (firstRelationshipVisible) {
+        await firstRelationship.click();
+      }
+      await page
+        .locator('#graph-neighborhood-heading')
+        .scrollIntoViewIfNeeded();
+    }
     await page.waitForTimeout(SETTLE_MS);
     await page.screenshot({
       path: path.join(

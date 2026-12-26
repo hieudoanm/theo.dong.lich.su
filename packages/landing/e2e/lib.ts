@@ -115,7 +115,7 @@ export function collectRoutes(): Array<[string, string]> {
   const routes: Array<[string, string]> = [
     ['/', 'home'],
     ['/eras/', 'eras-index'],
-    ['/events/', 'events-index'],
+    ['/graph/', 'knowledge-graph'],
     ['/play/', 'play-setup'],
   ];
   const data = loadBundle();
