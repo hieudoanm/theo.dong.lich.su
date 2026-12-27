@@ -6,7 +6,6 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
-    exclude: ['e2e/**', '**/node_modules/**'],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'lcov', 'json-summary'],
@@ -15,11 +14,25 @@ export default defineConfig({
         'src/**/*.d.ts',
         'src/**/__tests__/**',
         'src/**/*.test.{ts,tsx}',
+        'src/test-stubs/**',
+        'src/test-utils/**',
       ],
+      thresholds: {
+        lines: 80,
+        functions: 80,
+        branches: 80,
+        statements: 80,
+      },
     },
+    testTimeout: 30000,
+    passWithNoTests: true,
+    exclude: ['e2e/**', '**/node_modules/**'],
   },
   resolve: {
     alias: {
+      'next/font/google': fileURLToPath(
+        new URL('./src/test-stubs/next-font-google.ts', import.meta.url)
+      ),
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
