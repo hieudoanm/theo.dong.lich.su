@@ -222,8 +222,8 @@ importers:
   packages/landing:
     dependencies:
       html-to-image:
-        specifier: 2.3.44
-        version: 2.3.44
+        specifier: 2.3.45
+        version: 2.3.45
       motion:
         specifier: 15.0.3
         version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2064,8 +2064,8 @@ packages:
     resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==}
     engines: {node: ^22.13.0 || >=24.0.0}
 
-  html-to-image@2.3.44:
-    resolution: {integrity: sha512-0Y5j5nsTq42WeYUTu997tFUhf04v3A6Nc0uLQJXv0pJx3+KBu6EmZ7Lwg8FdVp6Vz/Suo5eB9KVjUPlg72dl1g==}
+  html-to-image@2.3.45:
+    resolution: {integrity: sha512-o2raJWQ28BVnQmGxdJHIUPv3Sq9CwUjLzHmnGc+g13697hJbZKcGr2/1SVZZMZgp7NmxELooj/BJ7FsH1XTzbw==}
 
   husky@9.1.7:
     resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
@@ -5004,7 +5004,7 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  html-to-image@2.3.44: {}
+  html-to-image@2.3.45: {}
 
   husky@9.1.7: {}
 
