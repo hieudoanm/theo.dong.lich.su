@@ -99,30 +99,6 @@ source verification, human review, and dating uncertainty distinct.
   </tr>
 </table>
 
-## Architecture
-
-The project is deliberately small and static:
-
-| Layer      | Technology                                                      | Purpose                                                                    |
-| ---------- | --------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Game/UI    | Next.js 16, React 19, TypeScript, Tailwind CSS, daisyUI, motion | Static bilingual game, browsing pages, graph explorer, themes, and sharing |
-| State      | zustand                                                         | Deterministic client-side game state                                       |
-| Data       | Python, uv, PyYAML, pytest                                      | Validate curated YAML and compile event and knowledge-graph JSON           |
-| Deployment | GitHub Actions + GitHub Pages                                   | Reproducible static publishing                                             |
-
-Content is data, not hardcoded page markup. Adding or correcting an event is a
-YAML edit plus a data build; malformed data fails validation before it can
-break the site.
-
-## Repository layout
-
-| Path               | Contents                                                                       |
-| ------------------ | ------------------------------------------------------------------------------ |
-| `packages/landing` | `@theo-dong-lich-su/landing` — Next.js static export, game, and graph explorer |
-| `packages/data`    | `theo-dong-lich-su-data` — Python/uv event and knowledge-graph data pipeline   |
-| `docs/`            | Numbered product and engineering specification                                 |
-| `assets/`          | Branding sources and generated assets                                          |
-
 ## Quick start
 
 ```bash
@@ -160,9 +136,7 @@ pnpm --filter @theo-dong-lich-su/landing exec playwright install chromium
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and
-[AGENTS.md](AGENTS.md) for repository conventions.
-
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 [MIT](LICENSE)
