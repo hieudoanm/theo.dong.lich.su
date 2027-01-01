@@ -124,14 +124,14 @@ changes:
 
 ```bash
 pnpm build
-pnpm --filter @theo-dong-lich-su/landing e2e:capture
-pnpm --filter @theo-dong-lich-su/landing e2e:play
+pnpm --filter @theo.dong.lich.su/landing e2e:capture
+pnpm --filter @theo.dong.lich.su/landing e2e:play
 ```
 
 The capture scripts require ffmpeg and a one-time Playwright browser install:
 
 ```bash
-pnpm --filter @theo-dong-lich-su/landing exec playwright install chromium
+pnpm --filter @theo.dong.lich.su/landing exec playwright install chromium
 ```
 
 ## Contributing

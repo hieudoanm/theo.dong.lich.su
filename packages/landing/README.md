@@ -1,4 +1,4 @@
-# @theo-dong-lich-su/landing
+# @theo.dong.lich.su/landing
 
 Next.js 16 static-export site for Theo Dòng Lịch Sử — the Vietnamese-history
 timeline game — deployed to GitHub Pages at

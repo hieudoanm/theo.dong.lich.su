@@ -8,7 +8,7 @@ pipeline (`packages/data`).
 
 ```
 packages/
-├── landing/   # @theo-dong-lich-su/landing — Next.js 16 static export
+├── landing/   # @theo.dong.lich.su/landing — Next.js 16 static export
 └── data/      # theo-dong-lich-su-data — uv/pytest pipeline, YAML -> JSON
 
 assets/        # branding sources

@@ -5,7 +5,7 @@ workspace with a Next.js timeline-game site and a Python/uv data pipeline.
 
 ## Workspace
 
-- `packages/landing` (`@theo-dong-lich-su/landing`) — Next.js 16 static
+- `packages/landing` (`@theo.dong.lich.su/landing`) — Next.js 16 static
   export deployed to GitHub Pages.
 - `packages/data` (`theo-dong-lich-su-data`) — uv project: YAML event
   sources → validated JSON for the site.

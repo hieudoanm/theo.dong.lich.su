@@ -1,6 +1,6 @@
 # AGENTS.md — packages/landing
 
-`@theo-dong-lich-su/landing` — Next.js 16 static-export site for the
+`@theo.dong.lich.su/landing` — Next.js 16 static-export site for the
 Vietnamese-history timeline game → GitHub Pages.
 
 ## Stack

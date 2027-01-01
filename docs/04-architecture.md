@@ -5,7 +5,7 @@
 ```text
 packages/
 ├── data/      # Python/uv pipeline — YAML events -> validated JSON
-└── landing/   # @theo-dong-lich-su/landing — Next.js static export
+└── landing/   # @theo.dong.lich.su/landing — Next.js static export
 ```
 
 - `packages/data` is a uv project (`theo-dong-lich-su-data`, `tdls-data`
